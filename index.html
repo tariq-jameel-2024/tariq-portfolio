@@ -1,0 +1,2306 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Tariq Jameel — Software Developer &amp; Computer Engineer Portfolio
+    </title>
+    <meta
+      name="description"
+      content="Tariq Jameel is a Full-Stack &amp; Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences."
+    />
+    <meta name="author" content="Tariq Jameel" />
+
+    <!-- Replace this placeholder with the final deployed HTTPS URL before publishing. -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Tariq Jameel — Full-Stack &amp; Python Developer"
+    />
+    <meta
+      property="og:description"
+      content="Tariq Jameel is a Full-Stack &amp; Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences."
+    />
+    <meta property="og:site_name" content="Tariq Jameel Portfolio" />
+    <meta property="og:url" content="https://YOUR_DEPLOYED_URL/" />
+    <!-- LinkedIn requires an absolute HTTPS image URL. This existing 960x540 project preview will work; a 1200x630 image is recommended later. -->
+    <meta
+      property="og:image"
+      content="https://YOUR_DEPLOYED_URL/assets/images/project-lifecare.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="LifeCare Academy project preview in the Tariq Jameel portfolio"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Tariq Jameel — Full-Stack &amp; Python Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Tariq Jameel is a Full-Stack &amp; Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences."
+    />
+    <meta
+      name="twitter:image"
+      content="https://YOUR_DEPLOYED_URL/assets/images/project-lifecare.jpg"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      defer
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tailwind.css" />
+    <link rel="stylesheet" href="./css/styles.css?v=mobile-ux1" />
+  </head>
+  <body class="antialiased selection:bg-lime-400 selection:text-black">
+    <!-- Ambient Mouse Spotlight -->
+    <div id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- Short Cinematic Intro Loader (matching video 00:00-00:01) -->
+    <div id="introLoader" aria-hidden="true">
+      <div class="loader-ring"></div>
+      <span
+        class="font-display font-extrabold tracking-[0.12em] sm:tracking-[0.18em] text-xl sm:text-3xl whitespace-nowrap text-white"
+        >TARIQ JAMEEL<span class="text-lime-400">.</span></span
+      >
+    </div>
+
+    <!-- ================= FIXED TOP NAVBAR ================= -->
+    <header
+      id="navbar"
+      class="fixed top-0 inset-x-0 z-50 backdrop-blur-md border-b border-theme transition-all duration-300"
+      style="
+        background-color: color-mix(
+          in srgb,
+          var(--bg-primary) 82%,
+          transparent
+        );
+      "
+    >
+      <div
+        class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4"
+      >
+        <a
+          href="#home"
+          class="flex items-center gap-2.5 shrink-0 whitespace-nowrap group"
+        >
+          <span
+            class="w-8 h-8 shrink-0 rounded-full border border-theme flex items-center justify-center bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="text-main"
+            >
+              <path d="M3 5.5h9M7.5 5.5v13" />
+              <path
+                d="M14 5.5v8.8c0 2.8-1.2 4.2-3.2 4.2-1.4 0-2.5-.7-3.1-1.8"
+              />
+            </svg>
+          </span>
+          <span
+            class="font-display font-extrabold tracking-tight text-xs sm:text-sm lg:text-base whitespace-nowrap text-main"
+            >TARIQ JAMEEL<span class="text-lime-400">.</span></span
+          >
+        </a>
+
+        <nav
+          class="hidden md:flex items-center gap-3 lg:gap-5 xl:gap-7 text-[11px] font-medium tracking-[0.18em] uppercase text-sub"
+        >
+          <a href="#home" class="nav-link hover:text-main transition-colors"
+            >Home</a
+          >
+          <a href="#about" class="nav-link hover:text-main transition-colors"
+            >About</a
+          >
+          <a href="#services" class="nav-link hover:text-main transition-colors"
+            >Services</a
+          >
+          <a href="#projects" class="nav-link hover:text-main transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#experience"
+            class="nav-link hover:text-main transition-colors"
+            >Experience</a
+          >
+          <a href="#contact" class="nav-link hover:text-main transition-colors"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle dark and light theme"
+            class="w-9 h-9 rounded-full border border-theme flex items-center justify-center text-sub hover:text-main hover:border-lime-400/60 transition-all hover:rotate-12"
+          >
+            <i data-lucide="sun" id="themeIconSun" class="w-4 h-4 hidden"></i>
+            <i data-lucide="moon" id="themeIconMoon" class="w-4 h-4"></i>
+          </button>
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="md:hidden w-9 h-9 rounded-full border border-theme flex items-center justify-center text-main"
+          >
+            <i data-lucide="menu" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobileMenu"
+        aria-hidden="true"
+        class="hidden md:hidden border-t border-theme px-6 py-4 space-y-3 text-xs tracking-[0.18em] uppercase text-sub surface-bg"
+      >
+        <a href="#home" class="mobile-nav-link block py-1.5 hover:text-main"
+          >Home</a
+        >
+        <a href="#about" class="mobile-nav-link block py-1.5 hover:text-main"
+          >About</a
+        >
+        <a href="#services" class="mobile-nav-link block py-1.5 hover:text-main"
+          >Services</a
+        >
+        <a href="#projects" class="mobile-nav-link block py-1.5 hover:text-main"
+          >Projects</a
+        >
+        <a
+          href="#experience"
+          class="mobile-nav-link block py-1.5 hover:text-main"
+          >Experience</a
+        >
+        <a href="#contact" class="mobile-nav-link block py-1.5 hover:text-main"
+          >Contact</a
+        >
+      </div>
+      <!-- Scroll Progress Line along the navbar bottom edge -->
+      <div id="scrollProgressBar"></div>
+    </header>
+
+    <main>
+      <!-- ================= 1. HERO SECTION (100vh) ================= -->
+      <section
+        id="home"
+        class="relative min-h-screen flex flex-col justify-end overflow-hidden pt-16 surface-bg"
+      >
+        <!-- Real Three.js WebGL Hero Scene -->
+        <canvas id="hero3dCanvas" aria-hidden="true"></canvas>
+
+        <!-- Live Orbital Particle Canvas -->
+        <canvas
+          id="heroParticlesCanvas"
+          class="absolute inset-0 w-full h-full pointer-events-none z-[2]"
+        ></canvas>
+
+        <!-- Concentric Orbital Rings Background -->
+        <div
+          id="heroParallaxBg"
+          class="absolute inset-0 pointer-events-none overflow-hidden z-[1]"
+        >
+          <div
+            class="orbital-ring orbital-ring-pulse w-[340px] h-[340px] sm:w-[520px] sm:h-[520px]"
+          ></div>
+          <div
+            class="orbital-ring w-[540px] h-[540px] sm:w-[780px] sm:h-[780px] orbital-ring-dashed"
+          ></div>
+          <div
+            class="orbital-ring w-[780px] h-[780px] sm:w-[1060px] sm:h-[1060px] orbital-ring-reverse"
+          ></div>
+          <div
+            class="orbital-ring w-[1040px] h-[1040px] sm:w-[1360px] sm:h-[1360px] opacity-55"
+          ></div>
+          <div
+            class="absolute inset-0"
+            style="
+              background: radial-gradient(
+                circle at 50% 48%,
+                rgba(163, 230, 53, 0.07) 0%,
+                transparent 56%
+              );
+            "
+          ></div>
+        </div>
+
+        <!-- Centerpiece: Giant Metallic PORTFOLIO Text + Layered Transparent Portrait -->
+        <div
+          class="relative flex-1 flex items-center justify-center w-full max-w-7xl mx-auto px-4 z-10"
+        >
+          <!-- Giant PORTFOLIO text behind portrait with entrance + parallax + metallic sheen -->
+          <div
+            id="heroTitleLayer"
+            class="hero-title-anim absolute inset-x-0 top-1/2 z-10 w-full text-center select-none pointer-events-none"
+          >
+            <h1
+              class="font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.86] metallic-text whitespace-nowrap"
+            >
+              PORTFOLIO
+            </h1>
+          </div>
+
+          <!-- Centered Transparent Portrait Cutout with entrance + gentle float + parallax -->
+          <div
+            id="heroPortraitLayer"
+            class="hero-portrait-anim relative z-20 mt-4 sm:mt-6 flex justify-center pointer-events-none"
+          >
+            <div class="portrait-float">
+              <img
+                src="./assets/images/profile.png"
+                width="498"
+                height="680"
+                loading="eager"
+                decoding="async"
+                alt="Tariq Jameel — Software Developer"
+                class="h-[48vh] sm:h-[60vh] lg:h-[70vh] max-h-[640px] w-auto object-contain select-none drop-shadow-[0_24px_45px_rgba(0,0,0,0.88)]"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Bottom Overlay Row -->
+        <div
+          class="hero-meta-anim relative z-30 w-full max-w-7xl mx-auto px-5 sm:px-8 pb-24 sm:pb-16 pt-2 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6"
+        >
+          <div>
+            <p
+              class="font-grotesk font-semibold text-xl sm:text-2xl lg:text-3xl tracking-tight text-main"
+            >
+              Software Developer
+            </p>
+            <p class="text-xs sm:text-sm text-sub mt-0.5">
+              Computer Engineer &amp; Full-Stack Builder
+            </p>
+            <div
+              class="inline-flex items-center gap-2 mt-3 text-[10px] tracking-[0.18em] uppercase text-sub"
+            >
+              <span
+                class="w-2 h-2 rounded-full bg-lime-400 animate-pulse"
+              ></span>
+              <span>Available for Freelance &amp; Engineering Roles</span>
+            </div>
+          </div>
+
+          <a
+            href="#about"
+            class="hidden md:flex flex-col items-center gap-2 text-[10px] tracking-[0.26em] uppercase text-sub hover:text-main transition-colors"
+          >
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+          </a>
+
+          <div class="flex flex-col items-start sm:items-end gap-2">
+            <div
+              class="flex flex-wrap items-center justify-start sm:justify-end gap-2"
+            >
+              <a
+                href="#contact"
+                class="magnetic-btn inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-theme bg-white/5 hover:bg-white hover:text-black transition-all text-xs font-medium tracking-wide text-main"
+              >
+                <span>Contact</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a
+                href="./assets/docs/Tariq-Jameel-CV.pdf"
+                download="Tariq-Jameel-CV.pdf"
+                class="download-cv-btn magnetic-btn inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors"
+              >
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>Download CV</span>
+              </a>
+            </div>
+            <span class="text-[10px] tracking-[0.2em] uppercase text-sub"
+              >Peshawar, Pakistan</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 2. INTRO / ABOUT SECTION ================= -->
+      <section
+        id="about"
+        class="relative py-24 sm:py-32 border-t border-theme overflow-hidden surface-bg"
+      >
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <!-- Giant Intro Heading with scroll parallax -->
+          <div
+            class="reveal-right flex justify-center md:justify-end mb-10 md:mb-4 md:pr-8"
+          >
+            <h2
+              id="introHeadingParallax"
+              class="font-display font-extrabold metallic-text select-none"
+            >
+              Intro
+            </h2>
+          </div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-14 items-center"
+          >
+            <div class="reveal-left md:col-span-5 flex flex-col items-center">
+              <div
+                class="relative w-full max-w-sm flex justify-center portrait-float"
+              >
+                <div
+                  class="absolute inset-x-6 bottom-0 h-28 rounded-full blur-3xl opacity-35 pointer-events-none"
+                  style="
+                    background: radial-gradient(
+                      circle,
+                      rgba(163, 230, 53, 0.45),
+                      transparent 70%
+                    );
+                  "
+                ></div>
+                <img
+                  src="./assets/images/profile.png"
+                  width="498"
+                  height="680"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Tariq Jameel portrait"
+                  class="relative z-10 max-h-[440px] w-auto object-contain"
+                />
+              </div>
+              <p
+                class="mt-4 text-[11px] tracking-[0.16em] uppercase text-sub text-center"
+              >
+                Tariq Jameel • BS Computer Engineering
+              </p>
+            </div>
+
+            <div
+              class="reveal md:col-span-7 space-y-5 text-sm sm:text-[15px] leading-relaxed text-sub"
+            >
+              <p
+                class="text-base sm:text-lg text-main font-normal leading-relaxed"
+              >
+                Hey, I'm
+                <strong class="font-semibold text-main">Tariq Jameel</strong>, a
+                Computer Engineer and full-stack software developer who loves
+                turning complex ideas into fast, interactive digital
+                experiences.
+              </p>
+              <p>
+                I build across the stack — from
+                <strong class="text-main font-medium"
+                  >React 19 &amp; TypeScript</strong
+                >
+                interfaces and
+                <strong class="text-main font-medium">Three.js</strong> 3D web
+                experiences to
+                <strong class="text-main font-medium">Python</strong> backend
+                systems,
+                <strong class="text-main font-medium"
+                  >PostgreSQL/Supabase</strong
+                >
+                databases, and automated Google Apps Script workflows.
+              </p>
+              <div class="space-y-2.5 pt-1 border-t border-theme">
+                <p>
+                  <strong class="text-main font-medium">Education:</strong> BS
+                  in Computer Engineering (5th Semester), CECOS University,
+                  Peshawar.
+                </p>
+                <p>
+                  <strong class="text-main font-medium">Co-Founder:</strong>
+                  <span class="text-main">xSypher</span> — Cybersecurity &amp;
+                  technology editorial platform covering critical CVEs and
+                  threat intelligence.
+                </p>
+                <p>
+                  <strong class="text-main font-medium"
+                    >Internships &amp; Environment:</strong
+                  >
+                  Full-Stack Intern at
+                  <span class="text-main">Swynex Technologies</span> &amp;
+                  Python Intern at <span class="text-main">CodeAlpha</span>;
+                  daily-driver on Kali Linux &amp; Windows 10.
+                </p>
+              </div>
+              <p class="pt-1">
+                Curious about my work? Ask
+                <strong class="text-lime-400 font-medium">TJ AI</strong> — my
+                interactive portfolio guide — or inspect my repositories
+                directly.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <button
+                  type="button"
+                  id="openAiFromIntro"
+                  class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors"
+                >
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                  <span>Ask TJ AI</span>
+                </button>
+                <a
+                  href="./assets/docs/Tariq-Jameel-CV.pdf"
+                  download="Tariq-Jameel-CV.pdf"
+                  class="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors"
+                >
+                  <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                  <span>Download CV</span>
+                </a>
+                <a
+                  href="https://github.com/tariq-jameel-2024"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors"
+                >
+                  <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/tariq-jameel-dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors"
+                >
+                  <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Infinite Tech Stack Marquee -->
+        <div
+          class="mt-20 border-y border-theme py-5 overflow-hidden surface-secondary"
+        >
+          <div
+            class="marquee-track flex items-center gap-12 text-xs sm:text-sm font-medium tracking-wide text-sub"
+          >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >JavaScript</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >TypeScript</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>React
+              19</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Python
+              3</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Tailwind CSS</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Three.js</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >PostgreSQL</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Supabase</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Google
+              Apps Script</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Kali
+              Linux</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Git
+              &amp; GitHub</span
+            >
+            <!-- Seamless Loop Duplicate -->
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >JavaScript</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >TypeScript</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>React
+              19</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Python
+              3</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Tailwind CSS</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Three.js</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >PostgreSQL</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span
+              >Supabase</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Google
+              Apps Script</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Kali
+              Linux</span
+            >
+            <span class="flex items-center gap-2"
+              ><span class="w-1.5 h-1.5 rounded-full bg-lime-400"></span>Git
+              &amp; GitHub</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. "ENGINEER." ORBITAL SHOWCASE (00:07) ================= -->
+      <section
+        id="engineer"
+        class="relative py-28 sm:py-40 overflow-hidden surface-bg"
+      >
+        <div class="absolute inset-0 pointer-events-none">
+          <div
+            class="orbital-ring orbital-ring-pulse w-[300px] h-[300px] sm:w-[460px] sm:h-[460px]"
+          ></div>
+          <div
+            class="orbital-ring w-[520px] h-[520px] sm:w-[760px] sm:h-[760px] orbital-ring-dashed"
+          ></div>
+          <div
+            class="orbital-ring w-[780px] h-[780px] sm:w-[1060px] sm:h-[1060px] orbital-ring-reverse opacity-70"
+          ></div>
+          <!-- Live Orbiting Satellites -->
+          <div class="hidden sm:block orbit-track orbit-track-a">
+            <span
+              class="orbit-dot w-3.5 h-3.5 bg-lime-400 shadow-[0_0_24px_#a3e635]"
+            ></span>
+            <span
+              class="orbit-dot w-2.5 h-2.5 bg-white/90 shadow-[0_0_16px_#ffffff]"
+              style="top: auto; bottom: -5px"
+            ></span>
+          </div>
+          <div class="hidden sm:block orbit-track orbit-track-b">
+            <span
+              class="orbit-dot w-3 h-3 bg-orange-500 shadow-[0_0_22px_#f97316]"
+            ></span>
+            <span
+              class="orbit-dot w-2.5 h-2.5 bg-cyan-400 shadow-[0_0_18px_#22d3ee]"
+              style="top: auto; bottom: -5px"
+            ></span>
+          </div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div
+            class="relative min-h-[420px] sm:min-h-[520px] flex flex-col items-center justify-center"
+          >
+            <!-- Floating Mini Cards continuously bobbing in 3D space -->
+            <a
+              href="https://xsypher.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden lg:block absolute left-2 top-2 w-64 rounded-xl overflow-hidden surface-card shadow-2xl float-card-a group"
+            >
+              <div class="relative">
+                <img
+                  src="./assets/images/project-xsypher.webp"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  alt="xSypher preview"
+                  class="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div
+                  class="absolute top-2.5 left-2.5 px-2.5 py-1.5 rounded-lg bg-[#09090b]/90 border border-rose-500/35 backdrop-blur-sm"
+                >
+                  <img
+                    src="./assets/images/xsypher-logo.webp"
+                    width="163"
+                    height="31"
+                    loading="lazy"
+                    decoding="async"
+                    alt="xSypher logo"
+                    class="h-3.5 w-auto object-contain"
+                  />
+                </div>
+              </div>
+              <div
+                class="px-3.5 py-2.5 flex items-center justify-between text-[11px]"
+              >
+                <span class="font-medium text-main">xsypher.com</span>
+                <span class="text-rose-400">Cybersecurity ↗</span>
+              </div>
+            </a>
+
+            <a
+              href="https://tariq-jameel-2024.github.io/gymnova/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden lg:block absolute right-4 top-6 w-60 rounded-xl overflow-hidden surface-card shadow-2xl float-card-b group"
+            >
+              <div class="relative">
+                <img
+                  src="./assets/images/project-gymnova.webp"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Gymnova live preview"
+                  class="w-full h-32 object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div
+                  class="absolute top-2 left-2 px-2 py-1 rounded-lg bg-[#fffaf5]/95 border border-orange-500/30 shadow"
+                >
+                  <img
+                    src="./assets/images/gymnova-logo.webp"
+                    width="266"
+                    height="78"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Gymnova logo"
+                    class="h-4 w-auto object-contain"
+                  />
+                </div>
+              </div>
+              <div
+                class="px-3.5 py-2.5 flex items-center justify-between text-[11px]"
+              >
+                <span class="font-medium text-main">Gymnova</span>
+                <span class="text-orange-400">Live Site ↗</span>
+              </div>
+            </a>
+
+            <a
+              href="https://tariq-jameel-2024.github.io/venture-pakistan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden lg:block absolute right-10 bottom-2 w-64 rounded-xl overflow-hidden surface-card shadow-2xl float-card-c group"
+            >
+              <img
+                src="./assets/images/project-venture.webp"
+                width="960"
+                height="540"
+                loading="lazy"
+                decoding="async"
+                alt="Venture Pakistan preview"
+                class="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div
+                class="px-3.5 py-2.5 flex items-center justify-between text-[11px]"
+              >
+                <span class="font-medium text-main">Venture Pakistan</span>
+                <span class="text-cyan-400">React 19 + Supabase</span>
+              </div>
+            </a>
+
+            <div class="reveal-scale text-center max-w-3xl mx-auto px-2">
+              <p
+                class="text-[10px] sm:text-xs font-medium tracking-[0.28em] uppercase text-sub mb-3"
+              >
+                All I Build Starts With
+              </p>
+              <h2
+                class="font-display font-extrabold uppercase tracking-[-0.03em] text-5xl sm:text-7xl lg:text-8xl xl:text-[104px] leading-none metallic-text"
+              >
+                ENGINEER<span style="-webkit-text-fill-color: #a3e635">.</span>
+              </h2>
+              <p class="mt-4 text-xs sm:text-sm text-sub max-w-md mx-auto">
+                Interactive web apps, automated workflows &amp; resilient
+                zero-dependency software.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5 mt-10 w-full lg:hidden">
+              <a
+                href="#projects"
+                class="rounded-lg overflow-hidden surface-card"
+              >
+                <img
+                  src="./assets/images/project-gymnova.webp"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Gymnova"
+                  class="w-full h-20 object-cover object-top"
+                />
+              </a>
+              <a
+                href="#projects"
+                class="rounded-lg overflow-hidden surface-card"
+              >
+                <img
+                  src="./assets/images/project-venture.webp"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Venture Pakistan"
+                  class="w-full h-20 object-cover"
+                />
+              </a>
+              <a
+                href="#projects"
+                class="rounded-lg overflow-hidden surface-card"
+              >
+                <img
+                  src="./assets/images/project-xsypher.webp"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  decoding="async"
+                  alt="xSypher"
+                  class="w-full h-20 object-cover"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. "WHAT I CAN DO" WITH LIVE FALLING AUTUMN LEAVES (00:08-00:09) ================= -->
+      <section
+        id="services"
+        class="relative py-24 sm:py-32 border-t border-theme overflow-hidden surface-bg"
+      >
+        <!-- Live 60fps Drifting & Falling Autumn Leaves Canvas -->
+        <canvas id="leavesCanvas" aria-hidden="true"></canvas>
+
+        <!-- Warm breathing orange ambient glow -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden z-0">
+          <div
+            class="warm-glow-breathe absolute -left-24 top-1/4 w-[420px] h-[420px] rounded-full blur-[120px]"
+            style="
+              background: radial-gradient(circle, #ea580c, transparent 70%);
+            "
+          ></div>
+          <div
+            class="warm-glow-breathe absolute right-0 bottom-10 w-[360px] h-[360px] rounded-full blur-[110px]"
+            style="
+              background: radial-gradient(circle, #f97316, transparent 70%);
+              animation-delay: -3.5s;
+            "
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div
+            class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14"
+          >
+            <p
+              class="text-xs tracking-[0.2em] uppercase text-orange-500 font-medium"
+            >
+              01 — Capabilities
+            </p>
+            <h2
+              class="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-left sm:text-right text-main"
+            >
+              WHAT I<br />CAN DO
+            </h2>
+          </div>
+
+          <div
+            id="servicesAccordion"
+            class="border-t border-theme divide-y divide-[var(--border-subtle)] backdrop-blur-[2px]"
+          >
+            <div class="accordion-item reveal open group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >01</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Full Stack Development</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Architecting responsive full-stack web apps from database
+                    schema to polished UI — using React 19, TypeScript, Tailwind
+                    CSS, PostgreSQL/Supabase, or ultra-fast zero-build
+                    HTML/CSS/JS architectures.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >React 19</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >TypeScript</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >PostgreSQL / Supabase</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >REST APIs</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item reveal group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >02</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Frontend &amp; 3D Interactive Experiences</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Building dark-mode minimalist portfolios, Three.js
+                    interactive hero scenes, mouse-parallax depth layers, 3D
+                    tilt cards, and dual dark/light theme systems with crisp
+                    mobile responsiveness.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Three.js r128</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Tailwind CSS</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Motion &amp; Parallax</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item reveal group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >03</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Python &amp; Backend Systems</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Developing clean, zero-dependency Python 3 web servers, RBAC
+                    portals, CLI/Web dual-mode utilities, CSV/JSON reporting
+                    pipelines, and comprehensive
+                    <code class="text-main">unittest</code> QA suites.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Python 3 stdlib</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >RBAC &amp; Validation</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Unit Testing</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item reveal group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >04</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Workflow Automation &amp; Integrations</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Connecting static frontends to live Google Sheets webhooks
+                    via Apps Script, automated daily status digest emails,
+                    offline localStorage fallbacks, and 1-click WhatsApp
+                    customer handoffs.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Google Apps Script</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Webhooks</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >WhatsApp Automation</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item reveal group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >05</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Cybersecurity &amp; Tech Editorial</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Co-founding and publishing threat intelligence and CVE
+                    breakdowns at xSypher, applying security-first engineering
+                    habits like checksum verification, strict input validation,
+                    and Kali Linux tooling.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >CVE Research</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Kali Linux</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Secure Coding</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item reveal group">
+              <button
+                type="button"
+                class="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all"
+              >
+                <div class="flex items-baseline gap-5 sm:gap-10">
+                  <span class="font-mono text-xs sm:text-sm text-orange-500"
+                    >06</span
+                  >
+                  <span
+                    class="font-grotesk font-semibold uppercase tracking-wide text-base sm:text-xl lg:text-2xl text-main"
+                    >Tools, DevOps &amp; Deployment</span
+                  >
+                </div>
+                <i
+                  data-lucide="arrow-right"
+                  class="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0"
+                ></i>
+              </button>
+              <div class="accordion-body">
+                <div
+                  class="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3"
+                >
+                  <p>
+                    Shipping reliable deployments via GitHub Pages, Render,
+                    PR-driven CI workflows, Repomix repository bundling, and
+                    automated QA verification reports.
+                  </p>
+                  <div class="flex flex-wrap gap-2 text-[11px]">
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >GitHub Pages</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Render</span
+                    >
+                    <span
+                      class="px-2.5 py-1 rounded-full border border-theme text-main"
+                      >Git &amp; PR Workflows</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. "SELECTED WORK" SHOWCASE (00:09-00:11) ================= -->
+      <section
+        id="projects"
+        class="relative py-24 sm:py-32 border-t border-theme surface-bg"
+      >
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div
+            class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16"
+          >
+            <div>
+              <p
+                class="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2"
+              >
+                02 — Portfolio
+              </p>
+              <h2
+                class="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-none tracking-tight text-main"
+              >
+                SELECTED WORK
+              </h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2" id="projectFilters">
+              <button
+                type="button"
+                data-filter="all"
+                class="filter-btn px-4 py-2 rounded-full text-xs font-medium bg-lime-400 text-black transition-all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                data-filter="fullstack"
+                class="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all"
+              >
+                Full-Stack
+              </button>
+              <button
+                type="button"
+                data-filter="web3d"
+                class="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all"
+              >
+                3D &amp; Automation
+              </button>
+              <button
+                type="button"
+                data-filter="python"
+                class="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all"
+              >
+                Python &amp; Security
+              </button>
+            </div>
+          </div>
+
+          <div id="projectsList" class="space-y-20 sm:space-y-28">
+            <!-- PROJECT 1: GYMNOVA -->
+            <article
+              class="project-row reveal-left grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              data-category="web3d fullstack"
+            >
+              <div class="lg:col-span-7">
+                <div
+                  class="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group cursor-pointer relative"
+                  data-project-id="gymnova"
+                >
+                  <img
+                    src="./assets/images/project-gymnova.webp"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Gymnova 3D Fitness Platform"
+                    class="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700"
+                  />
+                  <div
+                    class="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#fffaf5]/95 border border-orange-500/35 shadow-lg"
+                  >
+                    <img
+                      src="./assets/images/gymnova-logo.webp"
+                      width="266"
+                      height="78"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Gymnova exact logo"
+                      class="h-6 sm:h-7 w-auto object-contain"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-5 space-y-4">
+                <p
+                  class="text-[11px] font-mono tracking-[0.2em] uppercase text-orange-400"
+                >
+                  01 / 3D Web &amp; Automation
+                </p>
+                <a
+                  href="https://tariq-jameel-2024.github.io/gymnova/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center px-4 py-2 rounded-xl bg-[#fffaf5] border border-orange-500/35 hover:border-orange-500 transition-colors shadow-lg"
+                >
+                  <img
+                    src="./assets/images/gymnova-logo.webp"
+                    width="266"
+                    height="78"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Gymnova"
+                    class="h-8 sm:h-9 w-auto object-contain"
+                  />
+                </a>
+                <p class="text-sm text-sub leading-relaxed">
+                  A zero-build, 3D animated dark-theme fitness &amp; coaching
+                  web platform powered by Three.js r128. Includes an interactive
+                  BMI calculator, 3-step Goal Quiz, Member Hub drawer, and free
+                  Google Sheets + Apps Script booking automation with 8:00 AM
+                  daily morning reports.
+                </p>
+                <div class="flex flex-wrap gap-2 text-[11px] text-sub">
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Three.js r128</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Tailwind CSS</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Apps Script Webhook</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >GitHub Pages</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://tariq-jameel-2024.github.io/gymnova/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors"
+                  >
+                    <span>Live Site</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <button
+                    type="button"
+                    data-project-id="gymnova"
+                    class="open-project-modal magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors"
+                  >
+                    <span>Case Study</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: VENTURE PAKISTAN -->
+            <article
+              class="project-row reveal-right grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              data-category="fullstack"
+            >
+              <div class="lg:col-span-5 order-2 lg:order-1 space-y-4">
+                <p
+                  class="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400"
+                >
+                  02 / Full-Stack Travel App
+                </p>
+                <h3
+                  class="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main"
+                >
+                  VENTURE PAKISTAN
+                </h3>
+                <p class="text-sm text-sub leading-relaxed">
+                  "Travel with Tariq" — a full-stack travel planning web app for
+                  exploring northern Pakistan destinations like Hunza Valley.
+                  Built with React 19, TypeScript, Tailwind CSS v4, and
+                  PostgreSQL/Supabase, featuring a group trip cost estimator,
+                  WhatsApp booking handoff, and Sigma AI travel concierge.
+                </p>
+                <div class="flex flex-wrap gap-2 text-[11px] text-sub">
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >React 19</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >TypeScript</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >PostgreSQL / Supabase</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Sigma AI</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://tariq-jameel-2024.github.io/venture-pakistan/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors"
+                  >
+                    <span>Live Site</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <button
+                    type="button"
+                    data-project-id="venture"
+                    class="open-project-modal magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-cyan-400/60 transition-colors"
+                  >
+                    <span>Case Study</span>
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-7 order-1 lg:order-2">
+                <div
+                  class="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group cursor-pointer"
+                  data-project-id="venture"
+                >
+                  <img
+                    src="./assets/images/project-venture.webp"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Venture Pakistan Travel App"
+                    class="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 3: XSYPHER -->
+            <article
+              class="project-row reveal-left grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              data-category="python fullstack"
+            >
+              <div class="lg:col-span-7">
+                <div
+                  class="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group cursor-pointer relative"
+                  data-project-id="xsypher"
+                >
+                  <img
+                    src="./assets/images/project-xsypher.webp"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    alt="xSypher Cybersecurity Platform"
+                    class="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700"
+                  />
+                  <div
+                    class="absolute top-4 left-4 px-3.5 py-2 rounded-xl bg-[#09090b]/90 border border-rose-500/40 backdrop-blur-md shadow-lg"
+                  >
+                    <img
+                      src="./assets/images/xsypher-logo.webp"
+                      width="163"
+                      height="31"
+                      loading="lazy"
+                      decoding="async"
+                      alt="xSypher exact logo"
+                      class="h-5 sm:h-6 w-auto object-contain"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-5 space-y-4">
+                <p
+                  class="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500"
+                >
+                  03 / Cybersecurity Editorial
+                </p>
+                <a
+                  href="https://xsypher.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center px-4 py-2.5 rounded-xl bg-[#0a0a0c] border border-rose-500/35 hover:border-rose-500 transition-colors shadow-lg"
+                >
+                  <img
+                    src="./assets/images/xsypher-logo.webp"
+                    width="163"
+                    height="31"
+                    loading="lazy"
+                    decoding="async"
+                    alt="xSypher"
+                    class="h-6 sm:h-7 w-auto object-contain"
+                  />
+                </a>
+                <p class="text-sm text-sub leading-relaxed">
+                  Co-founded cybersecurity and technology editorial platform
+                  delivering sharp analysis on critical CVEs, threat
+                  intelligence, and modern security engineering inside a
+                  high-contrast dark &amp; crimson reading experience.
+                </p>
+                <div class="flex flex-wrap gap-2 text-[11px] text-sub">
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Co-Founder</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >CVE Analysis</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >xsypher.com</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://xsypher.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-semibold hover:bg-rose-500 transition-colors"
+                  >
+                    <span>Visit xSypher.com</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <button
+                    type="button"
+                    data-project-id="xsypher"
+                    class="open-project-modal magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-rose-500/60 transition-colors"
+                  >
+                    <span>Case Study</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 4: PYTHON ENGINEERING SUITE -->
+            <article
+              class="project-row reveal-right grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              data-category="python"
+            >
+              <div class="lg:col-span-5 order-2 lg:order-1 space-y-4">
+                <p
+                  class="text-[11px] font-mono tracking-[0.2em] uppercase text-amber-400"
+                >
+                  04 / Zero-Dependency Python Suite
+                </p>
+                <h3
+                  class="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main"
+                >
+                  INTERNSHIP SYSTEMS
+                </h3>
+                <p class="text-sm text-sub leading-relaxed">
+                  Production-tested Python 3 stdlib applications shipped during
+                  Swynex Technologies &amp; CodeAlpha internships: an RBAC
+                  Recruitment Portal with SHA-256 verified inputs (6/6 tests), a
+                  Dual Web/CLI Chatbot (16/16 tests), and a Stock Portfolio
+                  Tracker with CSV/TXT export (18/18 tests).
+                </p>
+                <div class="flex flex-wrap gap-2 text-[11px] text-sub">
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Python 3 stdlib</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >http.server</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >40/40 unittest</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >RBAC &amp; SHA-256</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-400 text-black text-xs font-semibold hover:bg-amber-300 transition-colors"
+                  >
+                    <span>View Repository</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <button
+                    type="button"
+                    data-project-id="pythonSuite"
+                    class="open-project-modal magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-amber-400/60 transition-colors"
+                  >
+                    <span>All 3 Repos</span>
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-7 order-1 lg:order-2">
+                <div
+                  class="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl p-5 sm:p-7 font-mono text-xs sm:text-[13px] leading-relaxed bg-[#0a0a0d] text-zinc-200 border border-white/10"
+                >
+                  <div
+                    class="flex items-center justify-between pb-4 mb-4 border-b border-white/10"
+                  >
+                    <div class="flex items-center gap-2">
+                      <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                      <span
+                        class="w-2.5 h-2.5 rounded-full bg-amber-400"
+                      ></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-lime-400"></span>
+                      <span class="ml-2 text-[11px] text-zinc-400"
+                        >tariq@kali:~/internships$ python3 -m unittest</span
+                      >
+                    </div>
+                    <span
+                      class="text-[10px] px-2 py-0.5 rounded bg-lime-400/15 text-lime-400 animate-pulse"
+                      >40 / 40 PASS</span
+                    >
+                  </div>
+                  <div class="space-y-2 text-zinc-300">
+                    <p>
+                      <span class="text-lime-400">✓</span>
+                      swynex-task04-recruitment-demo —
+                      <span class="text-zinc-400"
+                        >RBAC + SHA-256 + 6/6 tests</span
+                      >
+                    </p>
+                    <p>
+                      <span class="text-lime-400">✓</span>
+                      CodeAlpha_BasicChatbot —
+                      <span class="text-zinc-400"
+                        >Web UI + CLI + 16/16 tests</span
+                      >
+                    </p>
+                    <p>
+                      <span class="text-lime-400">✓</span>
+                      CodeAlpha_StockPortfolioTracker —
+                      <span class="text-zinc-400"
+                        >CSV/TXT Export + 18/18 tests</span
+                      >
+                    </p>
+                    <div
+                      class="pt-3 mt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400"
+                    >
+                      <span
+                        >Dependencies: 0 external packages (100% stdlib)</span
+                      >
+                      <span class="text-lime-400"
+                        >Status: Production Verified</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 5: LIFECARE ACADEMY -->
+            <article
+              class="project-row reveal-left grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              data-category="fullstack"
+            >
+              <div class="lg:col-span-7">
+                <div
+                  class="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group cursor-pointer relative"
+                  data-project-id="lifecare"
+                >
+                  <img
+                    src="./assets/images/project-lifecare.webp"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    alt="LifeCare Academy occupational health and safety consultancy homepage"
+                    class="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <div
+                    class="hidden absolute inset-0 items-center justify-center bg-[#0b1730] text-white"
+                  >
+                    <div class="text-center px-6">
+                      <p
+                        class="font-display font-extrabold text-2xl sm:text-3xl"
+                      >
+                        LifeCare Academy
+                      </p>
+                      <p class="mt-2 text-xs text-slate-300">
+                        Occupational Health and Safety Consultancy
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#0b1730] border border-cyan-300/20 shadow-lg"
+                  >
+                    <img
+                      src="./assets/images/lifecare-logo.webp"
+                      width="352"
+                      height="70"
+                      loading="lazy"
+                      decoding="async"
+                      alt="LifeCare Academy exact logo"
+                      class="h-7 sm:h-8 w-auto object-contain"
+                      onerror="
+                        this.hidden = true;
+                        this.nextElementSibling.hidden = false;
+                      "
+                    />
+                    <span
+                      class="hidden text-xs font-bold tracking-wide text-white"
+                      >LifeCare Academy</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-5 space-y-4">
+                <p
+                  class="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400"
+                >
+                  05 / Occupational Health &amp; Safety
+                </p>
+                <a
+                  href="https://lifecareacademy.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center px-4 py-2 rounded-xl bg-[#0b1730] border border-cyan-300/20 hover:border-cyan-300/50 transition-colors shadow-lg"
+                >
+                  <img
+                    src="./assets/images/lifecare-logo.webp"
+                    width="352"
+                    height="70"
+                    loading="lazy"
+                    decoding="async"
+                    alt="LifeCare Academy"
+                    class="h-8 sm:h-9 w-auto object-contain"
+                    onerror="
+                      this.hidden = true;
+                      this.nextElementSibling.hidden = false;
+                    "
+                  />
+                  <span
+                    class="hidden text-sm font-extrabold tracking-wide text-white"
+                    >LifeCare Academy</span
+                  >
+                </a>
+                <p class="text-sm text-sub leading-relaxed">
+                  LifeCare Academy is an occupational health and safety
+                  consultancy and approved training center featuring OTHM, IOSH,
+                  OSHA, AOSH, NEBOSH IGC, First Aid, and ISO-related programs.
+                </p>
+                <div class="flex flex-wrap gap-2 text-[11px] text-sub">
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Next.js</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >TypeScript</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >HTML / CSS / JS</span
+                  >
+                  <span class="px-2.5 py-1 rounded-md border border-theme"
+                    >Vercel</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://lifecareacademy.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors"
+                  >
+                    <span>Live Site</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <a
+                    href="https://github.com/tariq-jameel-2024/lifecareacademy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-cyan-400/60 transition-colors"
+                  >
+                    <span>GitHub</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                  <button
+                    type="button"
+                    data-project-id="lifecare"
+                    class="open-project-modal magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-cyan-400/60 transition-colors"
+                  >
+                    <span>Case Study</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. "INSIDE THE ENGINEERING." BENTO SECTION (00:12) ================= -->
+      <section
+        class="relative py-24 sm:py-32 border-t border-theme surface-secondary"
+      >
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div
+            class="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-14"
+          >
+            <div class="lg:col-span-7">
+              <h2
+                class="font-display font-extrabold uppercase text-2xl sm:text-6xl leading-[0.94] tracking-tight text-main"
+              >
+                INSIDE THE<br />ENGINEERING<span class="text-lime-400">.</span>
+              </h2>
+            </div>
+            <div class="lg:col-span-5 text-sm text-sub leading-relaxed">
+              Every project is built with measurable reliability — zero bloated
+              dependencies where stdlib shines, automated test verification, and
+              clean modular architecture.
+            </div>
+          </div>
+
+          <!-- 4-Column Metric Strip with Animated Count-Up -->
+          <div
+            class="reveal grid grid-cols-2 lg:grid-cols-4 border-y border-theme divide-y sm:divide-y-0 sm:divide-x divide-[var(--border-subtle)] mb-12"
+          >
+            <div class="p-5 sm:p-6">
+              <span class="font-mono text-[11px] text-sub">01</span>
+              <p
+                class="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main"
+              >
+                <span class="count-up" data-target="40">0</span>+ Unit Tests
+              </p>
+              <p class="text-xs text-sub mt-1">Verified across Python suites</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <span class="font-mono text-[11px] text-sub">02</span>
+              <p
+                class="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main"
+              >
+                <span class="count-up" data-target="5">0</span> Flagship Apps
+              </p>
+              <p class="text-xs text-sub mt-1">Three.js, React 19, Supabase</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <span class="font-mono text-[11px] text-sub">03</span>
+              <p
+                class="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main"
+              >
+                <span class="count-up" data-target="2">0</span> Internships
+              </p>
+              <p class="text-xs text-sub mt-1">Swynex &amp; CodeAlpha</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <span class="font-mono text-[11px] text-sub">04</span>
+              <p
+                class="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main"
+              >
+                <span class="count-up" data-target="100">0</span>% stdlib QA
+              </p>
+              <p class="text-xs text-sub mt-1">xSypher CVE &amp; RBAC rigor</p>
+            </div>
+          </div>
+
+          <!-- Interactive Architecture Explorer Bento -->
+          <div
+            class="reveal-scale grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch"
+          >
+            <div
+              class="lg:col-span-5 surface-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex flex-wrap gap-2 mb-6" id="archTabs">
+                  <button
+                    type="button"
+                    data-arch="web3d"
+                    class="arch-tab px-3 py-1.5 rounded-full text-[11px] font-mono bg-lime-400 text-black font-semibold transition-all"
+                  >
+                    01 / WEB &amp; 3D
+                  </button>
+                  <button
+                    type="button"
+                    data-arch="automation"
+                    class="arch-tab px-3 py-1.5 rounded-full text-[11px] font-mono border border-theme text-sub hover:text-main transition-all"
+                  >
+                    02 / AUTOMATION
+                  </button>
+                  <button
+                    type="button"
+                    data-arch="python"
+                    class="arch-tab px-3 py-1.5 rounded-full text-[11px] font-mono border border-theme text-sub hover:text-main transition-all"
+                  >
+                    03 / PYTHON QA
+                  </button>
+                </div>
+                <h3
+                  id="archTitle"
+                  class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-main"
+                >
+                  MODULAR 3D FRONTEND ENGINE
+                </h3>
+                <p id="archDesc" class="mt-3 text-sm text-sub leading-relaxed">
+                  Zero-build static architecture combining GPU-accelerated
+                  Three.js r128 scenes, responsive Tailwind CSS layouts, and
+                  persistent dark/light theme preferences for instant GitHub
+                  Pages loading.
+                </p>
+              </div>
+              <div
+                id="archTags"
+                class="mt-6 pt-5 border-t border-theme flex flex-wrap gap-2 text-[11px] font-mono text-lime-400"
+              >
+                <span>#ThreeJS</span><span>#Parallax3D</span
+                ><span>#ZeroBuild</span><span>#60FPS</span>
+              </div>
+            </div>
+
+            <div
+              class="lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between"
+            >
+              <div
+                class="flex items-center justify-between text-[11px] font-mono text-sub pb-4 border-b border-theme"
+              >
+                <span id="archHeaderLabel">LIVE SYSTEM BLUEPRINT</span>
+                <span class="inline-flex items-center gap-1.5 text-lime-400"
+                  ><span
+                    class="w-1.5 h-1.5 rounded-full bg-lime-400 animate-pulse"
+                  ></span
+                  >ACTIVE</span
+                >
+              </div>
+              <div
+                id="archNodes"
+                class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6"
+              ></div>
+              <div
+                class="architecture-code rounded-xl p-4 bg-black/50 border border-white/10 font-mono text-xs text-zinc-300 overflow-x-auto"
+              >
+                <pre id="archCode" class="whitespace-pre-wrap"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. EXPERIENCE TIMELINE WITH ANIMATED RAIL (00:13) ================= -->
+      <section
+        id="experience"
+        class="relative py-24 sm:py-32 border-t border-theme surface-bg"
+      >
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="reveal mb-14">
+            <p
+              class="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2"
+            >
+              03 — Journey
+            </p>
+            <h2
+              class="font-display font-extrabold uppercase text-3xl sm:text-6xl tracking-tight text-main"
+            >
+              EXPERIENCE
+            </h2>
+          </div>
+
+          <div id="timelineContainer" class="relative pl-6 sm:pl-10">
+            <!-- Vertical rail that fills dynamically on scroll -->
+            <div
+              class="absolute left-0 top-0 bottom-0 w-[2px] bg-[var(--border-subtle)] rounded-full"
+            ></div>
+            <div id="timelineRailFill" class="rounded-full"></div>
+
+            <div
+              class="divide-y divide-[var(--border-subtle)] border-y border-theme"
+            >
+              <div
+                class="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start"
+              >
+                <div
+                  class="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-lime-400"
+                >
+                  Dec 2026
+                </div>
+                <div class="md:col-span-9 space-y-2">
+                  <h3
+                    class="font-grotesk font-semibold text-lg sm:text-xl text-main"
+                  >
+                    Full-Stack &amp; Python Intern — Swynex Technologies &amp;
+                    CodeAlpha
+                  </h3>
+                  <p class="text-sm text-sub leading-relaxed max-w-3xl">
+                    Built a zero-dependency RBAC recruitment portal with SHA-256
+                    input verification (Swynex Task 04) alongside three
+                    CodeAlpha Python deliverables (Hangman, Web/CLI Chatbot,
+                    Stock Portfolio Tracker) totaling 40 passing automated
+                    <code class="text-main">unittest</code> cases.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start"
+              >
+                <div
+                  class="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-main"
+                >
+                  Late 2026
+                </div>
+                <div class="md:col-span-9 space-y-2">
+                  <h3
+                    class="font-grotesk font-semibold text-lg sm:text-xl text-main"
+                  >
+                    Co-Founder at xSypher &amp; Creator of Gymnova + Venture
+                    Pakistan
+                  </h3>
+                  <p class="text-sm text-sub leading-relaxed max-w-3xl">
+                    Co-founded xSypher to publish cybersecurity CVE
+                    intelligence, launched Gymnova with Three.js and automated
+                    Google Sheets booking workflows, and architected Venture
+                    Pakistan using React 19, TypeScript, and Supabase.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start"
+              >
+                <div
+                  class="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-sub"
+                >
+                  2024 — Present
+                </div>
+                <div class="md:col-span-9 space-y-2">
+                  <h3
+                    class="font-grotesk font-semibold text-lg sm:text-xl text-main"
+                  >
+                    BS Computer Engineering — CECOS University, Peshawar
+                  </h3>
+                  <p class="text-sm text-sub leading-relaxed max-w-3xl">
+                    5th-semester undergraduate focusing on software engineering,
+                    full-stack web architecture, Python automation, and
+                    Linux-based security workflows.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. CONTACT SECTION ================= -->
+      <section
+        id="contact"
+        class="relative py-24 sm:py-32 border-t border-theme surface-secondary"
+      >
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="reveal-left lg:col-span-5 space-y-5">
+              <p
+                class="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium"
+              >
+                04 — Get In Touch
+              </p>
+              <h2
+                class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-tight tracking-tight text-main"
+              >
+                LET'S BUILD SOMETHING SHARP.
+              </h2>
+              <p class="text-sm text-sub leading-relaxed">
+                Have a website, full-stack web app, or Python automation idea?
+                Send a message below or reach out directly via GitHub and
+                LinkedIn.
+              </p>
+              <div class="space-y-3 pt-2 text-sm">
+                <a
+                  href="mailto:jameeltariq014@gmail.com"
+                  class="flex items-center gap-3 text-sub hover:text-main transition-colors"
+                >
+                  <i data-lucide="mail" class="w-4 h-4 text-lime-400"></i>
+                  <span>jameeltariq014@gmail.com</span>
+                </a>
+                <a
+                  href="https://github.com/tariq-jameel-2024"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-3 text-sub hover:text-main transition-colors"
+                >
+                  <i data-lucide="github" class="w-4 h-4 text-lime-400"></i>
+                  <span>github.com/tariq-jameel-2024</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/tariq-jameel-dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-3 text-sub hover:text-main transition-colors"
+                >
+                  <i data-lucide="linkedin" class="w-4 h-4 text-lime-400"></i>
+                  <span>linkedin.com/in/tariq-jameel-dev</span>
+                </a>
+              </div>
+            </div>
+
+            <form
+              id="contactForm"
+              class="reveal-right lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 space-y-5"
+              novalidate
+            >
+              <input
+                type="checkbox"
+                name="botcheck"
+                class="hidden"
+                tabindex="-1"
+                autocomplete="off"
+              />
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    for="contactName"
+                    class="block text-xs font-medium uppercase tracking-wider text-sub mb-2"
+                    >Your Name</label
+                  >
+                  <input
+                    id="contactName"
+                    type="text"
+                    required
+                    placeholder="e.g. Ali Khan"
+                    class="w-full px-4 py-3 rounded-xl bg-black/30 border border-theme text-sm text-main focus:outline-none focus:border-lime-400 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="contactEmail"
+                    class="block text-xs font-medium uppercase tracking-wider text-sub mb-2"
+                    >Email Address</label
+                  >
+                  <input
+                    id="contactEmail"
+                    type="email"
+                    required
+                    placeholder="you@example.com"
+                    class="w-full px-4 py-3 rounded-xl bg-black/30 border border-theme text-sm text-main focus:outline-none focus:border-lime-400 transition-colors"
+                  />
+                </div>
+              </div>
+              <div>
+                <label
+                  for="contactProject"
+                  class="block text-xs font-medium uppercase tracking-wider text-sub mb-2"
+                  >Project Type</label
+                >
+                <select
+                  id="contactProject"
+                  class="w-full px-4 py-3 rounded-xl bg-[#0e0e11] border border-theme text-sm text-main focus:outline-none focus:border-lime-400 transition-colors"
+                >
+                  <option value="Full-Stack Web App">Full-Stack Web App</option>
+                  <option value="3D / Animated Portfolio">
+                    3D / Animated Portfolio
+                  </option>
+                  <option value="Python Backend / Automation">
+                    Python Backend / Automation
+                  </option>
+                  <option value="Internship / Collaboration">
+                    Internship / Collaboration
+                  </option>
+                </select>
+              </div>
+              <div>
+                <label
+                  for="contactMessage"
+                  class="block text-xs font-medium uppercase tracking-wider text-sub mb-2"
+                  >Message</label
+                >
+                <textarea
+                  id="contactMessage"
+                  rows="4"
+                  required
+                  placeholder="Tell me about your project timeline and goals..."
+                  class="w-full px-4 py-3 rounded-xl bg-black/30 border border-theme text-sm text-main focus:outline-none focus:border-lime-400 transition-colors resize-none"
+                ></textarea>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <p
+                  id="formFeedback"
+                  class="text-xs text-lime-400 hidden"
+                  aria-live="polite"
+                ></p>
+                <button
+                  id="contactSubmit"
+                  type="submit"
+                  class="magnetic-btn ml-auto inline-flex items-center gap-2 px-6 py-3 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors disabled:cursor-not-allowed disabled:opacity-70"
+                >
+                  <span id="contactSubmitLabel">Send Message</span>
+                  <i data-lucide="send" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= 9. GIANT FOOTER NAME (00:14) ================= -->
+    <footer
+      class="relative pt-16 pb-24 sm:pb-16 border-t border-theme overflow-hidden surface-bg"
+    >
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+        <div class="reveal-scale select-none pointer-events-none">
+          <p class="footer-wordmark font-display font-extrabold uppercase">
+            TARIQ JAMEEL
+          </p>
+        </div>
+        <div
+          class="mt-8 pt-6 border-t border-theme flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sub"
+        >
+          <p>© 2026 Tariq Jameel. Crafted with precision.</p>
+          <div class="flex items-center gap-6">
+            <a href="#home" class="hover:text-main transition-colors"
+              >Back to top ↑</a
+            >
+            <a
+              href="https://github.com/tariq-jameel-2024"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:text-main transition-colors"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/tariq-jameel-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:text-main transition-colors"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= 10. FLOATING GREEN "Ask TJ AI" PILL & DRAWER ================= -->
+    <button
+      id="aiLauncher"
+      type="button"
+      aria-label="Open TJ AI Assistant"
+      class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex w-11 h-11 p-0 justify-center sm:w-auto sm:h-auto sm:px-4 sm:py-2.5 items-center gap-2.5 rounded-full bg-[#101812] border border-lime-400/60 text-lime-300 hover:border-lime-300 hover:scale-105 transition-all text-xs font-medium"
+    >
+      <span class="w-2.5 h-2.5 rounded-full bg-lime-400 animate-pulse"></span>
+      <span class="hidden sm:inline">Ask TJ AI...</span>
+      <i data-lucide="sparkles" class="w-3.5 h-3.5 text-lime-400"></i>
+    </button>
+
+    <aside
+      id="aiDrawer"
+      class="fixed bottom-20 right-5 z-50 w-[calc(100vw-2.5rem)] max-w-sm rounded-2xl surface-card shadow-2xl overflow-hidden hidden flex-col border border-lime-400/30"
+    >
+      <div
+        class="px-4 py-3.5 border-b border-theme flex items-center justify-between bg-lime-400/10"
+      >
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-lime-400"></span>
+          <div>
+            <p class="text-xs font-semibold text-main">TJ AI Assistant</p>
+            <p class="text-[10px] text-sub">
+              Ask about Tariq's skills, projects &amp; experience
+            </p>
+          </div>
+        </div>
+        <button
+          id="closeAiDrawer"
+          type="button"
+          aria-label="Close TJ AI"
+          class="w-7 h-7 rounded-full flex items-center justify-center text-sub hover:text-main hover:bg-white/10"
+        >
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div
+        id="aiMessages"
+        class="p-4 space-y-3 overflow-y-auto flex-1 text-xs leading-relaxed"
+      >
+        <div class="p-3 rounded-xl bg-white/5 border border-theme text-main">
+          Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel
+          — his projects (Gymnova, Venture Pakistan, xSypher), internships, tech
+          stack, or how to hire him.
+        </div>
+      </div>
+
+      <div class="px-4 py-2 flex flex-wrap gap-1.5 border-t border-theme">
+        <button
+          type="button"
+          data-q="Tell me about Tariq"
+          class="ai-chip px-2.5 py-1 rounded-full text-[10px] border border-theme text-sub hover:text-main hover:border-lime-400/60"
+        >
+          About Tariq
+        </button>
+        <button
+          type="button"
+          data-q="What projects has Tariq built?"
+          class="ai-chip px-2.5 py-1 rounded-full text-[10px] border border-theme text-sub hover:text-main hover:border-lime-400/60"
+        >
+          Projects
+        </button>
+        <button
+          type="button"
+          data-q="Tell me about Tariq's internships"
+          class="ai-chip px-2.5 py-1 rounded-full text-[10px] border border-theme text-sub hover:text-main hover:border-lime-400/60"
+        >
+          Internships
+        </button>
+        <button
+          type="button"
+          data-q="What is Tariq's tech stack?"
+          class="ai-chip px-2.5 py-1 rounded-full text-[10px] border border-theme text-sub hover:text-main hover:border-lime-400/60"
+        >
+          Tech Stack
+        </button>
+        <button
+          type="button"
+          data-q="How can I contact Tariq?"
+          class="ai-chip px-2.5 py-1 rounded-full text-[10px] border border-theme text-sub hover:text-main hover:border-lime-400/60"
+        >
+          Contact
+        </button>
+        <button
+          id="clearAiChat"
+          type="button"
+          class="ml-auto px-2.5 py-1 rounded-full text-[10px] border border-rose-500/30 text-rose-400 hover:border-rose-400/70"
+        >
+          Clear Chat
+        </button>
+      </div>
+
+      <form
+        id="aiForm"
+        class="p-3 border-t border-theme flex items-center gap-2"
+      >
+        <input
+          id="aiInput"
+          type="text"
+          placeholder="Type a question..."
+          class="flex-1 px-3 py-2 rounded-xl bg-black/30 border border-theme text-xs text-main focus:outline-none focus:border-lime-400"
+        />
+        <button
+          type="submit"
+          aria-label="Send question"
+          class="w-8 h-8 rounded-xl bg-lime-400 text-black flex items-center justify-center hover:bg-lime-300 shrink-0"
+        >
+          <i data-lucide="arrow-up" class="w-4 h-4"></i>
+        </button>
+      </form>
+    </aside>
+
+    <!-- ================= PROJECT CASE STUDY MODAL ================= -->
+    <div
+      id="projectModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+    >
+      <div
+        class="surface-card rounded-2xl max-w-2xl w-full p-6 sm:p-8 relative max-h-[88vh] overflow-y-auto arch-swap"
+      >
+        <button
+          id="closeProjectModal"
+          type="button"
+          aria-label="Close modal"
+          class="absolute top-5 right-5 w-8 h-8 rounded-full border border-theme flex items-center justify-center text-sub hover:text-main"
+        >
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <p
+          id="modalEyebrow"
+          class="text-[11px] font-mono uppercase tracking-[0.2em] text-lime-400"
+        ></p>
+        <h3
+          id="modalTitle"
+          class="mt-2 font-display font-extrabold uppercase text-2xl sm:text-3xl text-main"
+        ></h3>
+        <p id="modalSummary" class="mt-3 text-sm text-sub leading-relaxed"></p>
+        <div class="mt-5 pt-5 border-t border-theme">
+          <p
+            class="text-xs font-semibold uppercase tracking-wider text-main mb-3"
+          >
+            Key Engineering Highlights
+          </p>
+          <ul
+            id="modalHighlights"
+            class="space-y-2 text-sm text-sub list-disc pl-5"
+          ></ul>
+        </div>
+        <div
+          class="mt-6 flex flex-wrap items-center gap-3"
+          id="modalActions"
+        ></div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div
+      id="toast"
+      class="fixed top-20 right-5 z-50 px-4 py-3 rounded-xl bg-lime-400 text-black text-xs font-semibold shadow-2xl hidden"
+    ></div>
+
+    <script src="./js/hero3d.js?v=mobile-ux1" defer></script>
+    <script src="./js/main.js?v=mobile-ux1" defer></script>
+
+    <script src="./js/animations.js?v=mobile-ux1" defer></script>
+  </body>
+</html>
