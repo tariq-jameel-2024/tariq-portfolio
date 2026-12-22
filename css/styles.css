@@ -1018,6 +1018,14 @@ html.light-theme .text-lime-400 {
 html.light-theme .text-lime-300 {
   color: #365314 !important;
 }
+html.light-theme #aiLauncher {
+  background-color: #f7fee7;
+  border-color: rgba(63, 98, 18, 0.45);
+  color: #3f6212;
+}
+html.light-theme #aiLauncher .bg-lime-400 {
+  background-color: #3f6212;
+}
 html.light-theme .footer-wordmark {
   font-size: clamp(1.45rem, 7vw, 94px);
 }
