@@ -247,7 +247,7 @@ def build() -> Path:
         rightMargin=MARGIN,
         topMargin=MARGIN,
         bottomMargin=MARGIN,
-        title="Tariq Jameel — Computer Engineer | Full-Stack & Python Developer",
+        title="Tariq Jameel — Computer Engineer | Full-Stack & Python Developer | Co-Founder, xSypher",
         author="Tariq Jameel",
         subject="Engineering resume",
     )
@@ -260,7 +260,7 @@ def build() -> Path:
     # ------------------------------------------------------------------
     story.append(Paragraph("TARIQ JAMEEL", st["name"]))
     story.append(
-        Paragraph("Computer Engineer | Full-Stack &amp; Python Developer", st["title"])
+        Paragraph("Computer Engineer | Full-Stack &amp; Python Developer | Co-Founder, xSypher", st["title"])
     )
     meta_row = (
         "Peshawar, KP, Pakistan &nbsp;•&nbsp; "
