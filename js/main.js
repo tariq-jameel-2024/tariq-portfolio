@@ -369,6 +369,33 @@
         },
       ],
     },
+    examMarks: {
+      eyebrow: "06 / Smart Academic Insights",
+      title: "EXAM MARKS CALCULATOR",
+      summary:
+        "Calculate your marks, percentage, average, grade, and overall performance instantly.",
+      problem:
+        "Students often calculate subject totals, percentages, averages, and letter grades manually across calculators or spreadsheets, which is slow and error-prone.",
+      architecture:
+        "Lightweight static web utility deployed on GitHub Pages for instant browser-side calculation of marks, percentage, average, grade, and overall performance with zero backend latency.",
+      outcome:
+        "Live, accessible online tool (tariq-jameel-2024.github.io/exam-marks-calculator) delivering immediate academic performance insights from any desktop or mobile browser.",
+      highlights: [
+        "Instant browser-side calculation of marks, percentage, average, grade, and overall performance.",
+        "Lightweight static deployment on GitHub Pages with zero backend latency.",
+        "Accessible online utility designed for desktop and mobile browsers.",
+      ],
+      links: [
+        {
+          label: "Live Site",
+          href: "https://tariq-jameel-2024.github.io/exam-marks-calculator/",
+        },
+        {
+          label: "GitHub Repo",
+          href: "https://github.com/tariq-jameel-2024/exam-marks-calculator",
+        },
+      ],
+    },
     pythonSuite: {
       eyebrow: "04 / Swynex & CodeAlpha Internships",
       title: "ZERO-DEPENDENCY PYTHON ENGINEERING SUITE",
@@ -760,6 +787,10 @@
       linkedin: "https://www.linkedin.com/in/tariq-jameel-dev",
       xsypher: "https://xsypher.com",
       gymnova: "https://tariq-jameel-2024.github.io/gymnova/",
+      examMarks:
+        "https://tariq-jameel-2024.github.io/exam-marks-calculator/",
+      examMarksGithub:
+        "https://github.com/tariq-jameel-2024/exam-marks-calculator",
       swynex:
         "https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo",
       chatbot: "https://github.com/tariq-jameel-2024/CodeAlpha_BasicChatbot",
@@ -839,6 +870,19 @@
     gymnova: ["gymnova", "gym", "bmi", "fitness"],
     venture: ["venture pakistan", "travel with tariq", "hunza", "travel app"],
     xsypher: ["xsypher", "cybersecurity", "cve", "threat intelligence"],
+    examMarks: [
+      "exam marks",
+      "exam marks calculator",
+      "marks calculator",
+      "percentage calculator",
+      "grade calculator",
+      "academic insights",
+      "exam calculator",
+      "exam",
+      "marks",
+      "percentage",
+      "grade",
+    ],
     portfolio: [
       "tariq-portfolio",
       "personal portfolio",
@@ -937,6 +981,12 @@
       gymnova: ["gymnova"],
       venture: ["venture pakistan", "travel with tariq"],
       xsypher: ["xsypher"],
+      examMarks: [
+        "exam marks",
+        "marks calculator",
+        "percentage calculator",
+        "grade calculator",
+      ],
       portfolio: ["tariq-portfolio", "personal 3d portfolio", "this website"],
       swynex: ["swynex"],
       codealpha: ["codealpha"],
@@ -997,11 +1047,12 @@
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq is based in <strong>${TARIQ_PROFILE.identity.location}</strong>. His primary work environment is Kali Linux and Windows 10.`,
       skills: `<strong>Frontend:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.`,
-      projects: `Tariq's flagship work includes <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, and this <strong>personal 3D portfolio</strong>.`,
+      projects: `Tariq's flagship work includes <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, <strong>Exam Marks Calculator</strong>, and this <strong>personal 3D portfolio</strong>.`,
       lifecare: `<strong>LifeCare Academy</strong> is an occupational health and safety consultancy and approved training center built with Next.js, TypeScript, HTML, CSS, JavaScript, and Vercel. It showcases OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid and ISO-related programs, with 15+ years expertise, 8 core programs, 1,000+ learners trained, and 24/7 support channels.<br>${extLink(TARIQ_PROFILE.links.lifecare, "Open LifeCare Academy")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub Repository")}`,
       gymnova: `<strong>Gymnova</strong> is a zero-build 3D fitness platform using HTML, CSS, JavaScript, Tailwind CDN, and Three.js r128. It includes BMI tools, Goal Quiz, Member Hub, coaches modal, FAQ, WhatsApp simulator, membership tiers, and Apps Script + Google Sheets booking automation.<br>${extLink(TARIQ_PROFILE.links.gymnova, "Open Gymnova")}`,
       venture: `<strong>Venture Pakistan (“Travel with Tariq”)</strong> is a React 19, TypeScript, Tailwind CSS v4, Lucide React, PostgreSQL/Supabase travel app for Hunza and other destinations. It includes trip planning, cost estimation, WhatsApp handoff, themes, and Sigma AI.<br>${extLink("https://tariq-jameel-2024.github.io/venture-pakistan/", "Open Venture Pakistan")}`,
       xsypher: `<strong>xSypher</strong> is a co-founded cybersecurity and technology editorial platform covering critical CVEs, threat intelligence, and technology topics.<br>${extLink(TARIQ_PROFILE.links.xsypher, "Visit xSypher")}`,
+      examMarks: `<strong>Exam Marks Calculator</strong> is a lightweight static web utility hosted on GitHub Pages that calculates marks, percentage, average, grade, and overall performance instantly in the browser with zero backend latency.<br>${extLink(TARIQ_PROFILE.links.examMarks, "Open Exam Marks Calculator")} · ${extLink(TARIQ_PROFILE.links.examMarksGithub, "GitHub Repository")}`,
       portfolio: `This <strong>tariq-portfolio</strong> is a zero-build dark-mode site built with modular HTML, CSS, JS, canvas effects, Three.js, a red scroll progress bar, and TJ AI.`,
       internships: `Tariq completed a <strong>Full-Stack Development Internship at Swynex Technologies</strong> and a <strong>Python Programming Internship at CodeAlpha</strong>.`,
       swynex: `<strong>Swynex Task 04 Recruitment Demo</strong> is a zero-dependency Python 3 stdlib portal with SHA-256 input verification, strict open → pending → closed validation, RBAC, and <strong>6/6 unittest checks</strong>.<br>${extLink(TARIQ_PROFILE.links.swynex, "View Swynex repository")}`,
@@ -1021,11 +1072,12 @@
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq <strong>${TARIQ_PROFILE.identity.location}</strong> se hain. Unka primary work environment Kali Linux aur Windows 10 hai.`,
       skills: `Tariq ki skills frontend, Python backend, PostgreSQL/Supabase, Three.js, aur automation mein hain. Frontend: JavaScript, TypeScript, React 19, Tailwind CSS, Three.js r128.`,
-      projects: `Tariq ke flagship projects <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, aur <strong>Personal 3D Portfolio</strong> hain.`,
+      projects: `Tariq ke flagship projects <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, <strong>Exam Marks Calculator</strong>, aur <strong>Personal 3D Portfolio</strong> hain.`,
       lifecare: `<strong>LifeCare Academy</strong> occupational health aur safety consultancy/training center hai, jo Next.js, TypeScript, HTML, CSS, JavaScript aur Vercel par bana hai. Is mein OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid aur ISO assets cover hain.<br>${extLink(TARIQ_PROFILE.links.lifecare, "LifeCare live site")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub repo")}`,
       gymnova: `<strong>Gymnova</strong> 3D gym platform hai, jis mein BMI, Goal Quiz, Member Hub, booking automation aur membership tiers hain. ${extLink(TARIQ_PROFILE.links.gymnova, "Gymnova live site")}`,
       venture: `<strong>Venture Pakistan</strong> React 19, TypeScript, Tailwind CSS v4, Supabase aur travel planning features ke saath bana app hai, including Hunza trip planning aur cost estimation. ${extLink("https://tariq-jameel-2024.github.io/venture-pakistan/", "Venture Pakistan live site")}`,
       xsypher: `<strong>xSypher</strong> ek co-founded cybersecurity editorial platform hai jo critical CVEs aur threat intelligence cover karta hai. ${extLink(TARIQ_PROFILE.links.xsypher, "xSypher")}`,
+      examMarks: `<strong>Exam Marks Calculator</strong> ek lightweight static web utility hai jo GitHub Pages par hosted hai aur browser mein marks, percentage, average, grade, aur overall performance instantly calculate karta hai, zero backend latency ke saath.<br>${extLink(TARIQ_PROFILE.links.examMarks, "Exam Marks Calculator live site")} · ${extLink(TARIQ_PROFILE.links.examMarksGithub, "GitHub repo")}`,
       portfolio: `Ye <strong>tariq-portfolio</strong> zero-build, dark-mode portfolio hai jo Three.js, canvas effects, red progress bar, aur TJ AI use karta hai.`,
       internships: `Tariq ne <strong>Swynex Technologies</strong> aur <strong>CodeAlpha</strong> mein verified software/Python internships ki hain.`,
       swynex: `Swynex ka <strong>Task 04 Recruitment Demo</strong> Python stdlib portal hai, with RBAC, SHA-256 verification, aur <strong>6/6 unittest checks</strong>. ${extLink(TARIQ_PROFILE.links.swynex, "Swynex repo")}`,
