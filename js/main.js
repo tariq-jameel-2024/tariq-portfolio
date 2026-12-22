@@ -840,12 +840,13 @@
     },
     stack: {
       frontend:
-        "HTML5, CSS3, JavaScript, TypeScript, React 19, Tailwind CSS, Three.js r128, Lucide Icons",
+        "HTML5, CSS3, JavaScript, TypeScript, React 19, Next.js, Tailwind CSS, Three.js r128, Lucide Icons",
       backend:
-        "Python 3 stdlib, http.server, csv, json, unittest; PostgreSQL; Supabase",
+        "Python 3 standard library (http.server, csv, json, unittest), FastAPI; PostgreSQL; Supabase",
       automation:
-        "Google Apps Script doPost(e), Google Sheets, 8:00 AM Asia/Karachi email digests, wa.me handoffs",
+        "Google Apps Script doPost(e) webhooks, Google Sheets, 8:00 AM Asia/Karachi email digests, wa.me handoffs",
       security: "Kali Linux, SHA-256 input verification, RBAC, CVE research",
+      deployment: "Vercel, GitHub Pages",
     },
     tests: { total: "40/40", swynex: "6/6", chatbot: "16/16", stock: "18/18" },
   };
@@ -1085,7 +1086,7 @@
       bio: `<strong>Tariq Jameel</strong> is a Software Developer and Computer Engineer. He is based in ${TARIQ_PROFILE.identity.location}.`,
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq is based in <strong>${TARIQ_PROFILE.identity.location}</strong>. His primary work environment is Kali Linux and Windows 10.`,
-      skills: `<strong>Frontend:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.`,
+      skills: `<strong>Frontend:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.<br><strong>Security:</strong> ${TARIQ_PROFILE.stack.security}.<br><strong>Deployment:</strong> ${TARIQ_PROFILE.stack.deployment}.`,
       projects: `Tariq's flagship work includes <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, <strong>Exam Marks Calculator</strong>, and this <strong>personal 3D portfolio</strong>.`,
       lifecare: `<strong>LifeCare Academy</strong> is an occupational health and safety consultancy and approved training center built with Next.js, TypeScript, HTML, CSS, JavaScript, and Vercel. It showcases OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid and ISO-related programs, with 15+ years expertise, 8 core programs, 1,000+ learners trained, and 24/7 support channels.<br>${extLink(TARIQ_PROFILE.links.lifecare, "Open LifeCare Academy")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub Repository")}`,
       gymnova: `<strong>Gymnova</strong> is a zero-build 3D fitness platform using HTML, CSS, JavaScript, Tailwind CDN, and Three.js r128. It includes BMI tools, Goal Quiz, Member Hub, coaches modal, FAQ, WhatsApp simulator, membership tiers, and Apps Script + Google Sheets booking automation.<br>${extLink(TARIQ_PROFILE.links.gymnova, "Open Gymnova")}`,
@@ -1110,7 +1111,7 @@
       bio: `<strong>Tariq Jameel</strong> Software Developer aur Computer Engineer hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai.`,
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq <strong>${TARIQ_PROFILE.identity.location}</strong> se hain. Unka primary work environment Kali Linux aur Windows 10 hai.`,
-      skills: `Tariq ki skills frontend, Python backend, PostgreSQL/Supabase, Three.js, aur automation mein hain. Frontend: JavaScript, TypeScript, React 19, Tailwind CSS, Three.js r128.`,
+      skills: `Tariq ki skills frontend, Python backend, PostgreSQL/Supabase, Three.js, automation aur security mein hain. Frontend: HTML, CSS, JavaScript, TypeScript, React 19, Next.js, Tailwind CSS, Three.js. Backend: Python 3 standard library, FastAPI, PostgreSQL, Supabase. Automation: Google Apps Script, Google Sheets, email digests. Security: Kali Linux, SHA-256, RBAC. Deployment: Vercel, GitHub Pages.`,
       projects: `Tariq ke flagship projects <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, <strong>Exam Marks Calculator</strong>, aur <strong>Personal 3D Portfolio</strong> hain.`,
       lifecare: `<strong>LifeCare Academy</strong> occupational health aur safety consultancy/training center hai, jo Next.js, TypeScript, HTML, CSS, JavaScript aur Vercel par bana hai. Is mein OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid aur ISO assets cover hain.<br>${extLink(TARIQ_PROFILE.links.lifecare, "LifeCare live site")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub repo")}`,
       gymnova: `<strong>Gymnova</strong> 3D gym platform hai, jis mein BMI, Goal Quiz, Member Hub, booking automation aur membership tiers hain. ${extLink(TARIQ_PROFILE.links.gymnova, "Gymnova live site")}`,
