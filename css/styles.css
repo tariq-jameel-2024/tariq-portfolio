@@ -329,7 +329,7 @@ html.light-theme #home:hover #heroTitleLayer h1 {
 .footer-wordmark {
   display: inline-block;
   max-width: 100%;
-  font-size: clamp(1.55rem, 7.2vw, 112px);
+  font-size: clamp(1.55rem, 7.2vw, 96px);
   line-height: 0.95;
   letter-spacing: -0.02em;
   white-space: nowrap;
@@ -966,7 +966,7 @@ html.light-theme .text-lime-300 {
   color: #365314 !important;
 }
 html.light-theme .footer-wordmark {
-  font-size: clamp(1.45rem, 7vw, 108px);
+  font-size: clamp(1.45rem, 7vw, 94px);
 }
 
 /* Surface utility classes synced to theme vars */
