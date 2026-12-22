@@ -193,7 +193,14 @@
     }
     resizeHero();
     window.addEventListener("resize", resizeHero);
+
+    let heroFrame = 0;
+    let heroInView = true;
+    let heroVisible = !document.hidden;
+
     function drawHeroParticles() {
+      heroFrame = 0;
+      if (!heroInView || !heroVisible) return;
       hctx.clearRect(0, 0, hw, hh);
       for (const p of particles) {
         p.x = (p.x + p.vx + 1) % 1;
@@ -205,9 +212,38 @@
           : `rgba(255,255,255,${p.a * 0.6})`;
         hctx.fill();
       }
-      requestAnimationFrame(drawHeroParticles);
+      heroFrame = window.requestAnimationFrame(drawHeroParticles);
     }
-    drawHeroParticles();
+    function startHeroParticles() {
+      if (!heroFrame && heroInView && heroVisible) {
+        heroFrame = window.requestAnimationFrame(drawHeroParticles);
+      }
+    }
+    function stopHeroParticles() {
+      if (heroFrame) {
+        window.cancelAnimationFrame(heroFrame);
+        heroFrame = 0;
+      }
+    }
+    function onHeroVisibilityChange() {
+      heroVisible = !document.hidden;
+      if (heroVisible) startHeroParticles();
+      else stopHeroParticles();
+    }
+    document.addEventListener("visibilitychange", onHeroVisibilityChange);
+    if ("IntersectionObserver" in window) {
+      const heroObserver = new IntersectionObserver(
+        (entries) => {
+          heroInView = entries.length > 0 && entries[0].isIntersecting;
+          if (heroInView) startHeroParticles();
+          else stopHeroParticles();
+        },
+        { threshold: 0.01 },
+      );
+      heroObserver.observe(heroCanvas);
+    } else {
+      startHeroParticles();
+    }
   }
 
   // 7. Falling & Drifting Autumn Leaves Canvas in "What I Can Do" (Video 00:08-00:09)
@@ -239,6 +275,12 @@
     }
     resizeLeaves();
     window.addEventListener("resize", resizeLeaves);
+
+    let leavesFrame = 0;
+    let leavesInView = true;
+    let leavesVisible = !document.hidden;
+    let leavesElapsed = 0;
+    let leavesLastT = 0;
 
     function drawLeaf(x, y, size, rot, color, alpha) {
       ctx.save();
@@ -275,8 +317,13 @@
     }
 
     function tickLeaves(t) {
+      leavesFrame = 0;
+      if (!leavesInView || !leavesVisible) return;
+      if (!leavesLastT) leavesLastT = t;
+      leavesElapsed += Math.max(0, t - leavesLastT);
+      leavesLastT = t;
       ctx.clearRect(0, 0, lw, lh);
-      const sec = t * 0.001;
+      const sec = leavesElapsed * 0.001;
       for (const lf of leaves) {
         lf.y += lf.vy;
         if (lf.y > 1.12) {
@@ -289,8 +336,39 @@
         const py = lf.y * lh;
         drawLeaf(px, py, lf.size, lf.rot, lf.color, lf.alpha);
       }
-      requestAnimationFrame(tickLeaves);
+      leavesFrame = window.requestAnimationFrame(tickLeaves);
     }
-    requestAnimationFrame(tickLeaves);
+    function startLeaves() {
+      if (!leavesFrame && leavesInView && leavesVisible) {
+        leavesLastT = 0;
+        leavesFrame = window.requestAnimationFrame(tickLeaves);
+      }
+    }
+    function stopLeaves() {
+      if (leavesFrame) {
+        window.cancelAnimationFrame(leavesFrame);
+        leavesFrame = 0;
+      }
+      leavesLastT = 0;
+    }
+    function onLeavesVisibilityChange() {
+      leavesVisible = !document.hidden;
+      if (leavesVisible) startLeaves();
+      else stopLeaves();
+    }
+    document.addEventListener("visibilitychange", onLeavesVisibilityChange);
+    if ("IntersectionObserver" in window) {
+      const leavesObserver = new IntersectionObserver(
+        (entries) => {
+          leavesInView = entries.length > 0 && entries[0].isIntersecting;
+          if (leavesInView) startLeaves();
+          else stopLeaves();
+        },
+        { threshold: 0.01 },
+      );
+      leavesObserver.observe(leavesCanvas);
+    } else {
+      startLeaves();
+    }
   }
 })();

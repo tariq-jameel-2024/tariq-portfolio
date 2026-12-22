@@ -82,6 +82,8 @@
   // Project category filter with smooth animation
   const filterBtns = document.querySelectorAll(".filter-btn");
   const projectRows = document.querySelectorAll(".project-row");
+  const projectFilterTimers = new WeakMap();
+  const projectFilterFrames = new WeakMap();
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const filter = btn.getAttribute("data-filter");
@@ -93,14 +95,35 @@
       btn.classList.remove("border", "border-theme", "text-sub");
 
       projectRows.forEach((row) => {
+        const pendingTimer = projectFilterTimers.get(row);
+        if (pendingTimer) {
+          clearTimeout(pendingTimer);
+          projectFilterTimers.delete(row);
+        }
+        const pendingFrame = projectFilterFrames.get(row);
+        if (pendingFrame) {
+          cancelAnimationFrame(pendingFrame);
+          projectFilterFrames.delete(row);
+        }
+
         const cats = row.getAttribute("data-category") || "";
         const show = filter === "all" || cats.includes(filter);
         if (show) {
           row.classList.remove("hidden");
-          requestAnimationFrame(() => row.classList.remove("is-filtering-out"));
+          projectFilterFrames.set(
+            row,
+            requestAnimationFrame(() => {
+              projectFilterFrames.delete(row);
+              row.classList.remove("is-filtering-out");
+            }),
+          );
         } else {
           row.classList.add("is-filtering-out");
-          setTimeout(() => row.classList.add("hidden"), 260);
+          const timer = setTimeout(() => {
+            projectFilterTimers.delete(row);
+            row.classList.add("hidden");
+          }, 260);
+          projectFilterTimers.set(row, timer);
         }
       });
     });
@@ -568,7 +591,7 @@
     },
     education: {
       degree: "BS Computer Engineering",
-      semester: "5th Semester as of Oct 2026",
+      summary: "BS in Computer Engineering from CECOS University, Peshawar.",
       university: "CECOS University, Peshawar",
     },
     links: {
@@ -810,7 +833,7 @@
     const english = {
       greeting: `Hi. I'm TJ AI, Tariq Jameel's portfolio assistant. Ask me about his projects, education, internships, stack, or contact links.`,
       bio: `<strong>Tariq Jameel</strong> is a Software Developer and Computer Engineer. He is based in ${TARIQ_PROFILE.identity.location}.`,
-      education: `Tariq is in the <strong>${TARIQ_PROFILE.education.semester}</strong> of his <strong>${TARIQ_PROFILE.education.degree}</strong> at <strong>${TARIQ_PROFILE.education.university}</strong>.`,
+      education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq is based in <strong>${TARIQ_PROFILE.identity.location}</strong>. His primary work environment is Kali Linux and Windows 10.`,
       skills: `<strong>Frontend:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.`,
       projects: `Tariq's flagship work includes <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, and this <strong>personal 3D portfolio</strong>.`,
@@ -834,7 +857,7 @@
     const romanUrdu = {
       greeting: `Assalam-o-Alaikum. Main TJ AI hoon, Tariq Jameel ka portfolio assistant. Aap projects, education, internships, skills, ya contact ke bare mein pooch sakte hain.`,
       bio: `<strong>Tariq Jameel</strong> Software Developer aur Computer Engineer hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai.`,
-      education: `Tariq <strong>${TARIQ_PROFILE.education.university}</strong> se <strong>${TARIQ_PROFILE.education.degree}</strong> parh rahe hain; Oct 2026 ke mutabiq woh <strong>5th semester</strong> mein hain.`,
+      education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq <strong>${TARIQ_PROFILE.identity.location}</strong> se hain. Unka primary work environment Kali Linux aur Windows 10 hai.`,
       skills: `Tariq ki skills frontend, Python backend, PostgreSQL/Supabase, Three.js, aur automation mein hain. Frontend: JavaScript, TypeScript, React 19, Tailwind CSS, Three.js r128.`,
       projects: `Tariq ke flagship projects <strong>Gymnova</strong>, <strong>Venture Pakistan</strong>, <strong>LifeCare Academy</strong>, <strong>xSypher</strong>, aur <strong>Personal 3D Portfolio</strong> hain.`,

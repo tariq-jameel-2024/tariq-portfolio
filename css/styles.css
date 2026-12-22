@@ -369,8 +369,9 @@ html.light-theme .footer-wordmark {
   }
 }
 .hero-title-anim {
-  opacity: 0;
-  animation: heroTitleIn 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards;
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+  animation: heroTitleIn 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.45s backwards;
 }
 
 @keyframes heroPortraitIn {
@@ -386,8 +387,9 @@ html.light-theme .footer-wordmark {
   }
 }
 .hero-portrait-anim {
-  opacity: 0;
-  animation: heroPortraitIn 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.65s forwards;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  animation: heroPortraitIn 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.65s backwards;
 }
 
 @keyframes portraitFloat {
