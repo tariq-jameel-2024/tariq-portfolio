@@ -114,6 +114,35 @@ html.light-theme #navbar .nav-link::after {
   box-shadow: 0 0 9px rgba(220, 38, 38, 0.42);
 }
 
+/* Active page state in the multi-page navbar */
+#navbar .nav-link.active {
+  color: var(--text-primary);
+  text-shadow: none;
+}
+#navbar .nav-link.active::after {
+  transform: scaleX(1);
+}
+html.light-theme #navbar .nav-link.active {
+  color: var(--text-primary);
+}
+.mobile-nav-link.active {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.mobile-nav-link.active::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 2px;
+  margin-top: 4px;
+  border-radius: 9999px;
+  background: #ef4444;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.55);
+}
+html.light-theme .mobile-nav-link.active::after {
+  background: #dc2626;
+}
+
 /* ================= 2. TOP SCROLL PROGRESS BAR ================= */
 #scrollProgressBar {
   position: absolute;
@@ -698,7 +727,7 @@ html.light-theme .scroll-line {
   opacity: 0;
 }
 .accordion-item.open .accordion-body {
-  max-height: 360px;
+  max-height: 680px;
   opacity: 1;
 }
 .accordion-item.open .accordion-arrow {
@@ -805,6 +834,7 @@ html.light-theme .scroll-line {
   opacity: 0;
   transform: translateY(16px) scale(0.98);
 }
+.project-row h2.exam-marks-heading,
 .project-row h3.exam-marks-heading {
   overflow-wrap: break-word;
 }
@@ -852,8 +882,8 @@ html.light-theme ::-webkit-scrollbar-thumb {
 }
 
 /* Respect reduced motion */
-/* Hero CTA hover highlight */
-.hero-meta-anim a[href="#contact"] {
+/* Hero CTA hover highlight (multi-page: Contact opens contact.html) */
+.hero-meta-anim a[href="contact.html"] {
   transition:
     color 0.28s ease,
     border-color 0.28s ease,
@@ -861,15 +891,15 @@ html.light-theme ::-webkit-scrollbar-thumb {
     box-shadow 0.28s ease,
     transform 0.28s ease;
 }
-.hero-meta-anim a[href="#contact"]:hover,
-.hero-meta-anim a[href="#contact"]:focus-visible {
+.hero-meta-anim a[href="contact.html"]:hover,
+.hero-meta-anim a[href="contact.html"]:focus-visible {
   border-color: rgba(239, 68, 68, 0.82);
   color: #ef4444;
   background-color: rgba(239, 68, 68, 0.1);
   box-shadow: 0 0 22px rgba(239, 68, 68, 0.18);
 }
-html.light-theme .hero-meta-anim a[href="#contact"]:hover,
-html.light-theme .hero-meta-anim a[href="#contact"]:focus-visible {
+html.light-theme .hero-meta-anim a[href="contact.html"]:hover,
+html.light-theme .hero-meta-anim a[href="contact.html"]:focus-visible {
   border-color: rgba(220, 38, 38, 0.82);
   color: #dc2626;
   background-color: rgba(220, 38, 38, 0.08);
@@ -889,7 +919,7 @@ html.light-theme .hero-meta-anim a[href="#contact"]:focus-visible {
   #heroTitleLayer h1,
   .footer-wordmark,
   #navbar .nav-link::after,
-  .hero-meta-anim a[href="#contact"] {
+  .hero-meta-anim a[href="contact.html"] {
     transition-duration: 0.01ms !important;
   }
 }
@@ -1002,7 +1032,7 @@ html.light-theme .footer-wordmark {
 
   #contact a,
   footer a,
-  .hero-meta-anim a[href="#contact"],
+  .hero-meta-anim a[href="contact.html"],
   .hero-meta-anim a.download-cv-btn,
   .project-row a,
   #modalActions a {
@@ -1036,7 +1066,9 @@ html.light-theme .footer-wordmark {
     font-size: clamp(1.75rem, 8.8vw, 4.5rem);
   }
 
+  #experience h1,
   #experience h2,
+  #contact h1,
   #contact h2 {
     font-size: clamp(1.5rem, 8vw, 3rem);
   }
@@ -1062,19 +1094,24 @@ html.light-theme .footer-wordmark {
     font-size: clamp(1.75rem, 8.8vw, 2.6rem);
   }
 
+  #projects h1,
   #projects h2 {
     font-size: clamp(1.75rem, 9.6vw, 2.25rem);
   }
 
+  #projects .project-row h2,
   #projects .project-row h3 {
     font-size: clamp(1.25rem, 8vw, 1.875rem);
   }
 
+  #projects .project-row h2.exam-marks-heading,
   #projects .project-row h3.exam-marks-heading {
     font-size: clamp(1.2rem, 6.6vw, 1.875rem);
   }
 
+  #experience h1,
   #experience h2,
+  #contact h1,
   #contact h2 {
     font-size: clamp(1.5rem, 8vw, 1.875rem);
   }
@@ -1107,7 +1144,7 @@ html.light-theme .footer-wordmark {
   #navbar > div:first-child > a:first-child,
   #contact a,
   footer a,
-  .hero-meta-anim a[href="#contact"],
+  .hero-meta-anim a[href="contact.html"],
   .hero-meta-anim a.download-cv-btn,
   .project-row a,
   #modalActions a {
@@ -1206,4 +1243,106 @@ html.light-theme .footer-wordmark {
 
 html.light-theme #introHeadingParallax {
   background-image: linear-gradient(180deg, #18181b 0%, #52525b 100%);
+}
+
+/* ================= INTERACTIVE CREDENTIAL FLIP CARDS (About page) ================= */
+.cred-scene {
+  perspective: 1400px;
+}
+.cred-card {
+  position: relative;
+  width: 100%;
+  min-height: 188px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.cred-card.is-flipped {
+  transform: rotateY(180deg);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cred-card:hover {
+    transform: rotateY(180deg);
+  }
+  .cred-card.is-flipped:hover {
+    transform: rotateY(180deg);
+  }
+}
+.cred-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem 1.25rem 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-card);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+.cred-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(163, 230, 53, 0.06) 0%,
+    transparent 45%
+  );
+}
+html.light-theme .cred-face::after {
+  background: linear-gradient(
+    135deg,
+    rgba(63, 98, 18, 0.05) 0%,
+    transparent 45%
+  );
+}
+.cred-back {
+  transform: rotateY(180deg);
+}
+.cred-card:focus-visible {
+  outline: 2px solid #a3e635;
+  outline-offset: 3px;
+  border-radius: 1rem;
+}
+.cred-hint {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cred-card,
+  .cred-face {
+    transition: none;
+  }
+  .cred-card:hover,
+  .cred-card.is-flipped {
+    transform: none;
+  }
+  .cred-card.is-flipped .cred-front {
+    visibility: hidden;
+  }
+  .cred-card.is-flipped .cred-back {
+    transform: none;
+  }
+}
+
+/* hover:text-main — custom color combo Tailwind can't compile (text-main is a
+   theme-var utility defined above), so the hover state is provided here. */
+.hover\:text-main:hover,
+.hover\:text-main:focus-visible {
+  color: var(--text-primary);
 }

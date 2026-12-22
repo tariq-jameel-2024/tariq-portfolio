@@ -1,5 +1,10 @@
 node_modules/
 
+# Python CV build environment
+.venv/
+__pycache__/
+*.pyc
+
 # Agent skills (installed via `npx skills add`) — never commit
 .agents/
 .claude/

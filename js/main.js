@@ -12,12 +12,12 @@
   function applyTheme(mode) {
     if (mode === "light") {
       htmlEl.classList.add("light-theme");
-      sunIcon.classList.remove("hidden");
-      moonIcon.classList.add("hidden");
+      if (sunIcon) sunIcon.classList.remove("hidden");
+      if (moonIcon) moonIcon.classList.add("hidden");
     } else {
       htmlEl.classList.remove("light-theme");
-      sunIcon.classList.add("hidden");
-      moonIcon.classList.remove("hidden");
+      if (sunIcon) sunIcon.classList.add("hidden");
+      if (moonIcon) moonIcon.classList.remove("hidden");
     }
   }
   let savedTheme = "dark";
@@ -26,19 +26,25 @@
   } catch (e) {}
   applyTheme(savedTheme);
 
-  themeToggle.addEventListener("click", () => {
-    const next = htmlEl.classList.contains("light-theme") ? "dark" : "light";
-    applyTheme(next);
-    try {
-      localStorage.setItem("tariq-portfolio-theme", next);
-    } catch (e) {}
-  });
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const next = htmlEl.classList.contains("light-theme")
+        ? "dark"
+        : "light";
+      applyTheme(next);
+      try {
+        localStorage.setItem("tariq-portfolio-theme", next);
+      } catch (e) {}
+    });
+  }
 
   // Mobile menu
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const mobileMenu = document.getElementById("mobileMenu");
   let mobileMenuCloseTimer = 0;
   let mobileMenuOpenFrame = 0;
+
+  if (mobileMenuBtn && mobileMenu) {
 
   function setMobileMenu(open) {
     window.clearTimeout(mobileMenuCloseTimer);
@@ -68,9 +74,11 @@
   document.querySelectorAll(".mobile-nav-link").forEach((link) => {
     link.addEventListener("click", () => setMobileMenu(false));
   });
+  }
 
   // Services accordion
   const accordionItems = document.querySelectorAll(".accordion-item");
+  if (accordionItems.length) {
   function syncAccordionAria() {
     accordionItems.forEach((item) => {
       const trigger = item.querySelector(".accordion-trigger");
@@ -93,12 +101,14 @@
       syncAccordionAria();
     });
   });
+  }
 
   // Project category filter with smooth animation
   const filterBtns = document.querySelectorAll(".filter-btn");
   const projectRows = document.querySelectorAll(".project-row");
   const projectFilterTimers = new WeakMap();
   const projectFilterFrames = new WeakMap();
+  if (filterBtns.length && projectRows.length) {
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const filter = btn.getAttribute("data-filter");
@@ -145,6 +155,7 @@
       });
     });
   });
+  }
 
   // Architecture Bento Switcher
   const archData = {
@@ -228,8 +239,17 @@
   const archHeaderLabel = document.getElementById("archHeaderLabel");
   const archNodes = document.getElementById("archNodes");
   const archCode = document.getElementById("archCode");
+  const archReady = Boolean(
+    archTitle &&
+      archDesc &&
+      archTags &&
+      archHeaderLabel &&
+      archNodes &&
+      archCode,
+  );
 
   function renderArch(key, animate) {
+    if (!archReady) return;
     const d = archData[key];
     if (!d) return;
     archTitle.textContent = d.title;
@@ -430,7 +450,7 @@
 
   function openModal(id, trigger) {
     const p = projectDetails[id];
-    if (!p) return;
+    if (!p || !modal) return;
     document.getElementById("modalEyebrow").textContent = p.eyebrow;
     document.getElementById("modalTitle").textContent = p.title;
     document.getElementById("modalSummary").textContent = p.summary;
@@ -485,7 +505,7 @@
     closeModalBtn.focus();
   }
   function closeModal() {
-    if (modal.classList.contains("hidden")) return;
+    if (!modal || modal.classList.contains("hidden")) return;
     modal.classList.add("hidden");
     modal.classList.remove("flex");
     syncScrollLock();
@@ -494,23 +514,25 @@
     }
     modalLastFocused = null;
   }
-  document.querySelectorAll("[data-project-id]").forEach((el) => {
-    el.addEventListener("click", () =>
-      openModal(el.getAttribute("data-project-id"), el),
-    );
-    if (el.getAttribute("role") === "button") {
-      el.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          openModal(el.getAttribute("data-project-id"), el);
-        }
-      });
-    }
-  });
-  closeModalBtn.addEventListener("click", closeModal);
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeModal();
-  });
+  if (modal && closeModalBtn) {
+    document.querySelectorAll("[data-project-id]").forEach((el) => {
+      el.addEventListener("click", () =>
+        openModal(el.getAttribute("data-project-id"), el),
+      );
+      if (el.getAttribute("role") === "button") {
+        el.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openModal(el.getAttribute("data-project-id"), el);
+          }
+        });
+      }
+    });
+    closeModalBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+  }
 
   // Contact form via Web3Forms
   const WEB3FORMS_ACCESS_KEY = "26eec367-d934-43bf-a456-820d2f6b3c1c";
@@ -521,6 +543,7 @@
   const contactSubmit = document.getElementById("contactSubmit");
   const contactSubmitLabel = document.getElementById("contactSubmitLabel");
 
+  if (contactForm && formFeedback && contactSubmit && contactSubmitLabel) {
   function setContactFeedback(message, type) {
     formFeedback.textContent = "";
     formFeedback.className = "text-xs text-rose-400";
@@ -629,6 +652,7 @@
       contactSubmitLabel.textContent = "Send Message";
     }
   });
+  }
 
   // Download CV availability guard
   const toast = document.getElementById("toast");
@@ -685,8 +709,9 @@
   let scrollLocked = false;
 
   function syncScrollLock() {
-    const modalOpen = !modal.classList.contains("hidden");
-    const drawerOpen = aiDrawer.classList.contains("is-open");
+    const modalOpen = Boolean(modal) && !modal.classList.contains("hidden");
+    const drawerOpen =
+      Boolean(aiDrawer) && aiDrawer.classList.contains("is-open");
     const shouldLock = modalOpen || drawerOpen;
     if (shouldLock === scrollLocked) return;
     scrollLocked = shouldLock;
@@ -751,28 +776,34 @@
       aiLastFocused = null;
     }
   }
-  aiLauncher.addEventListener("click", () => toggleAi(undefined, aiLauncher));
-  closeAiDrawer.addEventListener("click", () => toggleAi(false));
-  openAiFromIntro.addEventListener("click", () =>
-    toggleAi(true, openAiFromIntro),
-  );
+  if (aiLauncher && aiDrawer && closeAiDrawer) {
+    aiLauncher.addEventListener("click", () =>
+      toggleAi(undefined, aiLauncher),
+    );
+    closeAiDrawer.addEventListener("click", () => toggleAi(false));
+    if (openAiFromIntro) {
+      openAiFromIntro.addEventListener("click", () =>
+        toggleAi(true, openAiFromIntro),
+      );
+    }
 
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      if (!modal.classList.contains("hidden")) {
-        closeModal();
-      } else if (aiDrawer.classList.contains("is-open")) {
-        toggleAi(false);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        if (modal && !modal.classList.contains("hidden")) {
+          closeModal();
+        } else if (aiDrawer.classList.contains("is-open")) {
+          toggleAi(false);
+        }
+        return;
       }
-      return;
-    }
-    if (event.key !== "Tab") return;
-    if (!modal.classList.contains("hidden")) {
-      trapFocus(modal, event);
-    } else if (aiDrawer.classList.contains("is-open")) {
-      trapFocus(aiDrawer, event);
-    }
-  });
+      if (event.key !== "Tab") return;
+      if (modal && !modal.classList.contains("hidden")) {
+        trapFocus(modal, event);
+      } else if (aiDrawer.classList.contains("is-open")) {
+        trapFocus(aiDrawer, event);
+      }
+    });
+  }
 
   const TARIQ_PROFILE = {
     identity: {
@@ -1045,8 +1076,8 @@
 
     if (intent === "missing" && bestScore > 0) {
       return roman
-        ? `Tariq ki ${/email|phone|number|mobile|whatsapp/i.test(query) ? "email/phone/WhatsApp" : /gpa|cgpa/i.test(query) ? "GPA/CGPA" : /certificate id|issue date|completion date/i.test(query) ? "Certificate ID/completion date" : "woh private/salary"} publicly listed nahi hai. ${extLink("#contact", "Contact form")} ya ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")} se rabta karein.`
-        : `That personal detail isn't listed publicly. Please use the ${extLink("#contact", "Contact form")}, ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}, or ${extLink(TARIQ_PROFILE.links.github, "GitHub")} for verified contact or profile information.`;
+        ? `Tariq ki ${/email|phone|number|mobile|whatsapp/i.test(query) ? "email/phone/WhatsApp" : /gpa|cgpa/i.test(query) ? "GPA/CGPA" : /certificate id|issue date|completion date/i.test(query) ? "Certificate ID/completion date" : "woh private/salary"} publicly listed nahi hai. ${extLink("contact.html", "Contact form")} ya ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")} se rabta karein.`
+        : `That personal detail isn't listed publicly. Please use the ${extLink("contact.html", "Contact form")}, ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}, or ${extLink(TARIQ_PROFILE.links.github, "GitHub")} for verified contact or profile information.`;
     }
 
     const english = {
@@ -1068,9 +1099,9 @@
       tests: `Tariq's verified Python unittest total is <strong>40/40</strong>: Swynex <strong>6/6</strong>, Chatbot <strong>16/16</strong>, and Stock Tracker <strong>18/18</strong>.`,
       automation: `Tariq builds Google Apps Script <code>doPost(e)</code> webhooks, Google Sheets workflows, 8:00 AM <strong>Asia/Karachi</strong> email digests, offline <code>localStorage</code> fallbacks, and <code>wa.me</code> handoffs.`,
       security: `Tariq works with <strong>Kali Linux</strong> as the primary OS and Windows 10, alongside SHA-256 verification, RBAC, CVE research, VS Code, Antigravity IDE, Repomix, Git, and GitHub.`,
-      hire: `Tariq is available for <strong>freelance work and engineering roles</strong> involving full-stack development, 3D web experiences, Python automation, or security-focused editorial work. ${extLink("#contact", "Use the Contact form")}`,
+      hire: `Tariq is available for <strong>freelance work and engineering roles</strong> involving full-stack development, 3D web experiences, Python automation, or security-focused editorial work. ${extLink("contact.html", "Use the Contact form")}`,
       email: `Email Tariq at ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}.`,
-      contact: `Use the ${extLink("#contact", "Contact form")}, email ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}, visit ${extLink(TARIQ_PROFILE.links.github, "GitHub")}, or connect on ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}.`,
+      contact: `Use the ${extLink("contact.html", "Contact form")}, email ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}, visit ${extLink(TARIQ_PROFILE.links.github, "GitHub")}, or connect on ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}.`,
       fallback: `I can answer about Tariq's <strong>profile, education, location, skills, projects, internships, unit tests, automation, security setup, hiring, or links</strong>. Try: “What projects has Tariq built?”`,
     };
 
@@ -1093,9 +1124,9 @@
       tests: `Verified Python unittest result <strong>40/40</strong> hai: Swynex 6/6, Chatbot 16/16, Stock Tracker 18/18.`,
       automation: `Tariq Google Apps Script webhooks, Google Sheets, 8:00 AM Asia/Karachi digests, localStorage fallback, aur wa.me handoffs use karta hai.`,
       security: `Tariq <strong>Kali Linux</strong> aur Windows 10 use karta hai, saath mein SHA-256, RBAC, CVE research, Git aur GitHub.`,
-      hire: `Tariq freelance work aur engineering roles ke liye available hai, khaas tor par full-stack, 3D web, Python automation, aur security-focused kaam ke liye. ${extLink("#contact", "Contact form")}`,
+      hire: `Tariq freelance work aur engineering roles ke liye available hai, khaas tor par full-stack, 3D web, Python automation, aur security-focused kaam ke liye. ${extLink("contact.html", "Contact form")}`,
       email: `Tariq ko email karein: ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}.`,
-      contact: `Tariq se rabta ${extLink("#contact", "Contact form")}, email ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}, ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}, ya ${extLink(TARIQ_PROFILE.links.github, "GitHub")} ke through kiya ja sakta hai.`,
+      contact: `Tariq se rabta ${extLink("contact.html", "Contact form")}, email ${extLink(`mailto:${TARIQ_PROFILE.identity.email}`, TARIQ_PROFILE.identity.email)}, ${extLink(TARIQ_PROFILE.links.linkedin, "LinkedIn")}, ya ${extLink(TARIQ_PROFILE.links.github, "GitHub")} ke through kiya ja sakta hai.`,
       fallback: `Main Tariq ki profile, education, location, skills, projects, internships, tests, automation, security, hiring, aur links ke bare mein madad kar sakta hoon. “Projects batao” likhein.`,
     };
 
@@ -1134,11 +1165,13 @@
       appendMessage(getAiReply(trimmed), false);
     }, delay);
   }
-  aiForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    handleAiQuery(aiInput.value);
-    aiInput.value = "";
-  });
+  if (aiForm && aiInput) {
+    aiForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      handleAiQuery(aiInput.value);
+      aiInput.value = "";
+    });
+  }
   document.querySelectorAll(".ai-chip").forEach((chip) => {
     chip.addEventListener("click", () =>
       handleAiQuery(chip.getAttribute("data-q")),
@@ -1158,4 +1191,22 @@
       aiInput.focus();
     });
   }
+
+  // Interactive credential / certification flip cards (About page)
+  document.querySelectorAll(".cred-card").forEach((card) => {
+    const flip = () => {
+      const flipped = card.classList.toggle("is-flipped");
+      card.setAttribute("aria-pressed", flipped ? "true" : "false");
+    };
+    card.addEventListener("click", flip);
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        flip();
+      }
+    });
+    card.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", (event) => event.stopPropagation());
+    });
+  });
 })();
