@@ -498,6 +498,14 @@
     el.addEventListener("click", () =>
       openModal(el.getAttribute("data-project-id"), el),
     );
+    if (el.getAttribute("role") === "button") {
+      el.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openModal(el.getAttribute("data-project-id"), el);
+        }
+      });
+    }
   });
   closeModalBtn.addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => {
