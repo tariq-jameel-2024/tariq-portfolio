@@ -71,11 +71,26 @@
 
   // Services accordion
   const accordionItems = document.querySelectorAll(".accordion-item");
+  function syncAccordionAria() {
+    accordionItems.forEach((item) => {
+      const trigger = item.querySelector(".accordion-trigger");
+      const panel = item.querySelector(".accordion-body");
+      const isOpen = item.classList.contains("open");
+      if (trigger) {
+        trigger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      }
+      if (panel) {
+        panel.setAttribute("aria-hidden", isOpen ? "false" : "true");
+      }
+    });
+  }
+  syncAccordionAria();
   accordionItems.forEach((item) => {
     item.querySelector(".accordion-trigger").addEventListener("click", () => {
       const isOpen = item.classList.contains("open");
       accordionItems.forEach((other) => other.classList.remove("open"));
       if (!isOpen) item.classList.add("open");
+      syncAccordionAria();
     });
   });
 
@@ -88,8 +103,10 @@
     btn.addEventListener("click", () => {
       const filter = btn.getAttribute("data-filter");
       filterBtns.forEach((b) => {
+        const active = b === btn;
         b.classList.remove("bg-lime-400", "text-black");
         b.classList.add("border", "border-theme", "text-sub");
+        b.setAttribute("aria-pressed", active ? "true" : "false");
       });
       btn.classList.add("bg-lime-400", "text-black");
       btn.classList.remove("border", "border-theme", "text-sub");
@@ -260,6 +277,12 @@
       title: "GYMNOVA — 3D Fitness Platform",
       summary:
         "A zero-build static gym web application hosted on GitHub Pages featuring a Three.js r128 3D centerpiece, interactive member tools, and serverless Google Sheets booking automation.",
+      problem:
+        "Static fitness websites typically cannot capture bookings or send automated membership reminders without paying for a backend server.",
+      architecture:
+        "Zero-build HTML/CSS/JS + Tailwind CSS + Three.js r128 frontend connected to a CORS-safe Google Apps Script doPost(e) webhook and Google Sheets backend, plus BMI calculator, 3-step Goal Quiz, and Member Hub.",
+      outcome:
+        "Deployed free on GitHub Pages with automated 8:00 AM (Asia/Karachi) daily email summaries and 1-click wa.me WhatsApp expiry reminders at zero server cost.",
       highlights: [
         "Interactive 3D Hero centerpiece with dark/light theme persistence in localStorage.",
         "Built-in BMI calculator, 3-step Goal Quiz, Member Hub drawer, and coaches syllabus modal.",
@@ -278,6 +301,12 @@
       title: "VENTURE PAKISTAN — Travel with Tariq",
       summary:
         "A full-stack travel planning application built to help travelers explore Pakistan destinations like Hunza Valley with transparent cost estimation and guided booking.",
+      problem:
+        "Travelers planning northern Pakistan group trips struggle to compare routes, calculate shared budgets, and hand off bookings cleanly.",
+      architecture:
+        "React 19, TypeScript, Tailwind CSS v4, and PostgreSQL/Supabase with interactive destination filtering, group trip cost estimator, Sigma AI travel concierge, and direct WhatsApp booking handoff.",
+      outcome:
+        "Fast, responsive trip planner (Dark/Light mode) enabling instant group budget estimates and streamlined inquiry handoff for destinations like Hunza Valley.",
       highlights: [
         "Built with React 19, TypeScript, Tailwind CSS v4, Lucide React, and PostgreSQL/Supabase.",
         "Interactive trip filter/builder bar and group trip cost estimator.",
@@ -296,6 +325,12 @@
       title: "XSYPHER — Cybersecurity & Tech Platform",
       summary:
         "Co-founded editorial platform publishing timely breakdowns of critical CVEs, threat intelligence, and technology trends.",
+      problem:
+        "Deep-dive engineering, cloud infrastructure, and cybersecurity (CVE) coverage requires a distraction-free, readable dark-theme editorial platform.",
+      architecture:
+        "Structured technical publishing workflow and dark-theme web experience tailored for long-form systems architecture, threat intelligence, and AI benchmark articles.",
+      outcome:
+        "Live independent technology publication (xsypher.com) operated as Co-Founder & Editor-in-Chief.",
       highlights: [
         "Co-founder & editorial contributor covering real-world vulnerabilities and defense.",
         "Distinct dark editorial interface accented with crimson highlights and cyber-themed banners.",
@@ -314,6 +349,12 @@
       title: "LIFECARE ACADEMY — OHS CONSULTANCY",
       summary:
         "LifeCare Academy is an occupational health and safety consultancy and approved training center built with Next.js, TypeScript, HTML, CSS, JavaScript, and Vercel.",
+      problem:
+        "Safety training candidates needed one structured platform to explore international certifications (OTHM, IOSH, OSHA, AOSH, NEBOSH IGC) and book consultations without friction.",
+      architecture:
+        "Next.js + TypeScript frontend deployed on Vercel featuring a structured course catalog, Dark/Light theme toggle, admission inquiry workflow, and quick WhatsApp/email contact channels.",
+      outcome:
+        "Production consultancy platform showcasing 8 core safety programs, 15+ years expertise, and 1,000+ learners trained with clean mobile and desktop conversion flows.",
       highlights: [
         "Approved safety programs covering OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, plus First Aid and ISO assets.",
         "Highlights 15+ years of expertise, 8 core programs, 1,000+ learners trained, and 24/7 support channels.",
@@ -358,13 +399,36 @@
 
   const modal = document.getElementById("projectModal");
   const closeModalBtn = document.getElementById("closeProjectModal");
+  let modalLastFocused = null;
 
-  function openModal(id) {
+  function openModal(id, trigger) {
     const p = projectDetails[id];
     if (!p) return;
     document.getElementById("modalEyebrow").textContent = p.eyebrow;
     document.getElementById("modalTitle").textContent = p.title;
     document.getElementById("modalSummary").textContent = p.summary;
+    const caseStudyWrap = document.getElementById("modalCaseStudy");
+    const caseStudyList = document.getElementById("modalCaseStudyList");
+    const caseStudyRows = [
+      { label: "Problem", value: p.problem },
+      { label: "Architecture & Decisions", value: p.architecture },
+      { label: "Outcome", value: p.outcome },
+    ].filter((item) => item.value);
+    if (caseStudyRows.length) {
+      caseStudyWrap.classList.remove("hidden");
+      caseStudyList.innerHTML = caseStudyRows
+        .map(
+          (item) => `
+        <div class="rounded-xl border border-theme surface-secondary p-4">
+          <dt class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">${item.label}</dt>
+          <dd class="mt-1.5 text-sm text-sub leading-relaxed break-words">${item.value}</dd>
+        </div>`,
+        )
+        .join("");
+    } else {
+      caseStudyWrap.classList.add("hidden");
+      caseStudyList.innerHTML = "";
+    }
     document.getElementById("modalHighlights").innerHTML = p.highlights
       .map((h) => `<li>${h}</li>`)
       .join("");
@@ -374,16 +438,38 @@
           `<a href="${l.href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">${l.label} ↗</a>`,
       )
       .join("");
+    const wasHidden = modal.classList.contains("hidden");
+    if (wasHidden) {
+      const active = document.activeElement;
+      modalLastFocused =
+        trigger &&
+        typeof trigger.matches === "function" &&
+        trigger.matches(
+          'a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"])',
+        )
+          ? trigger
+          : active instanceof HTMLElement
+            ? active
+            : null;
+    }
     modal.classList.remove("hidden");
     modal.classList.add("flex");
+    syncScrollLock();
+    closeModalBtn.focus();
   }
   function closeModal() {
+    if (modal.classList.contains("hidden")) return;
     modal.classList.add("hidden");
     modal.classList.remove("flex");
+    syncScrollLock();
+    if (modalLastFocused && typeof modalLastFocused.focus === "function") {
+      modalLastFocused.focus();
+    }
+    modalLastFocused = null;
   }
   document.querySelectorAll("[data-project-id]").forEach((el) => {
     el.addEventListener("click", () =>
-      openModal(el.getAttribute("data-project-id")),
+      openModal(el.getAttribute("data-project-id"), el),
     );
   });
   closeModalBtn.addEventListener("click", closeModal);
@@ -560,23 +646,98 @@
   const aiForm = document.getElementById("aiForm");
   const aiInput = document.getElementById("aiInput");
 
-  function toggleAi(forceOpen) {
-    const shouldOpen =
-      typeof forceOpen === "boolean"
-        ? forceOpen
-        : !aiDrawer.classList.contains("is-open");
-    if (shouldOpen) {
-      aiDrawer.classList.remove("hidden");
-      aiDrawer.classList.add("is-open");
-      aiInput.focus();
-    } else {
-      aiDrawer.classList.remove("is-open");
-      aiDrawer.classList.add("hidden");
+  let aiLastFocused = null;
+  let scrollLocked = false;
+
+  function syncScrollLock() {
+    const modalOpen = !modal.classList.contains("hidden");
+    const drawerOpen = aiDrawer.classList.contains("is-open");
+    const shouldLock = modalOpen || drawerOpen;
+    if (shouldLock === scrollLocked) return;
+    scrollLocked = shouldLock;
+    document.body.style.overflow = shouldLock ? "hidden" : "";
+  }
+
+  function trapFocus(container, event) {
+    const focusable = Array.from(
+      container.querySelectorAll(
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+      ),
+    ).filter(
+      (el) =>
+        !el.hasAttribute("hidden") &&
+        el.getAttribute("aria-hidden") !== "true" &&
+        el.offsetParent !== null,
+    );
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+    if (!container.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && active === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && active === last) {
+      event.preventDefault();
+      first.focus();
     }
   }
-  aiLauncher.addEventListener("click", () => toggleAi());
+
+  function toggleAi(forceOpen, opener) {
+    const wasOpen = aiDrawer.classList.contains("is-open");
+    const shouldOpen =
+      typeof forceOpen === "boolean" ? forceOpen : !wasOpen;
+    if (shouldOpen) {
+      if (!wasOpen) {
+        const active = document.activeElement;
+        aiLastFocused =
+          opener instanceof HTMLElement
+            ? opener
+            : active instanceof HTMLElement
+              ? active
+              : null;
+      }
+      aiDrawer.classList.remove("hidden");
+      aiDrawer.classList.add("is-open");
+      aiLauncher.setAttribute("aria-expanded", "true");
+      syncScrollLock();
+      aiInput.focus();
+    } else {
+      if (!wasOpen) return;
+      aiDrawer.classList.remove("is-open");
+      aiDrawer.classList.add("hidden");
+      aiLauncher.setAttribute("aria-expanded", "false");
+      syncScrollLock();
+      if (aiLastFocused && typeof aiLastFocused.focus === "function") {
+        aiLastFocused.focus();
+      }
+      aiLastFocused = null;
+    }
+  }
+  aiLauncher.addEventListener("click", () => toggleAi(undefined, aiLauncher));
   closeAiDrawer.addEventListener("click", () => toggleAi(false));
-  openAiFromIntro.addEventListener("click", () => toggleAi(true));
+  openAiFromIntro.addEventListener("click", () =>
+    toggleAi(true, openAiFromIntro),
+  );
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (!modal.classList.contains("hidden")) {
+        closeModal();
+      } else if (aiDrawer.classList.contains("is-open")) {
+        toggleAi(false);
+      }
+      return;
+    }
+    if (event.key !== "Tab") return;
+    if (!modal.classList.contains("hidden")) {
+      trapFocus(modal, event);
+    } else if (aiDrawer.classList.contains("is-open")) {
+      trapFocus(aiDrawer, event);
+    }
+  });
 
   const TARIQ_PROFILE = {
     identity: {
