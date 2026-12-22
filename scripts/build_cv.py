@@ -424,7 +424,7 @@ def build() -> Path:
         [
             [
                 Paragraph("BS in Computer Engineering", st["edu_degree"]),
-                Paragraph("2024", st["date"]),
+                Paragraph("2028", st["date"]),
             ]
         ],
         colWidths=[avail * 0.72, avail * 0.28],
