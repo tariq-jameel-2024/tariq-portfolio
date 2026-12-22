@@ -1083,7 +1083,7 @@
 
     const english = {
       greeting: `Hi. I'm TJ AI, Tariq Jameel's portfolio assistant. Ask me about his projects, education, internships, stack, or contact links.`,
-      bio: `<strong>Tariq Jameel</strong> is a Software Developer and Computer Engineer. He is based in ${TARIQ_PROFILE.identity.location}.`,
+      bio: `<strong>Tariq Jameel</strong> is a Computer Engineer, Full-Stack Developer, and Co-Founder & Editor-in-Chief of <strong>xSypher</strong>. He is based in ${TARIQ_PROFILE.identity.location}.`,
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq is based in <strong>${TARIQ_PROFILE.identity.location}</strong>. His primary work environment is Kali Linux and Windows 10.`,
       skills: `<strong>Frontend:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.<br><strong>Security:</strong> ${TARIQ_PROFILE.stack.security}.<br><strong>Deployment:</strong> ${TARIQ_PROFILE.stack.deployment}.`,
@@ -1108,7 +1108,7 @@
 
     const romanUrdu = {
       greeting: `Assalam-o-Alaikum. Main TJ AI hoon, Tariq Jameel ka portfolio assistant. Aap projects, education, internships, skills, ya contact ke bare mein pooch sakte hain.`,
-      bio: `<strong>Tariq Jameel</strong> Software Developer aur Computer Engineer hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai.`,
+      bio: `<strong>Tariq Jameel</strong> Computer Engineer, Full-Stack Developer, aur <strong>xSypher</strong> ke Co-Founder & Editor-in-Chief hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai.`,
       education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
       location: `Tariq <strong>${TARIQ_PROFILE.identity.location}</strong> se hain. Unka primary work environment Kali Linux aur Windows 10 hai.`,
       skills: `Tariq ki skills frontend, Python backend, PostgreSQL/Supabase, Three.js, automation aur security mein hain. Frontend: HTML, CSS, JavaScript, TypeScript, React 19, Next.js, Tailwind CSS, Three.js. Backend: Python 3 standard library, FastAPI, PostgreSQL, Supabase. Automation: Google Apps Script, Google Sheets, email digests. Security: Kali Linux, SHA-256, RBAC. Deployment: Vercel, GitHub Pages.`,
