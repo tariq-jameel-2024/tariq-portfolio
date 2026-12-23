@@ -1,4 +1,12 @@
 node_modules/
+.next/
+out/
+build/
+dist/
+
+# Local environment variables (never commit)
+.env
+.env*.local
 
 # Python CV build environment
 .venv/
@@ -9,3 +17,7 @@ __pycache__/
 .agents/
 .claude/
 skills-lock.json
+
+# Misc
+.DS_Store
+*.tsbuildinfo

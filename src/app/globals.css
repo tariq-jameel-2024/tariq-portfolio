@@ -1,3 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Original custom design system, migrated verbatim from css/styles.css.
+   The only change: a[href="contact.html"] selectors now target /contact.
+   ========================================================================== */
+
 :root {
   --bg-primary: #050505;
   --bg-secondary: #0b0b0d;
@@ -936,7 +945,7 @@ html.light-theme ::-webkit-scrollbar-thumb {
 
 /* Respect reduced motion */
 /* Hero CTA hover highlight (multi-page: Contact opens contact.html) */
-.hero-meta-anim a[href="contact.html"] {
+.hero-meta-anim a[href="/contact"] {
   transition:
     color 0.28s ease,
     border-color 0.28s ease,
@@ -944,15 +953,15 @@ html.light-theme ::-webkit-scrollbar-thumb {
     box-shadow 0.28s ease,
     transform 0.28s ease;
 }
-.hero-meta-anim a[href="contact.html"]:hover,
-.hero-meta-anim a[href="contact.html"]:focus-visible {
+.hero-meta-anim a[href="/contact"]:hover,
+.hero-meta-anim a[href="/contact"]:focus-visible {
   border-color: rgba(239, 68, 68, 0.82);
   color: #ef4444;
   background-color: rgba(239, 68, 68, 0.1);
   box-shadow: 0 0 22px rgba(239, 68, 68, 0.18);
 }
-html.light-theme .hero-meta-anim a[href="contact.html"]:hover,
-html.light-theme .hero-meta-anim a[href="contact.html"]:focus-visible {
+html.light-theme .hero-meta-anim a[href="/contact"]:hover,
+html.light-theme .hero-meta-anim a[href="/contact"]:focus-visible {
   border-color: rgba(220, 38, 38, 0.82);
   color: #dc2626;
   background-color: rgba(220, 38, 38, 0.08);
@@ -972,7 +981,7 @@ html.light-theme .hero-meta-anim a[href="contact.html"]:focus-visible {
   #heroTitleLayer h1,
   .footer-wordmark,
   #navbar .nav-link::after,
-  .hero-meta-anim a[href="contact.html"] {
+  .hero-meta-anim a[href="/contact"] {
     transition-duration: 0.01ms !important;
   }
 }
@@ -1093,7 +1102,7 @@ html.light-theme .footer-wordmark {
 
   #contact a,
   footer a,
-  .hero-meta-anim a[href="contact.html"],
+  .hero-meta-anim a[href="/contact"],
   .hero-meta-anim a.download-cv-btn,
   .project-row a,
   #modalActions a {
@@ -1205,7 +1214,7 @@ html.light-theme .footer-wordmark {
   #navbar > div:first-child > a:first-child,
   #contact a,
   footer a,
-  .hero-meta-anim a[href="contact.html"],
+  .hero-meta-anim a[href="/contact"],
   .hero-meta-anim a.download-cv-btn,
   .project-row a,
   #modalActions a {
@@ -1406,4 +1415,18 @@ html.light-theme .cred-face::after {
 .hover\:text-main:hover,
 .hover\:text-main:focus-visible {
   color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Fonts are self-hosted through next/font/google; map the generated
+   families onto the original font stacks (same families and weights).
+   ========================================================================== */
+body {
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.font-display {
+  font-family: var(--font-syne), var(--font-space-grotesk), sans-serif;
+}
+.font-grotesk {
+  font-family: var(--font-space-grotesk), var(--font-inter), sans-serif;
 }

@@ -13,8 +13,8 @@ Requires:
     pip install reportlab
 
 Output:
-    assets/docs/Tariq-Jameel-CV.pdf   (the exact file every "Download CV"
-                                       button on the portfolio links to)
+    public/assets/docs/Tariq-Jameel-CV.pdf   (the exact file every "Download CV"
+                                              button on the portfolio links to)
 """
 
 from __future__ import annotations
@@ -53,7 +53,7 @@ MUTED = HexColor("#333333")      # secondary metadata
 RULE = HexColor("#CCCCCC")       # 0.5pt section dividers
 PAGE_BG = HexColor("#FFFFFF")
 
-OUTPUT = Path(__file__).resolve().parent.parent / "assets" / "docs" / "Tariq-Jameel-CV.pdf"
+OUTPUT = Path(__file__).resolve().parent.parent / "public" / "assets" / "docs" / "Tariq-Jameel-CV.pdf"
 
 # --------------------------------------------------------------------------
 # Typography — Helvetica (classic Swiss/technical proportions, base-14)

@@ -1,0 +1,597 @@
+import Icon from "@/components/Icon";
+import Link from "next/link";
+import ProjectFilters from "@/components/ProjectFilters";
+import ProjectMedia from "@/components/ProjectMedia";
+import ProjectModal from "@/components/ProjectModal";
+
+export default function Projects() {
+  return (
+    <main>
+{" "}
+{" "}
+<section id="projects" className="relative pt-28 sm:pt-32 pb-10 sm:pb-14 border-b border-theme surface-bg">{" "}
+<div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
+<div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6">{" "}
+<div>{" "}
+<p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">{" "}
+02 — Portfolio{" "}
+</p>{" "}
+<h1 className="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-none tracking-tight text-main">{" "}
+SELECTED WORK{" "}
+</h1>{" "}
+<p className="mt-4 max-w-xl text-sm text-sub leading-relaxed">{" "}
+Deep engineering case studies — the problem, the architecture,
+                the stack, how each system was verified, and where to run it
+                live.{" "}
+</p>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-2" id="projectFilters" role="group" aria-label="Filter projects by category">{" "}
+<button type="button" data-filter="all" aria-pressed="true" className="filter-btn px-4 py-2 rounded-full text-xs font-medium bg-lime-400 text-black transition-all">{" "}
+All{" "}
+</button>{" "}
+<button type="button" data-filter="fullstack" aria-pressed="false" className="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all">{" "}
+Full-Stack{" "}
+</button>{" "}
+<button type="button" data-filter="web3d" aria-pressed="false" className="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all">{" "}
+3D & Automation{" "}
+</button>{" "}
+<button type="button" data-filter="python" aria-pressed="false" className="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all">{" "}
+Python & Security{" "}
+</button>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+</section>{" "}
+{" "}
+<section className="relative py-16 sm:py-24 surface-bg">{" "}
+<div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
+<div id="projectsList" className="space-y-20 sm:space-y-28">{" "}
+{" "}
+<article className="project-row reveal-left space-y-8" data-category="fullstack">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-7">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="lifecare" aria-label="Open LifeCare Academy case study">{" "}
+<img src="/assets/images/project-lifecare.webp" width="960" height="540" loading="lazy" decoding="async" alt="LifeCare Academy occupational health and safety consultancy homepage" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" data-legacy-fallback="true" />{" "}
+<div className="hidden absolute inset-0 items-center justify-center bg-[#0b1730] text-white">{" "}
+<div className="text-center px-6">{" "}
+<p className="font-display font-extrabold text-2xl sm:text-3xl">{" "}
+LifeCare Academy{" "}
+</p>{" "}
+<p className="mt-2 text-xs text-slate-300">{" "}
+Occupational Health and Safety Consultancy{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+<div className="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#0b1730] border border-cyan-300/20 shadow-lg">{" "}
+<img src="/assets/images/lifecare-logo.webp" width="352" height="70" loading="lazy" decoding="async" alt="LifeCare Academy exact logo" className="h-7 sm:h-8 w-auto object-contain" data-legacy-fallback="true" />{" "}
+<span className="hidden text-xs font-bold tracking-wide text-white">LifeCare Academy</span>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-5 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
+01 / Occupational Health & Safety{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+LIFECARE ACADEMY{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Production consultancy platform for an approved safety
+                    training center — structured exploration of OTHM, IOSH,
+                    OSHA, AOSH, and NEBOSH IGC programs with admission inquiry
+                    workflows and consultation booking.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Next.js</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">TypeScript</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">HTML / CSS / JS</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Vercel</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://lifecareacademy.vercel.app" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Live Site</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/lifecareacademy" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-cyan-400/60 transition-colors">{" "}
+<span>GitHub</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Safety-training candidates had no single structured place to
+                    compare international certifications (OTHM, IOSH, OSHA,
+                    AOSH, NEBOSH IGC) and start an admission without friction.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Next.js + TypeScript application deployed on Vercel: static
+                    course catalog data, admission inquiry form workflow,
+                    dark/light theme persistence, and WhatsApp/email contact
+                    channels routed from every page.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Live production deployment at lifecareacademy.vercel.app;
+                    catalog and admission flows checked across mobile and
+                    desktop viewports with TypeScript compile-time guarantees on
+                    every component boundary.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
+<article className="project-row reveal-right space-y-8" data-category="fullstack">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
+02 / Full-Stack Travel App{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+VENTURE PAKISTAN{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+&quot;Travel with Tariq&quot; — an interactive trip builder for
+                    northern Pakistan destinations like Hunza Valley, with a
+                    group cost estimator, WhatsApp booking handoff, and the
+                    Sigma AI travel concierge.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">React 19</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">TypeScript</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Tailwind CSS v4</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">PostgreSQL / Supabase</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://tariq-jameel-2024.github.io/venture-pakistan/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Live Site</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/venture-pakistan" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-cyan-400/60 transition-colors">{" "}
+<span>GitHub</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-7 order-1 lg:order-2">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group" role="button" tabIndex={0} data-project-id="venture" aria-label="Open Venture Pakistan case study">{" "}
+<img src="/assets/images/project-venture.webp" width="960" height="540" loading="lazy" decoding="async" alt="Venture Pakistan Travel App" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Travelers planning group trips to northern Pakistan
+                    struggle to compare routes, calculate shared budgets, and
+                    hand a booking cleanly to a human — spreadsheets and chat
+                    threads break down.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+React 19 + TypeScript SPA with Tailwind CSS v4 and a
+                    PostgreSQL/Supabase data layer. Interactive destination
+                    filter/builder, deterministic group cost estimator, Sigma AI
+                    concierge, and a WhatsApp handoff that packages the
+                    itinerary for the operator.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+TypeScript strict-mode compile checks across components;
+                    estimator math exercised across group-size and itinerary
+                    edge cases; production static build shipped and verified
+                    live on GitHub Pages with dark/light theme persistence.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
+<article className="project-row reveal-left space-y-8" data-category="web3d fullstack">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-7">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="gymnova" aria-label="Open Gymnova case study">{" "}
+<img src="/assets/images/project-gymnova.webp" width="960" height="540" loading="lazy" decoding="async" alt="Gymnova 3D Fitness Platform" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+<div className="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#fffaf5]/95 border border-orange-500/35 shadow-lg">{" "}
+<img src="/assets/images/gymnova-logo.webp" width="266" height="78" loading="lazy" decoding="async" alt="Gymnova exact logo" className="h-6 sm:h-7 w-auto object-contain" />{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-5 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-orange-400">{" "}
+03 / 3D Web & Automation{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+GYMNOVA{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Zero-build 3D fitness & coaching platform with a
+                    Three.js r128 hero centerpiece, BMI calculator, 3-step Goal
+                    Quiz, Member Hub drawer, and free Google Sheets booking
+                    automation with 8:00 AM daily reports.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Three.js r128</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Tailwind CSS</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Apps Script Webhook</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">GitHub Pages</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://tariq-jameel-2024.github.io/gymnova/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Live Site</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/gymnova" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-orange-400/60 transition-colors">{" "}
+<span>GitHub</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Static fitness websites cannot capture bookings or send
+                    automated membership reminders without paying for a backend
+                    server — and most gyms will not.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Zero-build HTML/CSS/JS + Tailwind frontend with a Three.js
+                    r128 3D scene, connected to a CORS-safe Google Apps Script{" "}
+<span className="text-main">doPost(e)</span>{" "}webhook writing live
+                    to Google Sheets — plus BMI, Goal Quiz, and Member Hub
+                    modules.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<span className="text-main">text/plain</span>{" "}payload dispatch
+                    verified against Apps Script CORS behavior; 8:00 AM
+                    Asia/Karachi scheduled email digests and 1-click{" "}
+<span className="text-main">wa.me</span>{" "}expiry reminders
+                    confirmed end-to-end — at zero server cost.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
+<article className="project-row reveal-right space-y-8" data-category="python">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-amber-400">{" "}
+04 / Zero-Dependency Python Suite{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+INTERNSHIP SYSTEMS{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Production-tested Python 3 stdlib applications shipped
+                    during Swynex Technologies & CodeAlpha internships: an
+                    RBAC Recruitment Portal with SHA-256 verified inputs (6/6),
+                    a Dual Web/CLI Chatbot (16/16), and a Stock Portfolio
+                    Tracker with CSV/TXT export (18/18).{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Python 3 stdlib</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">http.server</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">40/40 unittest</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">RBAC & SHA-256</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-400 text-black text-xs font-semibold hover:bg-amber-300 transition-colors">{" "}
+<span>Recruitment Repo</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-amber-400/60 transition-colors">{" "}
+<span>Stock Tracker</span>{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/CodeAlpha_BasicChatbot" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-amber-400/60 transition-colors">{" "}
+<span>Chatbot</span>{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-7 order-1 lg:order-2">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl p-5 sm:p-7 font-mono text-xs sm:text-[13px] leading-relaxed bg-[#0a0a0d] text-zinc-200 border border-white/10">{" "}
+<div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">{" "}
+<div className="flex items-center gap-2">{" "}
+<span className="w-2.5 h-2.5 rounded-full bg-rose-500"></span>{" "}
+<span className="w-2.5 h-2.5 rounded-full bg-amber-400"></span>{" "}
+<span className="w-2.5 h-2.5 rounded-full bg-lime-400"></span>{" "}
+<span className="ml-2 text-[11px] text-zinc-400">tariq@kali:~/internships$ python3 -m unittest</span>{" "}
+</div>{" "}
+<span className="text-[10px] px-2 py-0.5 rounded bg-lime-400/15 text-lime-400 animate-pulse">40 / 40 PASS</span>{" "}
+</div>{" "}
+<div className="space-y-2 text-zinc-300">{" "}
+<p>{" "}
+<span className="text-lime-400">✓</span>{" "}
+swynex-task04-recruitment-demo —{" "}
+<span className="text-zinc-400">RBAC + SHA-256 + 6/6 tests</span>{" "}
+</p>{" "}
+<p>{" "}
+<span className="text-lime-400">✓</span>{" "}
+CodeAlpha_BasicChatbot —{" "}
+<span className="text-zinc-400">Web UI + CLI + 16/16 tests</span>{" "}
+</p>{" "}
+<p>{" "}
+<span className="text-lime-400">✓</span>{" "}
+CodeAlpha_StockPortfolioTracker —{" "}
+<span className="text-zinc-400">CSV/TXT Export + 18/18 tests</span>{" "}
+</p>{" "}
+<div className="pt-3 mt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400">{" "}
+<span>Dependencies: 0 external packages (100% stdlib)</span>{" "}
+<span className="text-lime-400">Status: Production Verified</span>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Internship systems had to demonstrate real correctness —
+                    access control, input tampering, invalid state jumps —
+                    without installing a single third-party package.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Python 3 stdlib{" "}<span className="text-main">http.server</span>{" "}
+powering dual Web UI + CLI modes; RBAC recruiter/viewer
+                    guard, SHA-256 checksum input verification, strict{" "}
+<span className="text-main">open → pending → closed</span>{" "}state
+                    machine, and CSV/TXT report exports.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<span className="text-main">40/40</span>{" "}automated{" "}
+<span className="text-main">unittest</span>{" "}checks green across
+                    three repositories (6/6 + 16/16 + 18/18) — state
+                    transitions, RBAC denials, and checksum rejections asserted
+                    deterministically.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
+<article className="project-row reveal-left space-y-8" data-category="python fullstack">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-7">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="xsypher" aria-label="Open xSypher case study">{" "}
+<img src="/assets/images/project-xsypher.webp" width="960" height="540" loading="lazy" decoding="async" alt="xSypher Cybersecurity Platform" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+<div className="absolute top-4 left-4 px-3.5 py-2 rounded-xl bg-[#09090b]/90 border border-rose-500/40 backdrop-blur-md shadow-lg">{" "}
+<img src="/assets/images/xsypher-logo.webp" width="163" height="31" loading="lazy" decoding="async" alt="xSypher exact logo" className="h-5 sm:h-6 w-auto object-contain" />{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-5 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
+05 / Cybersecurity Editorial{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+XSYPHER{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Co-founded cybersecurity and technology editorial platform
+                    delivering sharp analysis on critical CVEs, threat
+                    intelligence, and modern security engineering inside a
+                    high-contrast dark & crimson reading experience.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Co-Founder</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">CVE Analysis</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">xsypher.com</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-semibold hover:bg-rose-500 transition-colors">{" "}
+<span>Visit xSypher.com</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Deep-dive CVE and cloud-infrastructure coverage needs a
+                    distraction-free, readable dark-theme publishing surface —
+                    generic CMS themes fight long-form technical diagrams.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Structured technical publishing workflow and dark editorial
+                    interface (crimson-accented) tuned for long-form systems
+                    architecture, threat-intelligence, and AI-benchmark
+                    articles, operated as Editor-in-Chief.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Live independent publication at xsypher.com with editorial
+                    quality review on every issue — claims cross-checked
+                    against primary CVE sources before release.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
+<article className="project-row reveal-right space-y-8" data-category="fullstack">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-emerald-400">{" "}
+06 / Smart Academic Insights{" "}
+</p>{" "}
+<h2 className="exam-marks-heading font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+EXAM MARKS CALCULATOR{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Calculate your marks, percentage, average, grade, and
+                    overall performance instantly — a zero-latency browser
+                    utility for students.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">HTML / CSS / JS</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">GitHub Pages</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Frontend Utility</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://tariq-jameel-2024.github.io/exam-marks-calculator/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Live Site</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/exam-marks-calculator" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-emerald-400/60 transition-colors">{" "}
+<span>GitHub</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-7 order-1 lg:order-2">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="examMarks" aria-label="Open Exam Marks Calculator case study">{" "}
+<img src="/assets/images/project-exam-marks.webp" width="1234" height="910" loading="lazy" decoding="async" alt="Exam Marks Calculator dashboard preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" data-legacy-fallback="true" />{" "}
+<div className="hidden absolute inset-0 items-center justify-center bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white">{" "}
+<div className="text-center px-6">{" "}
+<div className="mx-auto inline-flex w-14 h-14 items-center justify-center rounded-2xl bg-emerald-400 text-slate-950">{" "}
+<Icon name="calculator" className="w-7 h-7" />{" "}
+</div>{" "}
+<p className="mt-4 font-display font-extrabold uppercase text-xl sm:text-3xl">{" "}
+Exam Marks Calculator{" "}
+</p>{" "}
+<p className="mt-2 text-xs text-slate-300">{" "}
+Smart Academic Insights{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+<div className="absolute top-4 left-4 p-2 rounded-xl bg-[#fff7f7]/95 border border-rose-500/20 shadow-lg">{" "}
+<img src="/assets/images/exam-marks-logo.png" width="256" height="256" loading="lazy" decoding="async" alt="Exam Marks Calculator exact logo" className="h-8 w-8 sm:h-9 sm:w-9 rounded-lg object-contain" />{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Students calculate subject totals, percentages, averages,
+                    and letter grades manually across calculators — slow and
+                    error-prone under exam pressure.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Lightweight static web utility — deterministic client-side
+                    grading logic in vanilla HTML/CSS/JS with zero backend
+                    dependency, deployed as a static bundle.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification & Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Live on GitHub Pages at zero backend latency; grade and
+                    percentage outputs cross-checked against hand calculations
+                    across desktop and mobile browsers.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+</div>{" "}
+</div>{" "}
+</section>{" "}
+{" "}
+<section className="relative py-16 sm:py-20 border-t border-theme surface-secondary">{" "}
+<div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
+<div className="reveal flex flex-col sm:flex-row sm:items-center justify-between gap-6">{" "}
+<div>{" "}
+<p className="font-grotesk font-semibold text-lg sm:text-xl text-main">{" "}
+Want the deep dive on any of these systems?{" "}
+</p>{" "}
+<p className="mt-1.5 text-sm text-sub">{" "}
+Ask TJ AI above, or send the problem you&apos;re solving — I&apos;ll share
+                the relevant architecture notes.{" "}
+</p>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 shrink-0">{" "}
+<Link href="/contact" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Contact</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</Link>{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<Icon name="download" className="w-3.5 h-3.5" />{" "}
+<span>Download CV</span>{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+</section>{" "}
+      <ProjectFilters />
+      <ProjectMedia />
+      <ProjectModal />
+    </main>
+  );
+}
