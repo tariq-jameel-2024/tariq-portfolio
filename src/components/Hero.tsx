@@ -73,7 +73,7 @@ export default function Hero() {
             >
               <div className="portrait-float">
                 <img
-                  src="/assets/images/profile.png"
+                  src="/assets/images/profile.webp"
                   width={498}
                   height={680}
                   loading="eager"

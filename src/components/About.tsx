@@ -31,7 +31,7 @@ Computer Engineer (CECOS University, Peshawar — 2028), Co-Founder
 <div className="reveal-left md:col-span-5 flex flex-col items-center">{" "}
 <div className="relative w-full max-w-sm flex justify-center portrait-float">{" "}
 <div className="absolute inset-x-6 bottom-0 h-28 rounded-full blur-3xl opacity-35 pointer-events-none" style={{ background: "radial-gradient(\n                      circle,\n                      rgba(163, 230, 53, 0.45),\n                      transparent 70%\n                    )" }}></div>{" "}
-<img src="/assets/images/profile.png" width="498" height="680" loading="lazy" decoding="async" alt="Tariq Jameel portrait" className="relative z-10 max-h-[440px] w-auto object-contain" />{" "}
+<img src="/assets/images/profile.webp" width="498" height="680" loading="lazy" decoding="async" alt="Tariq Jameel portrait" className="relative z-10 max-h-[440px] w-auto object-contain" />{" "}
 </div>{" "}
 <p className="mt-4 text-[11px] tracking-[0.16em] uppercase text-sub text-center">{" "}
 Tariq Jameel • BS Computer Engineering{" "}

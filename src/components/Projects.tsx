@@ -521,7 +521,7 @@ Smart Academic Insights{" "}
 </div>{" "}
 </div>{" "}
 <div className="absolute top-4 left-4 p-2 rounded-xl bg-[#fff7f7]/95 border border-rose-500/20 shadow-lg">{" "}
-<img src="/assets/images/exam-marks-logo.png" width="256" height="256" loading="lazy" decoding="async" alt="Exam Marks Calculator exact logo" className="h-8 w-8 sm:h-9 sm:w-9 rounded-lg object-contain" />{" "}
+<img src="/assets/images/exam-marks-logo.webp" width="256" height="256" loading="lazy" decoding="async" alt="Exam Marks Calculator exact logo" className="h-8 w-8 sm:h-9 sm:w-9 rounded-lg object-contain" />{" "}
 </div>{" "}
 </div>{" "}
 </div>{" "}

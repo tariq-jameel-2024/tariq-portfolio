@@ -53,14 +53,19 @@ export const metadata: Metadata = {
     ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
     : undefined,
   icons: {
-    icon: [{ url: "/assets/images/favicon.svg", type: "image/svg+xml" }],
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+      { url: "/icon.png", sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
     type: "website",
     title: "Tariq Jameel — Full-Stack & Python Developer",
     description:
       "Tariq Jameel is a Full-Stack & Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences.",
-    siteName: "Tariq Jameel Portfolio",
+    siteName: "Tariq Jameel",
     url: SITE_URL,
     images: [
       {
@@ -99,7 +104,8 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: "Tariq Jameel Portfolio",
+      name: "Tariq Jameel",
+      alternateName: "Tariq Jameel Portfolio",
       publisher: { "@id": `${SITE_URL}/#person` },
     },
   ],
