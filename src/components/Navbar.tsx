@@ -97,22 +97,16 @@ export default function Navbar() {
           href={logoHref}
           className="flex items-center gap-2.5 shrink-0 whitespace-nowrap group"
         >
-          <span className="w-8 h-8 shrink-0 rounded-full border border-theme flex items-center justify-center bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300">
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="text-main"
-              aria-hidden="true"
-            >
-              <path d="M3 5.5h9M7.5 5.5v13" />
-              <path d="M14 5.5v8.8c0 2.8-1.2 4.2-3.2 4.2-1.4 0-2.5-.7-3.1-1.8" />
-            </svg>
+          <span className="w-8 h-8 shrink-0 rounded-full border border-theme overflow-hidden bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300">
+            <img
+              src="/images/tariq-avatar.webp"
+              alt="Tariq Jameel"
+              width={32}
+              height={32}
+              className="w-full h-full object-cover rounded-full"
+              loading="eager"
+              decoding="async"
+            />
           </span>
           <span className="font-display font-extrabold tracking-tight text-xs sm:text-sm lg:text-base whitespace-nowrap text-main">
             TARIQ JAMEEL<span className="text-lime-400">.</span>

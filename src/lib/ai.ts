@@ -10,7 +10,7 @@ export const TARIQ_PROFILE = {
   identity: {
     name: "Tariq Jameel",
     role: "Software Developer & Computer Engineer",
-    email: "jameeltariq014@gmail.com",
+    email: "tariqjameel@xsypher.com",
     location: "Peshawar / Tehsil Barawal, Upper Dir, Pakistan",
     environment: "Kali Linux (primary) & Windows 10",
     tools: "VS Code, Antigravity IDE, Repomix, Git & GitHub",
@@ -215,7 +215,7 @@ const AI_INTENTS: Record<string, string[]> = {
   ],
   lifecare: ["lifecare", "life care", "safety", "nebosh", "iosh", "osha", "othm", "aosh"],
   hire: ["hire", "hiring", "freelance", "available", "role", "job", "naukri"],
-  email: ["email", "email address", "mail", "e-mail", "jameeltariq014"],
+  email: ["email", "email address", "mail", "e-mail", "tariqjameel"],
   contact: [
     "contact",
     "links",

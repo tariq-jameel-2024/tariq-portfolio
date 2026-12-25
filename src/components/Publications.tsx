@@ -24,10 +24,10 @@ export default function Publications() {
     <main>
       <section
         id="publications"
-        className="relative pt-28 sm:pt-32 pb-12 sm:pb-16 border-b border-theme surface-bg overflow-hidden"
+        className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 border-b border-theme surface-bg overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-6">
             <div>
               <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">
                 03 — Writing &amp; Dispatches
@@ -37,23 +37,21 @@ export default function Publications() {
               </h1>
             </div>
             <p className="max-w-xl text-sm text-sub leading-relaxed">
-              Technical breakdowns, architecture deep dives, and security
-              dispatches authored by Tariq Jameel as Co-Founder &amp;
-              Editor-in-Chief at xSypher — an independent technology and
-              security publication.
+              Technical breakdowns and security dispatches authored by Tariq
+              Jameel as Co-Founder &amp; Editor-in-Chief at xSypher.
             </p>
           </div>
 
           <article
-            className="reveal-scale relative mt-10 sm:mt-12 rounded-2xl surface-card p-6 sm:p-8 lg:p-10 shadow-2xl overflow-hidden"
+            className="reveal-scale relative mt-6 sm:mt-8 rounded-2xl surface-card p-5 sm:p-6 lg:p-7 shadow-2xl overflow-hidden"
             aria-label="xSypher executive publication"
           >
             <div
               className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-lime-400/10 blur-3xl"
               aria-hidden="true"
             />
-            <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-              <div className="lg:col-span-8 space-y-5">
+            <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+              <div className="lg:col-span-8 space-y-4">
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     href={XSYPHER_URL}
@@ -89,10 +87,8 @@ export default function Publications() {
                     Independent Technology &amp; Security Publication
                   </p>
                   <p className="mt-2 max-w-2xl text-sm text-sub leading-relaxed">
-                    Co-founded editorial platform publishing sharp technical
-                    breakdowns across AI systems, cybersecurity, cloud
-                    infrastructure, and hardware — led by Tariq Jameel as
-                    Co-Founder &amp; Editor-in-Chief.
+                    Sharp technical breakdowns across AI systems, cybersecurity,
+                    cloud infrastructure, and hardware — led by Tariq Jameel.
                   </p>
                 </div>
 
@@ -159,9 +155,9 @@ export default function Publications() {
         </div>
       </section>
 
-      <section className="relative py-16 sm:py-24 surface-bg">
+      <section className="relative pt-8 sm:pt-10 pb-16 sm:pb-24 surface-bg">
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 sm:mb-8">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-lime-400">
                 Authored Dispatches
@@ -169,10 +165,8 @@ export default function Publications() {
               <h2 className="mt-2 font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-main">
                 Latest from xSypher
               </h2>
-              <p className="mt-3 max-w-xl text-sm text-sub leading-relaxed">
-                Every dispatch below is authored by Tariq Jameel and opens
-                directly on xSypher — filter by beat to explore AI systems,
-                cloud infrastructure, and hardware.
+              <p className="mt-2 max-w-xl text-sm text-sub leading-relaxed">
+                Authored by Tariq Jameel — open any dispatch directly on xSypher.
               </p>
             </div>
             <div

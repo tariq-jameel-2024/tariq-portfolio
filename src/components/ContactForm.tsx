@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { Send } from "lucide-react";
 
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
-const CONTACT_EMAIL = "jameeltariq014@gmail.com";
+const CONTACT_EMAIL = "tariqjameel@xsypher.com";
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 type FeedbackType = "success" | "error" | "notice";

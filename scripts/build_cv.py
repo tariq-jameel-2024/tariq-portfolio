@@ -267,7 +267,7 @@ def build() -> Path:
     )
     meta_row = (
         "Peshawar, KP, Pakistan &nbsp;•&nbsp; "
-        '<a href="mailto:jameeltariq014@gmail.com" color="#333333">jameeltariq014@gmail.com</a>'
+        '<a href="mailto:tariqjameel@xsypher.com" color="#333333">tariqjameel@xsypher.com</a>'
         " &nbsp;•&nbsp; "
         '<a href="https://linkedin.com/in/tariq-jameel-dev" color="#333333">linkedin.com/in/tariq-jameel-dev</a>'
         " &nbsp;•&nbsp; "

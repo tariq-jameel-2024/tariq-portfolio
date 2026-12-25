@@ -93,7 +93,7 @@ const structuredData = {
       name: "Tariq Jameel",
       url: SITE_URL,
       jobTitle: "Computer Engineer — Full-Stack Product & Linux/Python Security",
-      email: "mailto:jameeltariq014@gmail.com",
+      email: "mailto:tariqjameel@xsypher.com",
       sameAs: [
         "https://github.com/tariq-jameel-2024",
         "https://www.linkedin.com/in/tariq-jameel-dev",

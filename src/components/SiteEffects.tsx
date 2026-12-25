@@ -197,22 +197,46 @@ export default function SiteEffects() {
     };
 
     if ("IntersectionObserver" in window) {
+      const revealNow = (el: Element, delayMs = 0) => {
+        if (el.classList.contains("visible")) return;
+        const timer = setTimeout(() => {
+          pendingTimeouts.delete(timer);
+          el.classList.add("visible");
+        }, delayMs);
+        pendingTimeouts.add(timer);
+      };
+
       const revObserver = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry, idx) => {
             if (entry.isIntersecting) {
-              const timer = setTimeout(() => {
-                pendingTimeouts.delete(timer);
-                entry.target.classList.add("visible");
-              }, Math.min(idx * 70, 260));
-              pendingTimeouts.add(timer);
+              revealNow(entry.target, Math.min(idx * 70, 260));
               revObserver.unobserve(entry.target);
             }
           });
         },
         { threshold: 0.12 },
       );
-      revealEls.forEach((el) => revObserver.observe(el));
+
+      // Reveal anything already in/near the viewport immediately (handles
+      // mount/route-transition cases where the observer callback is delayed).
+      const vh = window.innerHeight || 900;
+      revealEls.forEach((el, idx) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < vh * 1.05 && r.bottom > -80) {
+          revealNow(el, Math.min(idx * 40, 180));
+          revObserver.unobserve(el);
+          return;
+        }
+        revObserver.observe(el);
+      });
+
+      // Safety net: never leave reveal elements stuck invisible (e.g. VS Code
+      // Simple Browser / edge observer timing).
+      const revealFallback = setTimeout(() => {
+        revealEls.forEach((el) => el.classList.add("visible"));
+      }, 700);
+      pendingTimeouts.add(revealFallback);
 
       const counterObserver = new IntersectionObserver(
         (entries) => {

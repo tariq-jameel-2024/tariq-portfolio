@@ -26,9 +26,9 @@ Have a website, full-stack web app, or Python automation idea?
 {" "}
 <div className="reveal-left lg:col-span-5 space-y-5">{" "}
 <div className="space-y-3 text-sm">{" "}
-<a href="mailto:jameeltariq014@gmail.com" className="flex items-center gap-3 text-sub hover:text-main transition-colors">{" "}
+<a href="mailto:tariqjameel@xsypher.com" className="flex items-center gap-3 text-sub hover:text-main transition-colors">{" "}
 <Icon name="mail" className="w-4 h-4 text-lime-400" />{" "}
-<span>jameeltariq014@gmail.com</span>{" "}
+<span>tariqjameel@xsypher.com</span>{" "}
 </a>{" "}
 <a href="https://github.com/tariq-jameel-2024" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-sub hover:text-main transition-colors">{" "}
 <Icon name="github" className="w-4 h-4 text-lime-400" />{" "}
