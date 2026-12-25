@@ -33,6 +33,43 @@ A structured engineering log — current appointments first, then
 {" "}
 <div className="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">{" "}
 <div className="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-lime-400">{" "}
+2026 – Present{" "}
+</div>{" "}
+<div className="md:col-span-9 space-y-2.5">{" "}
+<h2 className="font-grotesk font-semibold text-lg sm:text-xl text-main">{" "}
+Founder &amp; Lead Developer — SyscallAegis Labs{" "}
+</h2>{" "}
+<p className="text-sm italic text-sub">{" "}
+syscall-aegis · Open Source · github.com/syscall-aegis/syscallaegis-labs{" "}
+</p>{" "}
+<p className="text-sm text-sub leading-relaxed max-w-3xl">{" "}
+Founded the syscall-aegis GitHub organization and engineered a
+                    modular Python Linux runtime security and host telemetry
+                    probe (<code className="text-main">tools/aegis-probe.py</code>)
+                    using kernel/procfs and syscall observability concepts to
+                    audit process boundaries, privilege escalation, and
+                    container anomalies with strict secret redaction and
+                    deterministic JSON output — enforced by GitHub Actions CI
+                    and Python <code className="text-main">unittest</code> suites.{" "}
+</p>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-1">{" "}
+<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>Repository</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/syscall-aegis" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>Organization</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<Link href="/projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>Case Study</span>{" "}
+</Link>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">{" "}
+<div className="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-lime-400">{" "}
 Oct 2026 – Present{" "}
 </div>{" "}
 <div className="md:col-span-9 space-y-2.5">{" "}
@@ -155,7 +192,7 @@ Delivered modular Python 3 stdlib tools with dual Web UI
 {" "}
 <div className="reveal py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">{" "}
 <div className="md:col-span-3 font-grotesk font-bold text-xl sm:text-2xl text-sub">{" "}
-2028{" "}
+Expected 2028{" "}
 </div>{" "}
 <div className="md:col-span-9 space-y-2.5">{" "}
 <h2 className="font-grotesk font-semibold text-lg sm:text-xl text-main">{" "}
@@ -166,8 +203,9 @@ CECOS University of Information Technology and Emerging
                     Sciences, Peshawar, Pakistan{" "}
 </p>{" "}
 <p className="text-sm text-sub leading-relaxed max-w-3xl">{" "}
-Degree focus on software architecture, full-stack web
-                    engineering, Python automation, computer systems, and
+Four-year BS program (In Progress — Expected Graduation:
+                    2028). Degree focus on software architecture, full-stack
+                    web engineering, Python automation, computer systems, and
                     Linux-based security workflows — the foundation for every
                     system in the portfolio.{" "}
 </p>{" "}
@@ -187,7 +225,7 @@ Dates, stacks, and measurable outcomes — ATS-clean and
 </p>{" "}
 </div>{" "}
 <div className="flex flex-wrap items-center gap-3 shrink-0">{" "}
-<a href="./assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" target="_blank" rel="noopener noreferrer" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}

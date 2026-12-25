@@ -30,9 +30,9 @@ const syne = Syne({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Tariq Jameel — Software Developer & Computer Engineer Portfolio",
+  title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
   description:
-    "Tariq Jameel is a Full-Stack & Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences.",
+    "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher, building React, Next.js, FastAPI, Python host telemetry, and Three.js experiences.",
   authors: [{ name: "Tariq Jameel" }],
   creator: "Tariq Jameel",
   alternates: {
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Tariq Jameel — Full-Stack & Python Developer",
+    title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
     description:
-      "Tariq Jameel is a Full-Stack & Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences.",
+      "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher.",
     siteName: "Tariq Jameel",
     url: SITE_URL,
     images: [
@@ -76,9 +76,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tariq Jameel — Full-Stack & Python Developer",
+    title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
     description:
-      "Tariq Jameel is a Full-Stack & Python Developer and Computer Engineer, Co-Founder of xSypher, building React, Next.js, FastAPI, and Three.js experiences.",
+      "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher.",
     images: ["/assets/images/project-lifecare.jpg"],
   },
 };
@@ -92,12 +92,13 @@ const structuredData = {
       "@id": `${SITE_URL}/#person`,
       name: "Tariq Jameel",
       url: SITE_URL,
-      jobTitle: "Software Developer & Computer Engineer",
+      jobTitle: "Computer Engineer — Full-Stack Product & Linux/Python Security",
       email: "mailto:jameeltariq014@gmail.com",
       sameAs: [
         "https://github.com/tariq-jameel-2024",
         "https://www.linkedin.com/in/tariq-jameel-dev",
         "https://xsypher.com",
+        "https://github.com/syscall-aegis/syscallaegis-labs",
       ],
     },
     {

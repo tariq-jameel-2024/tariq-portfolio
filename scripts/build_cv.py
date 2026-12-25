@@ -58,8 +58,8 @@ OUTPUT = Path(__file__).resolve().parent.parent / "public" / "assets" / "docs" /
 # --------------------------------------------------------------------------
 # Typography — Helvetica (classic Swiss/technical proportions, base-14)
 # --------------------------------------------------------------------------
-BODY_SIZE = 8.9
-BODY_LEADING = 10.9
+BODY_SIZE = 8.4
+BODY_LEADING = 10.1
 MARGIN = 0.5 * inch  # 0.5in — inside the 0.45–0.55in spec window
 
 
@@ -69,37 +69,37 @@ def _styles() -> dict[str, ParagraphStyle]:
     s["name"] = ParagraphStyle(
         "name",
         fontName="Helvetica-Bold",
-        fontSize=16.5,
-        leading=18.5,
+        fontSize=16,
+        leading=18,
         textColor=INK_DEEP,
         charSpace=0.4,
-        spaceAfter=1.5,
+        spaceAfter=1.2,
     )
     s["title"] = ParagraphStyle(
         "title",
         fontName="Helvetica-Bold",
-        fontSize=9.6,
-        leading=11.6,
+        fontSize=9.4,
+        leading=11.2,
         textColor=INK,
-        spaceAfter=2.5,
+        spaceAfter=2,
     )
     s["meta"] = ParagraphStyle(
         "meta",
         fontName="Helvetica",
-        fontSize=8.0,
-        leading=10.2,
+        fontSize=7.9,
+        leading=9.8,
         textColor=MUTED,
         alignment=TA_LEFT,
     )
     s["section"] = ParagraphStyle(
         "section",
         fontName="Helvetica-Bold",
-        fontSize=10.2,
-        leading=12,
+        fontSize=9.8,
+        leading=11.4,
         textColor=INK_DEEP,
         charSpace=0.7,
-        spaceBefore=1,
-        spaceAfter=2.5,
+        spaceBefore=0.6,
+        spaceAfter=1.8,
     )
     s["skill"] = ParagraphStyle(
         "skill",
@@ -107,30 +107,30 @@ def _styles() -> dict[str, ParagraphStyle]:
         fontSize=BODY_SIZE,
         leading=BODY_LEADING,
         textColor=INK,
-        spaceAfter=1.2,
+        spaceAfter=0.7,
     )
     s["role"] = ParagraphStyle(
         "role",
         fontName="Helvetica-Bold",
-        fontSize=9.4,
-        leading=11.4,
+        fontSize=9.2,
+        leading=10.8,
         textColor=INK_DEEP,
     )
     s["date"] = ParagraphStyle(
         "date",
         fontName="Helvetica",
-        fontSize=8.6,
-        leading=11.4,
+        fontSize=8.4,
+        leading=10.8,
         textColor=MUTED,
         alignment=TA_RIGHT,
     )
     s["org"] = ParagraphStyle(
         "org",
         fontName="Helvetica-Oblique",
-        fontSize=8.7,
-        leading=11.0,
+        fontSize=8.4,
+        leading=10.2,
         textColor=MUTED,
-        spaceAfter=1.6,
+        spaceAfter=1.0,
     )
     s["bullet"] = ParagraphStyle(
         "bullet",
@@ -142,37 +142,37 @@ def _styles() -> dict[str, ParagraphStyle]:
         bulletIndent=0.5,
         bulletFontName="Helvetica",
         bulletFontSize=BODY_SIZE,
-        spaceAfter=1.3,
+        spaceAfter=0.8,
     )
     s["project"] = ParagraphStyle(
         "project",
         fontName="Helvetica-Bold",
-        fontSize=9.2,
-        leading=11.2,
+        fontSize=9.0,
+        leading=10.6,
         textColor=INK_DEEP,
-        spaceBefore=1.8,
-        spaceAfter=0.8,
+        spaceBefore=1.2,
+        spaceAfter=0.5,
     )
     s["stack"] = ParagraphStyle(
         "stack",
         fontName="Helvetica",
-        fontSize=8.1,
-        leading=10.0,
+        fontSize=7.9,
+        leading=9.4,
         textColor=MUTED,
-        spaceAfter=1.4,
+        spaceAfter=0.9,
     )
     s["edu_degree"] = ParagraphStyle(
         "edu_degree",
         fontName="Helvetica-Bold",
-        fontSize=9.4,
-        leading=11.4,
+        fontSize=9.2,
+        leading=10.8,
         textColor=INK_DEEP,
     )
     s["edu_meta"] = ParagraphStyle(
         "edu_meta",
         fontName="Helvetica",
-        fontSize=8.7,
-        leading=11.0,
+        fontSize=8.4,
+        leading=10.2,
         textColor=MUTED,
     )
     return s
@@ -183,8 +183,8 @@ def _rule(width: float = 540, thickness: float = 0.5) -> HRFlowable:
         width=width,
         thickness=thickness,
         color=RULE,
-        spaceBefore=1.2,
-        spaceAfter=3.6,
+        spaceBefore=0.8,
+        spaceAfter=2.4,
         lineCap="square",
     )
 
@@ -247,9 +247,9 @@ def build() -> Path:
         rightMargin=MARGIN,
         topMargin=MARGIN,
         bottomMargin=MARGIN,
-        title="Tariq Jameel — Computer Engineer | Full-Stack & Python Developer | Co-Founder, xSypher",
+        title="Tariq Jameel — Computer Engineer | Full-Stack & Python Developer | Founder, SyscallAegis Labs & Co-Founder, xSypher",
         author="Tariq Jameel",
-        subject="Engineering resume",
+        subject="Engineering resume — Full-Stack Product & Linux/Python Defensive Security",
     )
 
     avail = LETTER[0] - 2 * MARGIN  # 540pt at 0.5in margins
@@ -260,7 +260,10 @@ def build() -> Path:
     # ------------------------------------------------------------------
     story.append(Paragraph("TARIQ JAMEEL", st["name"]))
     story.append(
-        Paragraph("Computer Engineer | Full-Stack &amp; Python Developer | Co-Founder, xSypher", st["title"])
+        Paragraph(
+            "Computer Engineer | Full-Stack &amp; Python Developer | Founder, SyscallAegis Labs &amp; Co-Founder, xSypher",
+            st["title"],
+        )
     )
     meta_row = (
         "Peshawar, KP, Pakistan &nbsp;•&nbsp; "
@@ -274,7 +277,7 @@ def build() -> Path:
     )
     story.append(Paragraph(meta_row, st["meta"]))
     story.append(_rule(width=avail, thickness=0.75))
-    story.append(Spacer(1, 3))
+    story.append(Spacer(1, 2))
 
     # ------------------------------------------------------------------
     # Technical Skills
@@ -294,7 +297,11 @@ def build() -> Path:
             "FastAPI, Python 3 stdlib (http.server), REST APIs, PostgreSQL, Supabase, Apps Script, CSV/JSON",
         ),
         (
-            "Security, Testing &amp; DevOps",
+            "Cybersecurity &amp; Systems",
+            "Linux Internals, Host &amp; Syscall Telemetry, Python Defensive Tooling, Container Security, GitHub Actions CI",
+        ),
+        (
+            "Testing &amp; DevOps",
             "Kali Linux, RBAC, SHA-256 checksum verification, unittest, Git &amp; GitHub, GitHub Pages, Vercel, Render",
         ),
     ]
@@ -302,7 +309,7 @@ def build() -> Path:
         story.append(
             Paragraph(f'<font name="Helvetica-Bold">{label}:</font>  {items}', st["skill"])
         )
-    story.append(Spacer(1, 3))
+    story.append(Spacer(1, 2))
 
     # ------------------------------------------------------------------
     # Professional Experience (reverse-chronological)
@@ -329,8 +336,17 @@ def build() -> Path:
         story.append(Paragraph(org, st["org"]))
         for b in bullets:
             story.append(_bullet(b, st))
-        story.append(Spacer(1, 2.6))
+        story.append(Spacer(1, 1.5))
 
+    experience(
+        "Founder &amp; Lead Developer &mdash; SyscallAegis Labs",
+        "2026 &ndash; Present",
+        'Open Source &middot; syscall-aegis GitHub organization &middot; <a href="https://github.com/syscall-aegis/syscallaegis-labs" color="#333333">github.com/syscall-aegis/syscallaegis-labs</a>',
+        [
+            "Engineered a Python Linux runtime security and host telemetry probe (aegis-probe.py) under the SyscallAegis open-source organization to monitor process execution, privilege boundaries, and syscall-level anomalies.",
+            "Enforced automated GitHub Actions verification workflows, structured JSON event output, and strict secret-redaction checks for zero sensitive data exposure.",
+        ],
+    )
     experience(
         "Co-Founder &amp; Editor-in-Chief",
         "Oct 2026 &ndash; Present",
@@ -378,7 +394,7 @@ def build() -> Path:
         story.append(Paragraph(f"{stack} &nbsp;&mdash;&nbsp; {links}", st["stack"]))
         for b in bullets:
             story.append(_bullet(b, st))
-        story.append(Spacer(1, 1.4))
+        story.append(Spacer(1, 0.8))
 
     project(
         "LifeCare Academy &mdash; Health &amp; Safety Consultancy Platform",
@@ -424,7 +440,7 @@ def build() -> Path:
         [
             [
                 Paragraph("BS in Computer Engineering", st["edu_degree"]),
-                Paragraph("2028", st["date"]),
+                Paragraph("Expected Graduation: 2028", st["date"]),
             ]
         ],
         colWidths=[avail * 0.72, avail * 0.28],
@@ -468,7 +484,7 @@ def build() -> Path:
             pages = len(pdf)
             links = sum(len(p.get_links()) for p in pdf)
         print(f"Built {OUTPUT} — {pages} page(s), {links} link annotation(s)")
-        if pages > 2:
+        if pages > 1:
             raise SystemExit(f"ERROR: CV spilled to {pages} pages; tighten content.")
     except ImportError:
         print(f"Built {OUTPUT} (install pymupdf for page-count verification)")

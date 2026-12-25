@@ -9,13 +9,14 @@ import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 import RichText from "@/components/RichText";
 
 const INITIAL_WELCOME =
-  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — his projects (Gymnova, Venture Pakistan, xSypher), internships, tech stack, or how to hire him.";
+  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — dual expertise in <strong>Full-Stack Product Engineering</strong> + <strong>Linux/Python Defensive Cybersecurity</strong>, flagship projects (SyscallAegis Labs, xSypher, Venture Pakistan, Gymnova, LifeCare Academy, Zero-Dependency Python Suite), internships, tech stack, or how to hire him.";
 const CLEARED_WELCOME =
-  "Salam! I'm TJ AI. Ask me about Tariq Jameel's projects, internships, skills, education, or contact links.";
+  "Salam! I'm TJ AI. Ask about Tariq Jameel's Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity work, flagship projects including SyscallAegis Labs, internships, skills, education, or contact links.";
 
 const QUICK_PROMPTS = [
   { label: "About Tariq", question: "Tell me about Tariq" },
   { label: "Projects", question: "What projects has Tariq built?" },
+  { label: "SyscallAegis", question: "Tell me about SyscallAegis Labs" },
   { label: "Internships", question: "Tell me about Tariq's internships" },
   { label: "Tech Stack", question: "What is Tariq's tech stack?" },
   { label: "Contact", question: "How can I contact Tariq?" },
@@ -235,7 +236,7 @@ export default function AiAssistant() {
             <div>
               <p className="text-xs font-semibold text-main">TJ AI Assistant</p>
               <p className="text-[10px] text-sub">
-                Ask about Tariq&apos;s skills, projects &amp; experience
+                Full-Stack Product + Linux/Python Security
               </p>
             </div>
           </div>

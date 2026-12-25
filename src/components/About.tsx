@@ -17,9 +17,11 @@ Profile{" "}
 About{" "}
 </h1>{" "}
 <p className="reveal mt-5 max-w-2xl text-sm sm:text-[15px] leading-relaxed text-sub">{" "}
-Computer Engineer (CECOS University, Peshawar — 2028), Co-Founder
-            & Editor-in-Chief at xSypher, and full-stack builder of
-            production web systems, zero-dependency Python tooling, and 3D
+Computer Engineer (CECOS University, Peshawar — Expected
+            Graduation 2028), Co-Founder & Editor-in-Chief at xSypher, and
+            builder across Full-Stack Product Engineering + Linux/Python
+            Defensive Cybersecurity — production web systems, zero-dependency
+            Python tooling, SyscallAegis Labs runtime telemetry, and 3D
             interactive experiences.{" "}
 </p>{" "}
 </div>{" "}
@@ -60,7 +62,8 @@ databases, and automated Google Apps Script workflows.{" "}
 <p>{" "}
 <strong className="text-main font-medium">Education:</strong>{" "}BS
                   in Computer Engineering from CECOS University of Information
-                  Technology and Emerging Sciences, Peshawar (2028).{" "}
+                  Technology and Emerging Sciences, Peshawar (In Progress —
+                  Expected Graduation: 2028).{" "}
 </p>{" "}
 <p>{" "}
 <strong className="text-main font-medium">Co-Founder:</strong>{" "}
@@ -69,6 +72,14 @@ databases, and automated Google Apps Script workflows.{" "}
 ) — Independent systems architecture, cloud infrastructure,
                   CVE/threat intelligence, and production AI benchmark research
                   as Editor-in-Chief.{" "}
+</p>{" "}
+<p>{" "}
+<strong className="text-main font-medium">Open Source:</strong>{" "}
+<span className="text-main">SyscallAegis Labs</span>{" "}({" "}
+<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">github.com/syscall-aegis/syscallaegis-labs</a>{" "}
+) — Founder &amp; Lead Developer of the Linux Runtime Security and Host
+                  Telemetry Probe (<code className="text-main">aegis-probe.py</code>)
+                  with strict secret redaction and GitHub Actions CI.{" "}
 </p>{" "}
 <p>{" "}
 <strong className="text-main font-medium">Internships & Environment:</strong>{" "}
@@ -89,7 +100,7 @@ Curious about my work? Ask{" "}
 <Icon name="sparkles" className="w-3.5 h-3.5" />{" "}
 <span>Ask TJ AI</span>{" "}
 </button>{" "}
-<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" target="_blank" rel="noopener noreferrer" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}
@@ -176,15 +187,19 @@ Python 3 stdlib web servers and CLI tools with RBAC,
 Linux Security Workflows{" "}
 </p>{" "}
 <p className="mt-2 text-sm text-sub leading-relaxed">{" "}
-Kali Linux daily driver with SHA-256 checksum input
-                  verification, strict validation, and security-first code
-                  review habits.{" "}
+Linux Internals, Host &amp; Syscall Telemetry, and Python
+                  Defensive Tooling — founder of open-source{" "}
+<span className="text-main">SyscallAegis Labs</span>{" "}(
+                  <code className="text-main">aegis-probe.py</code>) with strict
+                  secret redaction and GitHub Actions CI, on a Kali Linux
+                  daily-driver workflow.{" "}
 </p>{" "}
 </div>{" "}
 <div className="mt-auto pt-3 border-t border-theme flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">SyscallAegis Labs</span>{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">Syscall Telemetry</span>{" "}
 <span className="px-2.5 py-1 rounded-full border border-theme text-main">Kali Linux</span>{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">SHA-256</span>{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">CVE Research</span>{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">GitHub Actions CI</span>{" "}
 </div>{" "}
 </div>{" "}
 <div className="reveal surface-card rounded-2xl p-6 flex flex-col gap-4 hover:border-rose-500/50 transition-colors">{" "}
@@ -231,28 +246,28 @@ Every project is built with measurable reliability — zero bloated
 <div className="p-5 sm:p-6">{" "}
 <span className="font-mono text-[11px] text-sub">01</span>{" "}
 <p className="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main">{" "}
-<span className="count-up" data-target="40">0</span>+ Unit Tests{" "}
+<span className="count-up" data-target="40">40</span>+ Unit Tests{" "}
 </p>{" "}
 <p className="text-xs text-sub mt-1">Verified across Python suites</p>{" "}
 </div>{" "}
 <div className="p-5 sm:p-6">{" "}
 <span className="font-mono text-[11px] text-sub">02</span>{" "}
 <p className="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main">{" "}
-<span className="count-up" data-target="5">0</span>{" "}Flagship Apps{" "}
+<span className="count-up" data-target="6">6</span>{" "}Flagship Apps{" "}
 </p>{" "}
-<p className="text-xs text-sub mt-1">Three.js, React 19, Supabase</p>{" "}
+<p className="text-xs text-sub mt-1">SyscallAegis, React 19, Supabase</p>{" "}
 </div>{" "}
 <div className="p-5 sm:p-6">{" "}
 <span className="font-mono text-[11px] text-sub">03</span>{" "}
 <p className="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main">{" "}
-<span className="count-up" data-target="2">0</span>{" "}Internships{" "}
+<span className="count-up" data-target="2">2</span>{" "}Internships{" "}
 </p>{" "}
-<p className="text-xs text-sub mt-1">Swynex & CodeAlpha</p>{" "}
+<p className="text-xs text-sub mt-1">Swynex &amp; CodeAlpha</p>{" "}
 </div>{" "}
 <div className="p-5 sm:p-6">{" "}
 <span className="font-mono text-[11px] text-sub">04</span>{" "}
 <p className="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main">{" "}
-<span className="count-up" data-target="100">0</span>% stdlib QA{" "}
+<span className="count-up" data-target="100">100</span>% stdlib QA{" "}
 </p>{" "}
 <p className="text-xs text-sub mt-1">xSypher CVE & RBAC rigor</p>{" "}
 </div>{" "}
@@ -270,6 +285,9 @@ Every project is built with measurable reliability — zero bloated
 </button>{" "}
 <button type="button" data-arch="python" className="arch-tab px-3 py-1.5 rounded-full text-[11px] font-mono border border-theme text-sub hover:text-main transition-all">{" "}
 03 / PYTHON QA{" "}
+</button>{" "}
+<button type="button" data-arch="syscallaegis" className="arch-tab px-3 py-1.5 rounded-full text-[11px] font-mono border border-theme text-sub hover:text-main transition-all">{" "}
+04 / LINUX TELEMETRY{" "}
 </button>{" "}
 </div>{" "}
 <h3 id="archTitle" className="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-main">{" "}
@@ -322,7 +340,7 @@ Flip each card for the verification detail behind the credential —
 <div className="cred-card" role="button" tabIndex={0} aria-pressed="false" aria-label="Flip credential: BS in Computer Engineering">{" "}
 <span className="cred-face cred-front">{" "}
 <span className="flex items-start justify-between gap-3">{" "}
-<span className="font-mono text-[10px] tracking-[0.18em] uppercase text-lime-400">Degree · 2028</span>{" "}
+<span className="font-mono text-[10px] tracking-[0.18em] uppercase text-lime-400">Degree · Expected 2028</span>{" "}
 <Icon name="graduation-cap" className="w-4 h-4 text-sub shrink-0" />{" "}
 </span>{" "}
 <span className="block">{" "}
@@ -335,9 +353,10 @@ Flip each card for the verification detail behind the credential —
 <span className="cred-face cred-back">{" "}
 <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-cyan-400">Verification</span>{" "}
 <span className="block text-xs text-sub leading-relaxed">{" "}
-Four-year BS program completed 2028. Focus: Software
-                    Architecture, Computer Systems, and Linux Security.
-                    Certificate ID and transcript details available on request.{" "}
+Four-year BS program (In Progress — Expected Graduation:
+                    2028). Focus: Software Architecture, Computer Systems, and
+                    Linux Security. Certificate ID and transcript details
+                    available on request.{" "}
 </span>{" "}
 <span className="cred-hint">Tap to flip back</span>{" "}
 </span>{" "}

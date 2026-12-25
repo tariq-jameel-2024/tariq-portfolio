@@ -79,6 +79,30 @@ const archData = {
     ],
     code: `$ python3 -m unittest discover -s tests -v\nRan 40 tests in 0.14s — OK (Swynex 6/6, Chatbot 16/16, Stocks 18/18)`,
   },
+  syscallaegis: {
+    title: "LINUX RUNTIME TELEMETRY PROBE",
+    desc: "Open-source defensive telemetry probe under the syscall-aegis GitHub organization — modular Python (tools/aegis-probe.py) using Linux kernel/procfs and syscall observability to audit process boundaries with zero-secret-leakage redaction, deterministic JSON output, and GitHub Actions CI verification.",
+    tags: ["#Python3", "#LinuxInternals", "#SyscallTelemetry", "#GitHubActions"],
+    label: "DEFENSIVE TELEMETRY PIPELINE",
+    nodes: [
+      {
+        step: "01",
+        name: "Process Boundary Audit",
+        detail: "procfs + syscall observability",
+      },
+      {
+        step: "02",
+        name: "Redaction Engine",
+        detail: "zero-sensitive-token log sanitization",
+      },
+      {
+        step: "03",
+        name: "CI Verification",
+        detail: "unittest + deterministic JSON telemetry",
+      },
+    ],
+    code: `$ python3 tools/aegis-probe.py --redact --json\n{"event":"execve","pid":4217,"origin":"container","anomaly":true,"redacted":true,"secrets":0}`,
+  },
 } as const;
 
 type ArchKey = keyof typeof archData;

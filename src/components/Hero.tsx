@@ -92,8 +92,8 @@ export default function Hero() {
                 Software Developer
               </p>
               <p className="hero-role">
-                Computer Engineer &amp; Full-Stack Builder · Co-Founder &amp;
-                Editor-in-Chief at xSypher
+                Full-Stack Product Engineering + Linux/Python Defensive
+                Cybersecurity · Co-Founder at xSypher
               </p>
               <div className="hero-badge">
                 <span className="hero-badge-dot animate-pulse" />
@@ -123,6 +123,8 @@ export default function Hero() {
                 <a
                   href="/assets/docs/Tariq-Jameel-CV.pdf"
                   download="Tariq-Jameel-CV.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="download-cv-btn magnetic-btn inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -254,6 +256,29 @@ export default function Hero() {
                 </div>
               </a>
 
+              <a
+                href="https://github.com/syscall-aegis/syscallaegis-labs"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden xl:block absolute left-0 bottom-2 w-64 rounded-xl overflow-hidden surface-card shadow-2xl float-card-c group"
+              >
+                <div className="relative">
+                  <img
+                    src="/assets/images/project-syscallaegis.webp"
+                    width={960}
+                    height={540}
+                    loading="lazy"
+                    decoding="async"
+                    alt="SyscallAegis Labs runtime telemetry preview"
+                    className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="px-3.5 py-2.5 flex items-center justify-between text-[11px]">
+                  <span className="font-medium text-main">SyscallAegis Labs</span>
+                  <span className="text-lime-400">Linux Security ↗</span>
+                </div>
+              </a>
+
               <div className="reveal-scale text-center max-w-5xl mx-auto px-2">
                 <p className="text-[10px] sm:text-xs font-medium tracking-[0.28em] uppercase text-sub mb-3">
                   All I Build Starts With
@@ -262,8 +287,8 @@ export default function Hero() {
                   ENGINEER<span style={{ WebkitTextFillColor: "#a3e635" }}>.</span>
                 </h2>
                 <p className="mt-4 text-xs sm:text-sm text-sub max-w-md mx-auto">
-                  Interactive web apps, automated workflows &amp; resilient
-                  zero-dependency software.
+                  Interactive web apps, automated workflows, Linux/Python
+                  security telemetry &amp; resilient zero-dependency software.
                 </p>
                 <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
                   <Link
@@ -282,7 +307,21 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-2.5 mt-10 w-full lg:hidden">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-10 w-full lg:hidden">
+                <Link
+                  href="/projects"
+                  className="rounded-lg overflow-hidden surface-card"
+                >
+                  <img
+                    src="/assets/images/project-syscallaegis.webp"
+                    width={960}
+                    height={540}
+                    loading="lazy"
+                    decoding="async"
+                    alt="SyscallAegis Labs"
+                    className="w-full h-20 object-cover object-top"
+                  />
+                </Link>
                 <Link
                   href="/projects"
                   className="rounded-lg overflow-hidden surface-card"

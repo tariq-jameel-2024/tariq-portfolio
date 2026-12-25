@@ -87,7 +87,20 @@ npm run typecheck  # tsc --noEmit
 1. Import the repository in [Vercel](https://vercel.com/new) (framework auto-detected as Next.js).
 2. Add the environment variable `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` under
    **Project → Settings → Environment Variables** (Production, Preview, Development).
-3. Deploy. No other configuration is required.
+3. Optionally set `NEXT_PUBLIC_SITE_URL` to the production origin (defaults to
+   `https://tariqjameel-dev.vercel.app`) so canonical, OpenGraph, sitemap and
+   robots URLs point at the live domain.
+4. Deploy. No other configuration is required.
+
+Routing notes:
+
+- `vercel.json` pins `framework: "nextjs"`, `cleanUrls: true` and
+  `trailingSlash: false`, so `/about`, `/services`, `/projects`, `/experience`
+  and `/contact` resolve without `.html` or trailing slashes.
+- `next.config.ts` repeats `trailingSlash: false` and adds 308 redirects for the
+  legacy static paths (`/index.html`, `/about.html`, `/services.html`,
+  `/projects.html`, `/experience.html`, `/contact.html`) so they behave the same
+  under `next dev`, `next start` and Vercel.
 
 The contact form submits **directly from the browser** to
 `https://api.web3forms.com/submit` (no API route or server action), which is what
@@ -105,7 +118,7 @@ python3 -m venv .venv && .venv/bin/pip install reportlab pymupdf
 ```
 
 The build is a single-page, monochrome, ATS-optimized resume and fails loudly if
-content spills past two pages.
+content spills past one page.
 
 ## Notes on the migration
 

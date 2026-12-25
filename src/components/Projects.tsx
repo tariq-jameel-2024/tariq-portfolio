@@ -47,6 +47,84 @@ Python & Security{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div id="projectsList" className="space-y-20 sm:space-y-28">{" "}
 {" "}
+<article className="project-row reveal-left space-y-8" data-category="python">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-7">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="syscallaegis" aria-label="Open SyscallAegis Labs case study">{" "}
+<img src="/assets/images/project-syscallaegis.webp" width="960" height="540" loading="lazy" decoding="async" alt="SyscallAegis Labs Linux runtime security and host telemetry probe preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-5 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-lime-400">{" "}
+01 / Linux Runtime Security{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+SYSCALLAEGIS LABS{" "}
+</h2>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Linux Runtime Security &amp; Host Telemetry Probe — an open-source
+                    Python defensive probe auditing process boundaries,
+                    privilege escalation paths, and container syscall anomalies
+                    with zero-secret-leakage redaction.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Python 3</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Linux Internals</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">eBPF / Syscall Telemetry</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Container Hardening</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">GitHub Actions CI</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>View Repository</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<a href="https://github.com/syscall-aegis" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>Organization</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Modern Linux hosts and containerized workloads face stealthy
+                    privilege escalation, unauthorized <span className="text-main">execve</span> spawns,
+                    and runtime tampering that bulky agents miss or leak via
+                    unsanitized logs.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Founded the <span className="text-main">syscall-aegis</span> GitHub
+                    organization and engineered the modular Python defensive
+                    telemetry probe <span className="text-main">tools/aegis-probe.py</span> using
+                    Linux kernel/procfs &amp; syscall observability concepts to
+                    audit process boundaries with zero-secret-leakage redaction.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification &amp; Testing{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Automated GitHub Actions CI workflows and Python{" "}
+<span className="text-main">unittest</span> suites validate
+                    deterministic JSON security telemetry, non-destructive probe
+                    execution, and strict log sanitization.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
 <article className="project-row reveal-left space-y-8" data-category="fullstack">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
@@ -70,7 +148,7 @@ Occupational Health and Safety Consultancy{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
-01 / Occupational Health & Safety{" "}
+02 / Occupational Health & Safety{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 LIFECARE ACADEMY{" "}
@@ -140,7 +218,7 @@ Live production deployment at lifecareacademy.vercel.app;
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
-02 / Full-Stack Travel App{" "}
+03 / Full-Stack Travel App{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 VENTURE PAKISTAN{" "}
@@ -225,7 +303,7 @@ TypeScript strict-mode compile checks across components;
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-orange-400">{" "}
-03 / 3D Web & Automation{" "}
+04 / 3D Web & Automation{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 GYMNOVA{" "}
@@ -297,7 +375,7 @@ Verification & Testing{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-amber-400">{" "}
-04 / Zero-Dependency Python Suite{" "}
+05 / Zero-Dependency Python Suite{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 INTERNSHIP SYSTEMS{" "}
@@ -414,7 +492,7 @@ Verification & Testing{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
-05 / Cybersecurity Editorial{" "}
+06 / Cybersecurity Editorial{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 XSYPHER{" "}
@@ -473,93 +551,6 @@ Live independent publication at xsypher.com with editorial
 </div>{" "}
 </div>{" "}
 </article>{" "}
-{" "}
-<article className="project-row reveal-right space-y-8" data-category="fullstack">{" "}
-<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
-<div className="lg:col-span-5 order-2 lg:order-1 space-y-4">{" "}
-<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-emerald-400">{" "}
-06 / Smart Academic Insights{" "}
-</p>{" "}
-<h2 className="exam-marks-heading font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
-EXAM MARKS CALCULATOR{" "}
-</h2>{" "}
-<p className="text-sm text-sub leading-relaxed">{" "}
-Calculate your marks, percentage, average, grade, and
-                    overall performance instantly — a zero-latency browser
-                    utility for students.{" "}
-</p>{" "}
-<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">HTML / CSS / JS</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">GitHub Pages</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">Frontend Utility</span>{" "}
-</div>{" "}
-<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
-<a href="https://tariq-jameel-2024.github.io/exam-marks-calculator/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
-<span>Live Site</span>{" "}
-<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
-</a>{" "}
-<a href="https://github.com/tariq-jameel-2024/exam-marks-calculator" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-emerald-400/60 transition-colors">{" "}
-<span>GitHub</span>{" "}
-<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
-</a>{" "}
-</div>{" "}
-</div>{" "}
-<div className="lg:col-span-7 order-1 lg:order-2">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="examMarks" aria-label="Open Exam Marks Calculator case study">{" "}
-<img src="/assets/images/project-exam-marks.webp" width="1234" height="910" loading="lazy" decoding="async" alt="Exam Marks Calculator dashboard preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" data-legacy-fallback="true" />{" "}
-<div className="hidden absolute inset-0 items-center justify-center bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white">{" "}
-<div className="text-center px-6">{" "}
-<div className="mx-auto inline-flex w-14 h-14 items-center justify-center rounded-2xl bg-emerald-400 text-slate-950">{" "}
-<Icon name="calculator" className="w-7 h-7" />{" "}
-</div>{" "}
-<p className="mt-4 font-display font-extrabold uppercase text-xl sm:text-3xl">{" "}
-Exam Marks Calculator{" "}
-</p>{" "}
-<p className="mt-2 text-xs text-slate-300">{" "}
-Smart Academic Insights{" "}
-</p>{" "}
-</div>{" "}
-</div>{" "}
-<div className="absolute top-4 left-4 p-2 rounded-xl bg-[#fff7f7]/95 border border-rose-500/20 shadow-lg">{" "}
-<img src="/assets/images/exam-marks-logo.webp" width="256" height="256" loading="lazy" decoding="async" alt="Exam Marks Calculator exact logo" className="h-8 w-8 sm:h-9 sm:w-9 rounded-lg object-contain" />{" "}
-</div>{" "}
-</div>{" "}
-</div>{" "}
-</div>{" "}
-{" "}
-<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
-Problem{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Students calculate subject totals, percentages, averages,
-                    and letter grades manually across calculators — slow and
-                    error-prone under exam pressure.{" "}
-</p>{" "}
-</div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
-Architecture{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Lightweight static web utility — deterministic client-side
-                    grading logic in vanilla HTML/CSS/JS with zero backend
-                    dependency, deployed as a static bundle.{" "}
-</p>{" "}
-</div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Live on GitHub Pages at zero backend latency; grade and
-                    percentage outputs cross-checked against hand calculations
-                    across desktop and mobile browsers.{" "}
-</p>{" "}
-</div>{" "}
-</div>{" "}
-</article>{" "}
 </div>{" "}
 </div>{" "}
 </section>{" "}
@@ -581,7 +572,7 @@ Ask TJ AI above, or send the problem you&apos;re solving — I&apos;ll share
 <span>Contact</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </Link>{" "}
-<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" target="_blank" rel="noopener noreferrer" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}

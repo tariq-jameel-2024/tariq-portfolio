@@ -15,7 +15,15 @@ export default function ProjectMedia() {
       const onError = () => {
         img.hidden = true;
         const fallback = img.nextElementSibling;
-        if (fallback instanceof HTMLElement) fallback.hidden = false;
+        if (fallback instanceof HTMLElement) {
+          // The fallback markup ships with Tailwind's `hidden` class, so
+          // clearing only the `hidden` property would leave it invisible.
+          fallback.hidden = false;
+          fallback.classList.remove("hidden");
+          // Main preview fallbacks are absolutely-positioned panels that rely
+          // on `items-center justify-center`; make them a flex box when shown.
+          if (fallback.tagName === "DIV") fallback.classList.add("flex");
+        }
       };
       // The error may already have fired before hydration.
       if (img.complete && img.naturalWidth === 0) onError();

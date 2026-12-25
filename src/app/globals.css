@@ -896,10 +896,6 @@ html.light-theme .scroll-line {
   opacity: 0;
   transform: translateY(16px) scale(0.98);
 }
-.project-row h2.exam-marks-heading,
-.project-row h3.exam-marks-heading {
-  overflow-wrap: break-word;
-}
 
 /* Architecture tab switch animation */
 @keyframes archFade {
@@ -1172,11 +1168,6 @@ html.light-theme .footer-wordmark {
   #projects .project-row h2,
   #projects .project-row h3 {
     font-size: clamp(1.25rem, 8vw, 1.875rem);
-  }
-
-  #projects .project-row h2.exam-marks-heading,
-  #projects .project-row h3.exam-marks-heading {
-    font-size: clamp(1.2rem, 6.6vw, 1.875rem);
   }
 
   #experience h1,

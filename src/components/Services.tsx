@@ -156,7 +156,8 @@ Workflow: scene design → geometry/lighting → motion → perf
 Architecture review with a security lens: input validation
                     paths, role-based access design, checksum verification,
                     dependency audits, and written decision records — the same
-                    discipline applied to xSypher&apos;s CVE research.{" "}
+                    discipline behind SyscallAegis Labs&apos; Linux runtime
+                    telemetry probe and xSypher&apos;s CVE research.{" "}
 </p>{" "}
 <p className="text-[12px] leading-relaxed">{" "}
 <span className="text-main font-medium">Deliverables:</span>{" "}
@@ -194,7 +195,7 @@ Send the problem, the stack, and the deadline — you get a
 <span>Start a Conversation</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </Link>{" "}
-<a href="./assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" target="_blank" rel="noopener noreferrer" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}

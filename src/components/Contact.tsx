@@ -60,7 +60,7 @@ Full-stack builds, 3D web experiences, Python automation,
 </div>{" "}
 </div>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
-<a href="./assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors">{" "}
+<a href="/assets/docs/Tariq-Jameel-CV.pdf" download="Tariq-Jameel-CV.pdf" target="_blank" rel="noopener noreferrer" className="download-cv-btn magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black font-semibold text-xs tracking-wide hover:bg-lime-300 transition-colors">{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}

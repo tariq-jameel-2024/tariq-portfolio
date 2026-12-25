@@ -13,8 +13,36 @@ export type ProjectDetail = {
 };
 
 export const projectDetails: Record<string, ProjectDetail> = {
+  syscallaegis: {
+    eyebrow: "01 / Linux Runtime Security",
+    title: "SYSCALLAEGIS LABS — LINUX RUNTIME SECURITY & HOST TELEMETRY PROBE",
+    summary:
+      "Open-source Linux runtime security and host telemetry probe auditing process boundaries, privilege escalation paths, and container syscall anomalies with zero-secret-leakage redaction.",
+    problem:
+      "Modern Linux hosts and containerized workloads face stealthy privilege escalation, unauthorized execve spawns, and runtime tampering that bulky agents miss or leak via unsanitized logs.",
+    architecture:
+      "Founded the syscall-aegis GitHub organization and engineered the modular Python defensive telemetry probe tools/aegis-probe.py using Linux kernel/procfs and syscall observability concepts to audit process boundaries with zero-secret-leakage redaction.",
+    outcome:
+      "Verified open-source defensive telemetry baseline on GitHub — deterministic JSON security telemetry, non-destructive probe execution, and strict log sanitization enforced by automated GitHub Actions CI workflows and Python unittest suites.",
+    highlights: [
+      "Founded the syscall-aegis GitHub organization and authored the modular Python defensive telemetry probe tools/aegis-probe.py.",
+      "Audits process boundaries, privilege transitions, and container execve activity using Linux kernel/procfs and syscall observability concepts.",
+      "Enforces zero-secret-leakage redaction so telemetry never emits sensitive tokens.",
+      "Automated GitHub Actions CI workflows and Python unittest suites validate deterministic JSON security telemetry, non-destructive probe execution, and log sanitization.",
+    ],
+    links: [
+      {
+        label: "View Repository",
+        href: "https://github.com/syscall-aegis/syscallaegis-labs",
+      },
+      {
+        label: "GitHub Organization",
+        href: "https://github.com/syscall-aegis",
+      },
+    ],
+  },
   gymnova: {
-    eyebrow: "01 / 3D Web & Automation",
+    eyebrow: "04 / 3D Web & Automation",
     title: "GYMNOVA — 3D Fitness Platform",
     summary:
       "A zero-build static gym web application hosted on GitHub Pages featuring a Three.js r128 3D centerpiece, interactive member tools, and serverless Google Sheets booking automation.",
@@ -38,7 +66,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     ],
   },
   venture: {
-    eyebrow: "02 / Full-Stack Travel App",
+    eyebrow: "03 / Full-Stack Travel App",
     title: "VENTURE PAKISTAN — Travel with Tariq",
     summary:
       "A full-stack travel planning application built to help travelers explore Pakistan destinations like Hunza Valley with transparent cost estimation and guided booking.",
@@ -62,7 +90,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     ],
   },
   xsypher: {
-    eyebrow: "03 / Cybersecurity Editorial",
+    eyebrow: "06 / Cybersecurity Editorial",
     title: "XSYPHER — Cybersecurity & Tech Platform",
     summary:
       "Co-founded editorial platform publishing timely breakdowns of critical CVEs, threat intelligence, and technology trends.",
@@ -86,7 +114,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     ],
   },
   lifecare: {
-    eyebrow: "05 / Occupational Health & Safety",
+    eyebrow: "02 / Occupational Health & Safety",
     title: "LIFECARE ACADEMY — OHS CONSULTANCY",
     summary:
       "LifeCare Academy is an occupational health and safety consultancy and approved training center built with Next.js, TypeScript, HTML, CSS, JavaScript, and Vercel.",
@@ -110,35 +138,8 @@ export const projectDetails: Record<string, ProjectDetail> = {
       },
     ],
   },
-  examMarks: {
-    eyebrow: "06 / Smart Academic Insights",
-    title: "EXAM MARKS CALCULATOR",
-    summary:
-      "Calculate your marks, percentage, average, grade, and overall performance instantly.",
-    problem:
-      "Students often calculate subject totals, percentages, averages, and letter grades manually across calculators or spreadsheets, which is slow and error-prone.",
-    architecture:
-      "Lightweight static web utility deployed on GitHub Pages for instant browser-side calculation of marks, percentage, average, grade, and overall performance with zero backend latency.",
-    outcome:
-      "Live, accessible online tool (tariq-jameel-2024.github.io/exam-marks-calculator) delivering immediate academic performance insights from any desktop or mobile browser.",
-    highlights: [
-      "Instant browser-side calculation of marks, percentage, average, grade, and overall performance.",
-      "Lightweight static deployment on GitHub Pages with zero backend latency.",
-      "Accessible online utility designed for desktop and mobile browsers.",
-    ],
-    links: [
-      {
-        label: "Live Site",
-        href: "https://tariq-jameel-2024.github.io/exam-marks-calculator/",
-      },
-      {
-        label: "GitHub Repo",
-        href: "https://github.com/tariq-jameel-2024/exam-marks-calculator",
-      },
-    ],
-  },
   pythonSuite: {
-    eyebrow: "04 / Swynex & CodeAlpha Internships",
+    eyebrow: "05 / Swynex & CodeAlpha Internships",
     title: "ZERO-DEPENDENCY PYTHON ENGINEERING SUITE",
     summary:
       "Four production-grade Python 3 applications built using only the Python standard library with comprehensive automated unittest coverage.",

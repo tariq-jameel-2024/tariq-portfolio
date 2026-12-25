@@ -130,7 +130,71 @@ export default function SiteEffects() {
       ),
     );
     const pendingTimeouts = new Set<Timeout>();
-    const pendingFrames = new Set<number>();
+
+    // Counters are server-rendered with their real final values so crawlers,
+    // slow connections and no-JS visitors never see "0". With JS active they
+    // animate from 0 to `data-target` the first time they enter the viewport,
+    // backed by a fail-safe timeout that snaps them to the final value if rAF
+    // is throttled, paused or interrupted mid-flight.
+    const counters = Array.from(
+      document.querySelectorAll<HTMLElement>(".count-up"),
+    );
+    const counterFrames = new Map<HTMLElement, number>();
+    const counterFailSafes = new Map<HTMLElement, Timeout>();
+
+    const readCounterTarget = (el: HTMLElement) => {
+      const target = Number.parseInt(el.getAttribute("data-target") || "0", 10);
+      return Number.isFinite(target) && target > 0 ? target : 0;
+    };
+
+    const settleCounter = (el: HTMLElement) => {
+      const frame = counterFrames.get(el);
+      if (frame !== undefined) {
+        cancelAnimationFrame(frame);
+        counterFrames.delete(el);
+      }
+      const failSafe = counterFailSafes.get(el);
+      if (failSafe !== undefined) {
+        clearTimeout(failSafe);
+        counterFailSafes.delete(el);
+      }
+      el.textContent = String(readCounterTarget(el));
+    };
+
+    const animateCounter = (el: HTMLElement) => {
+      const target = readCounterTarget(el);
+      if (reducedMotion || target === 0) {
+        settleCounter(el);
+        return;
+      }
+
+      const duration = 1100;
+      const startedAt = performance.now();
+      el.textContent = "0";
+
+      const tick = (now: number) => {
+        counterFrames.delete(el);
+        const progress = Math.min(1, Math.max(0, (now - startedAt) / duration));
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = String(Math.round(eased * target));
+        if (progress < 1) {
+          counterFrames.set(el, requestAnimationFrame(tick));
+          return;
+        }
+        const failSafe = counterFailSafes.get(el);
+        if (failSafe !== undefined) {
+          clearTimeout(failSafe);
+          counterFailSafes.delete(el);
+        }
+        el.textContent = String(target);
+      };
+
+      counterFrames.set(el, requestAnimationFrame(tick));
+      counterFailSafes.set(
+        el,
+        setTimeout(() => settleCounter(el), duration + 450),
+      );
+    };
 
     if ("IntersectionObserver" in window) {
       const revObserver = new IntersectionObserver(
@@ -150,40 +214,29 @@ export default function SiteEffects() {
       );
       revealEls.forEach((el) => revObserver.observe(el));
 
-      const counters =
-        document.querySelectorAll<HTMLElement>(".count-up");
-      const counterObs = new IntersectionObserver(
+      const counterObserver = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
-            const el = entry.target as HTMLElement;
-            const target = parseInt(el.getAttribute("data-target") || "0", 10);
-            const dur = 1100;
-            const start = performance.now();
-            function tick(now: number) {
-              const p = Math.min(1, (now - start) / dur);
-              const eased = 1 - Math.pow(1 - p, 3);
-              el.textContent = String(Math.round(eased * target));
-              if (p < 1) pendingFrames.add(requestAnimationFrame(tick));
-            }
-            pendingFrames.add(requestAnimationFrame(tick));
-            counterObs.unobserve(el);
+            counterObserver.unobserve(entry.target);
+            animateCounter(entry.target as HTMLElement);
           });
         },
         { threshold: 0.4 },
       );
-      counters.forEach((c) => counterObs.observe(c));
+      counters.forEach((el) => counterObserver.observe(el));
 
       cleanups.push(() => {
         revObserver.disconnect();
-        counterObs.disconnect();
+        counterObserver.disconnect();
         pendingTimeouts.forEach((timer) => clearTimeout(timer));
         pendingTimeouts.clear();
-        pendingFrames.forEach((frame) => cancelAnimationFrame(frame));
-        pendingFrames.clear();
+        counters.forEach(settleCounter);
       });
     } else {
       revealEls.forEach((el) => el.classList.add("visible"));
+      // No IntersectionObserver: keep the real server-rendered values.
+      counters.forEach(settleCounter);
     }
 
     // ---------------------------------------------------------------

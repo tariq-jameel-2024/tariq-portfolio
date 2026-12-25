@@ -9,9 +9,11 @@ type Frame = {
   children: ReactNode[];
   href?: string;
   external?: boolean;
+  download?: string;
 };
 
 const HREF_RE = /href="([^"]*)"/i;
+const DOWNLOAD_RE = /download="([A-Za-z0-9._-]+)"/i;
 
 function isSafeHref(href: string): boolean {
   return (
@@ -33,13 +35,14 @@ function renderFrame(frame: Frame, key: number): ReactNode {
       return <code key={key}>{children}</code>;
     case "a": {
       const href = frame.href && isSafeHref(frame.href) ? frame.href : "#";
-      const external = frame.external;
+      const newTab = Boolean(frame.external || frame.download);
       return (
         <a
           key={key}
           href={href}
-          target={external ? "_blank" : undefined}
-          rel={external ? "noopener noreferrer" : undefined}
+          download={frame.download}
+          target={newTab ? "_blank" : undefined}
+          rel={newTab ? "noopener noreferrer" : undefined}
           className="text-lime-400 underline underline-offset-2 hover:text-lime-300"
         >
           {children}
@@ -82,6 +85,7 @@ export default function RichText({ html }: { html: string }) {
         const hrefMatch = attrs.match(HREF_RE);
         frame.href = hrefMatch?.[1];
         frame.external = Boolean(frame.href?.startsWith("http"));
+        frame.download = attrs.match(DOWNLOAD_RE)?.[1];
       }
       stack.push(frame);
       continue;

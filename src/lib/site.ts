@@ -1,7 +1,7 @@
 // Single source of truth for the public site origin.
 // Set NEXT_PUBLIC_SITE_URL in the deployment environment; a trailing slash is
 // tolerated and trimmed. Falls back to the production Vercel domain.
-const FALLBACK_SITE_URL = "https://tariq-portfolio.vercel.app";
+const FALLBACK_SITE_URL = "https://tariqjameel-dev.vercel.app";
 
 function normalizeSiteUrl(value: string | undefined): string | null {
   const trimmed = value?.trim();
