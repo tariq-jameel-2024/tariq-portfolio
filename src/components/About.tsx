@@ -78,10 +78,13 @@ backends, and cloud infrastructure.{" "}
 <p>{" "}
 <strong className="text-main font-medium">Open Source:</strong>{" "}
 <span className="text-main">SyscallAegis Labs</span>{" "}({" "}
-<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">github.com/syscall-aegis/syscallaegis-labs</a>{" "}
-) — Founder &amp; Lead Developer of the Linux Runtime Security and Host
-                  Telemetry Probe (<code className="text-main">aegis-probe.py</code>)
-                  with strict secret redaction and GitHub Actions CI.{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">syscall-aegis.github.io/syscallaegis-labs</a>{" "}
+) — Founder &amp; Lead Developer of the open-source Linux kernel
+                  telemetry and Python runtime defense suite
+                  (<span className="text-main">@syscall-aegis</span>): 6 defensive
+                  CLI modules, 8 reproducible labs (eBPF/BCC, Docker hardening,
+                  /proc forensics, seccomp, Falco/Trivy), 100% offline with zero
+                  outbound telemetry and built-in PII/token redaction.{" "}
 </p>{" "}
 <p>{" "}
 <strong className="text-main font-medium">Internships & Environment:</strong>{" "}
@@ -193,19 +196,18 @@ Python 3 stdlib web servers and CLI tools with RBAC,
 Linux Security Workflows{" "}
 </p>{" "}
 <p className="mt-2 text-sm text-sub leading-relaxed">{" "}
-Linux Internals, Host &amp; Syscall Telemetry, and Python
-                  Defensive Tooling — founder of open-source{" "}
-<span className="text-main">SyscallAegis Labs</span>{" "}(
-                  <code className="text-main">aegis-probe.py</code>) with strict
-                  secret redaction and GitHub Actions CI, on a Kali Linux
-                  daily-driver workflow.{" "}
+Linux kernel telemetry and Python runtime defense — founder of{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/50 underline-offset-2 hover:text-lime-400 transition-colors">SyscallAegis Labs</a>{" "}
+(6 defensive CLI modules, 8 reproducible labs) covering eBPF/BCC
+                  tracing, Docker hardening, /proc forensics, seccomp, and
+                  Falco/Trivy workflows with 100% offline execution.{" "}
 </p>{" "}
 </div>{" "}
 <div className="mt-auto pt-3 border-t border-theme flex flex-wrap gap-2 text-[11px] text-sub">{" "}
 <span className="px-2.5 py-1 rounded-full border border-theme text-main">SyscallAegis Labs</span>{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">Syscall Telemetry</span>{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">Kali Linux</span>{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">GitHub Actions CI</span>{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">eBPF / Syscall Telemetry</span>{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">Docker / Seccomp</span>{" "}
+<span className="px-2.5 py-1 rounded-full border border-theme text-main">Falco / Trivy / DFIR</span>{" "}
 </div>{" "}
 </div>{" "}
 <div className="reveal surface-card rounded-2xl p-6 flex flex-col gap-4 hover:border-rose-500/50 transition-colors">{" "}

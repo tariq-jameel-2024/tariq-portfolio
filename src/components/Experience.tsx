@@ -40,21 +40,32 @@ A structured engineering log — current appointments first, then
 Founder &amp; Lead Developer — SyscallAegis Labs{" "}
 </h2>{" "}
 <p className="text-sm italic text-sub">{" "}
-syscall-aegis · Open Source · github.com/syscall-aegis/syscallaegis-labs{" "}
+syscall-aegis · Open Source · syscall-aegis.github.io/syscallaegis-labs{" "}
 </p>{" "}
 <p className="text-sm text-sub leading-relaxed max-w-3xl">{" "}
-Founded the syscall-aegis GitHub organization and engineered a
-                    modular Python Linux runtime security and host telemetry
-                    probe (<code className="text-main">tools/aegis-probe.py</code>)
-                    using kernel/procfs and syscall observability concepts to
-                    audit process boundaries, privilege escalation, and
-                    container anomalies with strict secret redaction and
-                    deterministic JSON output — enforced by GitHub Actions CI
-                    and Python <code className="text-main">unittest</code> suites.{" "}
+Founded the{" "}
+<strong className="text-main font-medium">syscall-aegis</strong>{" "}
+GitHub organization and architected{" "}
+<strong className="text-main font-medium">SyscallAegis Labs</strong>, an
+                    open-source Linux kernel telemetry and Python runtime defense
+                    suite. Ships 6 defensive CLI modules (
+                    <code className="text-main">aegis-probe.py</code>,{" "}
+                    <code className="text-main">container-aegis.py</code>,{" "}
+                    <code className="text-main">proc-snapshot.py</code>, audit
+                    replay, SSH brute-force guard, runtime rule verification) and 8
+                    reproducible defensive labs covering eBPF/BCC{" "}
+                    <code className="text-main">execve</code> tracing, Docker
+                    least-privilege hardening, /proc forensics, seccomp allowlisting,
+                    and Falco/Trivy workflows — with 100% offline local execution,
+                    zero outbound telemetry, and built-in PII/token redaction.{" "}
 </p>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>Live Docs / Demo</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
 <a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Repository</span>{" "}
+<span>GitHub</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <a href="https://github.com/syscall-aegis" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}

@@ -36,7 +36,7 @@ Full-Stack{" "}
 3D & Automation{" "}
 </button>{" "}
 <button type="button" data-filter="python" aria-pressed="false" className="filter-btn px-4 py-2 rounded-full text-xs font-medium border border-theme text-sub hover:text-main transition-all">{" "}
-Python & Security{" "}
+Security &amp; Systems{" "}
 </button>{" "}
 </div>{" "}
 </div>{" "}
@@ -47,40 +47,42 @@ Python & Security{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div id="projectsList" className="space-y-20 sm:space-y-28">{" "}
 {" "}
-<article className="project-row reveal-left space-y-8" data-category="python">{" "}
+<article className="project-row reveal-left space-y-8" data-category="python systems security">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
 <div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="syscallaegis" aria-label="Open SyscallAegis Labs case study">{" "}
-<img src="/assets/images/project-syscallaegis.webp" width="960" height="540" loading="lazy" decoding="async" alt="SyscallAegis Labs Linux runtime security and host telemetry probe preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+<img src="/assets/images/project-syscallaegis.webp" width="960" height="540" loading="lazy" decoding="async" alt="SyscallAegis Labs Linux kernel telemetry and runtime defense suite preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
 </div>{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-lime-400">{" "}
-01 / Linux Runtime Security{" "}
+01 / Cybersecurity &amp; Systems Engineering{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 SYSCALLAEGIS LABS{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
-Linux Runtime Security &amp; Host Telemetry Probe — an open-source
-                    Python defensive probe auditing process boundaries,
-                    privilege escalation paths, and container syscall anomalies
-                    with zero-secret-leakage redaction.{" "}
+Open-source Linux kernel telemetry and Python runtime defense suite
+                    (<span className="text-main">@syscall-aegis</span>) for
+                    reproducible defensive security engineering — 6 defensive
+                    CLI modules, 8 hands-on labs, and 100% offline local
+                    execution with zero outbound telemetry.{" "}
 </p>{" "}
 <div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">Python 3</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">Linux Internals</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">eBPF / Syscall Telemetry</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">Container Hardening</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">GitHub Actions CI</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Python</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Linux Kernel / eBPF</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Docker</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Seccomp</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Falco &amp; Trivy</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">DFIR</span>{" "}
 </div>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-2">{" "}
-<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
-<span>View Repository</span>{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
+<span>Live Docs / Demo ↗</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
-<a href="https://github.com/syscall-aegis" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Organization</span>{" "}
+<a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<span>GitHub</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 </div>{" "}
@@ -93,10 +95,10 @@ Linux Runtime Security &amp; Host Telemetry Probe — an open-source
 Problem{" "}
 </p>{" "}
 <p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Modern Linux hosts and containerized workloads face stealthy
-                    privilege escalation, unauthorized <span className="text-main">execve</span> spawns,
-                    and runtime tampering that bulky agents miss or leak via
-                    unsanitized logs.{" "}
+Defensive teams need reproducible, local-first Linux telemetry
+                    and runtime hardening workflows — but most examples leak
+                    telemetry, skip isolation controls, or cannot be audited end
+                    to end.{" "}
 </p>{" "}
 </div>{" "}
 <div className="rounded-xl border border-theme surface-secondary p-5">{" "}
@@ -104,11 +106,13 @@ Modern Linux hosts and containerized workloads face stealthy
 Architecture{" "}
 </p>{" "}
 <p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Founded the <span className="text-main">syscall-aegis</span> GitHub
-                    organization and engineered the modular Python defensive
-                    telemetry probe <span className="text-main">tools/aegis-probe.py</span> using
-                    Linux kernel/procfs &amp; syscall observability concepts to
-                    audit process boundaries with zero-secret-leakage redaction.{" "}
+Six defensive CLI modules (<span className="text-main">aegis-probe.py</span>,
+                    <span className="text-main"> container-aegis.py</span>,
+                    <span className="text-main"> proc-snapshot.py</span>, audit replay,
+                    SSH brute-force guard, runtime rule verification) plus 8
+                    reproducible labs for eBPF/BCC <span className="text-main">execve</span>{" "}
+                    tracing, Docker least-privilege, /proc forensics, seccomp,
+                    and Falco/Trivy workflows.{" "}
 </p>{" "}
 </div>{" "}
 <div className="rounded-xl border border-theme surface-secondary p-5">{" "}
@@ -116,10 +120,10 @@ Founded the <span className="text-main">syscall-aegis</span> GitHub
 Verification &amp; Testing{" "}
 </p>{" "}
 <p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Automated GitHub Actions CI workflows and Python{" "}
-<span className="text-main">unittest</span> suites validate
-                    deterministic JSON security telemetry, non-destructive probe
-                    execution, and strict log sanitization.{" "}
+100% offline local execution with{" "}
+<span className="text-main">zero outbound telemetry</span> and
+                    built-in PII/token redaction, validated through reproducible
+                    CLI workflows and documented defensive lab runs.{" "}
 </p>{" "}
 </div>{" "}
 </div>{" "}

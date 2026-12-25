@@ -14,30 +14,30 @@ export type ProjectDetail = {
 
 export const projectDetails: Record<string, ProjectDetail> = {
   syscallaegis: {
-    eyebrow: "01 / Linux Runtime Security",
-    title: "SYSCALLAEGIS LABS — LINUX RUNTIME SECURITY & HOST TELEMETRY PROBE",
+    eyebrow: "01 / Cybersecurity & Systems Engineering",
+    title: "SYSCALLAEGIS LABS — LINUX KERNEL TELEMETRY & RUNTIME DEFENSE SUITE",
     summary:
-      "Open-source Linux runtime security and host telemetry probe auditing process boundaries, privilege escalation paths, and container syscall anomalies with zero-secret-leakage redaction.",
+      "Open-source Linux kernel telemetry and Python runtime defense suite (@syscall-aegis) built for reproducible defensive security engineering — 6 defensive CLI modules, 8 hands-on labs, and 100% offline local execution with zero outbound telemetry.",
     problem:
-      "Modern Linux hosts and containerized workloads face stealthy privilege escalation, unauthorized execve spawns, and runtime tampering that bulky agents miss or leak via unsanitized logs.",
+      "Defensive security teams need reproducible, local-first Linux telemetry and runtime hardening workflows — but most examples leak telemetry, skip isolation controls, or cannot be audited end to end.",
     architecture:
-      "Founded the syscall-aegis GitHub organization and engineered the modular Python defensive telemetry probe tools/aegis-probe.py using Linux kernel/procfs and syscall observability concepts to audit process boundaries with zero-secret-leakage redaction.",
+      "SyscallAegis Labs ships 6 defensive CLI tool modules (aegis-probe.py, container-aegis.py, proc-snapshot.py, plus audit replay, SSH brute-force guard, and runtime rule verification) and 8 hands-on defensive lab environments covering eBPF/BCC execve tracing, Docker least-privilege hardening, /proc live forensics, seccomp allowlisting, and Falco/Trivy workflows.",
     outcome:
-      "Verified open-source defensive telemetry baseline on GitHub — deterministic JSON security telemetry, non-destructive probe execution, and strict log sanitization enforced by automated GitHub Actions CI workflows and Python unittest suites.",
+      "A reproducible defensive engineering baseline with 100% offline local execution, zero outbound telemetry, and built-in PII/token redaction — documented publicly and verifiable through local CLI workflows.",
     highlights: [
-      "Founded the syscall-aegis GitHub organization and authored the modular Python defensive telemetry probe tools/aegis-probe.py.",
-      "Audits process boundaries, privilege transitions, and container execve activity using Linux kernel/procfs and syscall observability concepts.",
-      "Enforces zero-secret-leakage redaction so telemetry never emits sensitive tokens.",
-      "Automated GitHub Actions CI workflows and Python unittest suites validate deterministic JSON security telemetry, non-destructive probe execution, and log sanitization.",
+      "6 defensive CLI modules: aegis-probe.py, container-aegis.py, proc-snapshot.py, audit replay, SSH brute-force guard, and runtime rule verification.",
+      "8 reproducible labs: eBPF/BCC execve tracing, Docker least-privilege hardening, /proc live forensics, seccomp allowlisting, and Falco/Trivy workflows.",
+      "100% offline local execution with zero outbound telemetry and built-in PII/token redaction for safe evidence handling.",
+      "Open-source Python/Linux suite under @syscall-aegis focused on practical, auditable defensive security engineering.",
     ],
     links: [
       {
-        label: "View Repository",
-        href: "https://github.com/syscall-aegis/syscallaegis-labs",
+        label: "Live Docs / Demo",
+        href: "https://syscall-aegis.github.io/syscallaegis-labs/",
       },
       {
-        label: "GitHub Organization",
-        href: "https://github.com/syscall-aegis",
+        label: "GitHub Repository",
+        href: "https://github.com/syscall-aegis/syscallaegis-labs",
       },
     ],
   },

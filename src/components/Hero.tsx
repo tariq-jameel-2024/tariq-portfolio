@@ -256,7 +256,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="https://github.com/syscall-aegis/syscallaegis-labs"
+                href="https://syscall-aegis.github.io/syscallaegis-labs/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden xl:block absolute left-0 bottom-2 w-64 rounded-xl overflow-hidden surface-card shadow-2xl float-card-c group"
@@ -268,13 +268,13 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="SyscallAegis Labs runtime telemetry preview"
+                    alt="SyscallAegis Labs Linux kernel telemetry and runtime defense suite preview"
                     className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
                 <div className="px-3.5 py-2.5 flex items-center justify-between text-[11px]">
                   <span className="font-medium text-main">SyscallAegis Labs</span>
-                  <span className="text-lime-400">Linux Security ↗</span>
+                  <span className="text-lime-400">Live Docs ↗</span>
                 </div>
               </a>
 
