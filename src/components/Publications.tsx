@@ -24,7 +24,7 @@ export default function Publications() {
     <main>
       <section
         id="publications"
-        className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 border-b border-theme surface-bg overflow-hidden"
+        className="relative pt-32 sm:pt-36 pb-8 sm:pb-10 border-b border-theme surface-bg overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
           <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-6">

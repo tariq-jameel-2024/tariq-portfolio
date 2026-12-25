@@ -7,7 +7,7 @@ export default function Services() {
     <main>
 {" "}
 {" "}
-<section id="services" className="relative pt-28 sm:pt-32 pb-24 sm:pb-32 overflow-hidden surface-bg">{" "}
+<section id="services" className="relative pt-32 sm:pt-36 pb-24 sm:pb-32 overflow-hidden surface-bg">{" "}
 {" "}
 <canvas id="leavesCanvas" aria-hidden="true"></canvas>{" "}
 {" "}

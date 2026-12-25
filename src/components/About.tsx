@@ -8,7 +8,7 @@ export default function About() {
     <main>
 {" "}
 {" "}
-<section className="relative pt-28 sm:pt-32 pb-10 sm:pb-14 border-b border-theme overflow-hidden surface-bg">{" "}
+<section className="relative pt-32 sm:pt-36 pb-10 sm:pb-14 border-b border-theme overflow-hidden surface-bg">{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <p className="reveal text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-4">{" "}
 Profile{" "}
@@ -49,14 +49,14 @@ Hey, I&apos;m{" "}
 </p>{" "}
 <p>{" "}
 I build across the stack — from{" "}
-<strong className="text-main font-medium">React 19 & TypeScript</strong>{" "}
+<strong className="text-main font-medium">Next.js 16, React 19 &amp; TypeScript</strong>{" "}
 interfaces and{" "}
-<strong className="text-main font-medium">Three.js</strong>{" "}3D web
-                experiences to{" "}
-<strong className="text-main font-medium">Python</strong>{" "}backend
-                systems,{" "}
-<strong className="text-main font-medium">PostgreSQL/Supabase</strong>{" "}
-databases, and automated Google Apps Script workflows.{" "}
+<strong className="text-main font-medium">Three.js</strong>{" "}3D web systems
+                to{" "}
+<strong className="text-main font-medium">Python</strong>{" "}security &amp;
+                automation tooling, self-hosted{" "}
+<strong className="text-main font-medium">PostgreSQL + Docker + PgBouncer</strong>{" "}
+backends, and cloud infrastructure.{" "}
 </p>{" "}
 <div className="space-y-2.5 pt-1 border-t border-theme">{" "}
 <p>{" "}
@@ -66,12 +66,14 @@ databases, and automated Google Apps Script workflows.{" "}
                   Expected Graduation: 2028).{" "}
 </p>{" "}
 <p>{" "}
-<strong className="text-main font-medium">Co-Founder:</strong>{" "}
+<strong className="text-main font-medium">Co-Founder &amp; Editor-in-Chief:</strong>{" "}
 <span className="text-main">xSypher</span>{" "}({" "}
 <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">xsypher.com</a>{" "}
-) — Independent systems architecture, cloud infrastructure,
-                  CVE/threat intelligence, and production AI benchmark research
-                  as Editor-in-Chief.{" "}
+) — Co-architected the independent tech &amp; security
+                  publication platform; author deep-dive engineering audits on
+                  AI agent sandbox containment, local 30B LLM VRAM
+                  benchmarking, and self-hosted PostgreSQL + PgBouncer latency
+                  optimization (914ms to 2ms p95).{" "}
 </p>{" "}
 <p>{" "}
 <strong className="text-main font-medium">Open Source:</strong>{" "}
@@ -104,6 +106,10 @@ Curious about my work? Ask{" "}
 <Icon name="download" className="w-3.5 h-3.5" />{" "}
 <span>Download CV</span>{" "}
 </a>{" "}
+<Link href="/publications" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
+<Icon name="book-open" className="w-3.5 h-3.5" />{" "}
+<span>Publications</span>{" "}
+</Link>{" "}
 <a href="https://github.com/tariq-jameel-2024" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
 <Icon name="github" className="w-3.5 h-3.5" />{" "}
 <span>GitHub</span>{" "}

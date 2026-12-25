@@ -9,7 +9,7 @@ export default function Projects() {
     <main>
 {" "}
 {" "}
-<section id="projects" className="relative pt-28 sm:pt-32 pb-10 sm:pb-14 border-b border-theme surface-bg">{" "}
+<section id="projects" className="relative pt-32 sm:pt-36 pb-10 sm:pb-14 border-b border-theme surface-bg">{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6">{" "}
 <div>{" "}

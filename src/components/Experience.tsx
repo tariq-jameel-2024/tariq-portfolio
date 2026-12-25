@@ -6,7 +6,7 @@ export default function Experience() {
     <main>
 {" "}
 {" "}
-<section id="experience" className="relative pt-28 sm:pt-32 pb-10 sm:pb-14 border-b border-theme surface-bg">{" "}
+<section id="experience" className="relative pt-32 sm:pt-36 pb-10 sm:pb-14 border-b border-theme surface-bg">{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div className="reveal">{" "}
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">{" "}
