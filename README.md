@@ -19,14 +19,15 @@ scene, dark/light theme support, the **TJ AI** assistant drawer and the
 
 ## Routes
 
-| Route         | Original page    |
-| ------------- | ---------------- |
-| `/`           | `index.html`     |
-| `/about`      | `about.html`     |
-| `/services`   | `services.html`  |
-| `/projects`   | `projects.html`  |
-| `/experience` | `experience.html`|
-| `/contact`    | `contact.html`   |
+| Route           | Original page / purpose                              |
+| --------------- | ---------------------------------------------------- |
+| `/`             | `index.html`                                         |
+| `/about`        | `about.html`                                         |
+| `/services`     | `services.html`                                      |
+| `/projects`     | `projects.html`                                      |
+| `/publications` | New — Tariq Jameel's authored xSypher dispatches     |
+| `/experience`   | `experience.html`                                    |
+| `/contact`      | `contact.html`                                       |
 
 Legacy anchors (`/#about`, `/#services`, `/#projects`, `/#experience`,
 `/#contact`) redirect to their dedicated routes, exactly like the original.
@@ -42,15 +43,19 @@ tariq-portfolio/
 │   │   ├── about/page.tsx
 │   │   ├── services/page.tsx
 │   │   ├── projects/page.tsx
+│   │   ├── publications/page.tsx  # xSypher articles + editorial profile
 │   │   ├── experience/page.tsx
 │   │   ├── contact/page.tsx
 │   │   └── globals.css        # Tailwind layers + original design system
-│   ├── components/            # Navbar, Hero, pages, TJ AI, modal, form…
+│   ├── components/            # Navbar, Hero, pages, PublicationFilters, TJ AI, modal, form…
 │   ├── data/projects.ts       # Project case-study content
+│   ├── data/xsypher-publications.json # Synced Tariq Jameel xSypher articles
 │   └── lib/ai.ts              # TJ AI knowledge base + intent matching
 ├── public/assets/images/      # Project previews, logos, portrait, favicon
 ├── public/assets/docs/        # Tariq-Jameel-CV.pdf
 ├── scripts/build_cv.py        # Reproducible CV PDF build
+├── scripts/sync_xsypher.py    # Stdlib-only xSypher RSS → JSON sync
+├── .github/workflows/sync-xsypher.yml # Daily sync + auto-commit workflow
 └── tailwind.config.ts
 ```
 
@@ -95,8 +100,9 @@ npm run typecheck  # tsc --noEmit
 Routing notes:
 
 - `vercel.json` pins `framework: "nextjs"`, `cleanUrls: true` and
-  `trailingSlash: false`, so `/about`, `/services`, `/projects`, `/experience`
-  and `/contact` resolve without `.html` or trailing slashes.
+  `trailingSlash: false`, so `/about`, `/services`, `/projects`,
+  `/publications`, `/experience` and `/contact` resolve without `.html` or
+  trailing slashes.
 - `next.config.ts` repeats `trailingSlash: false` and adds 308 redirects for the
   legacy static paths (`/index.html`, `/about.html`, `/services.html`,
   `/projects.html`, `/experience.html`, `/contact.html`) so they behave the same
@@ -119,6 +125,27 @@ python3 -m venv .venv && .venv/bin/pip install reportlab pymupdf
 
 The build is a single-page, monochrome, ATS-optimized resume and fails loudly if
 content spills past one page.
+
+## Sync xSypher publications
+
+`/publications` is backed by `src/data/xsypher-publications.json`, generated
+from the live xSypher RSS feed and article pages using only the Python standard
+library:
+
+```bash
+python3 scripts/sync_xsypher.py
+```
+
+The script fetches `https://xsypher.com/feed.xml`, keeps only `<item>` entries
+whose trimmed `<author>` is exactly `Tariq Jameel`, then reads each article page
+for its exact `og:image` cover, category/section label, and read time. It
+refuses to overwrite the JSON if the feed is unreachable or returns zero
+matching articles.
+
+`.github/workflows/sync-xsypher.yml` runs the sync daily at 06:15 UTC (and on
+manual `workflow_dispatch`), committing `src/data/xsypher-publications.json`
+only when the generated data changes. External cover/avatar images are served
+from xSypher's Cloudinary and Cloudflare R2 hosts.
 
 ## Notes on the migration
 

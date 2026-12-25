@@ -1,5 +1,11 @@
 import Hero from "@/components/Hero";
+import HomePublications from "@/components/HomePublications";
 
 export default function HomePage() {
-  return <Hero />;
+  return (
+    <main>
+      <Hero />
+      <HomePublications />
+    </main>
+  );
 }

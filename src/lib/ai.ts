@@ -1,6 +1,10 @@
+import { PUBLICATIONS } from "./publications";
+
 // TJ AI knowledge base and intent matching, migrated 1:1 from js/main.js.
 // Replies are trusted, authored constants rendered through a restricted
 // rich-text renderer (no dangerouslySetInnerHTML, no user input echoed).
+
+const PUBLICATION_COUNT = PUBLICATIONS.length;
 
 export const TARIQ_PROFILE = {
   identity: {
@@ -24,6 +28,7 @@ export const TARIQ_PROFILE = {
     github: "https://github.com/tariq-jameel-2024",
     linkedin: "https://www.linkedin.com/in/tariq-jameel-dev",
     xsypher: "https://xsypher.com",
+    publications: "/publications",
     gymnova: "https://tariq-jameel-2024.github.io/gymnova/",
     venture: "https://tariq-jameel-2024.github.io/venture-pakistan/",
     syscallaegis: "https://github.com/syscall-aegis/syscallaegis-labs",
@@ -119,6 +124,35 @@ const AI_INTENTS: Record<string, string[]> = {
   gymnova: ["gymnova", "gym", "bmi", "fitness"],
   venture: ["venture pakistan", "travel with tariq", "hunza", "travel app"],
   xsypher: ["xsypher"],
+  publications: [
+    "publications",
+    "publication",
+    "articles",
+    "article",
+    "writings",
+    "writing",
+    "written",
+    "published",
+    "publishing",
+    "publish",
+    "editor-in-chief",
+    "editor in chief",
+    "editor",
+    "editorial",
+    "dispatches",
+    "dispatch",
+    "blogs",
+    "blog",
+    "essays",
+    "likhai",
+    "likha",
+    "likhe",
+    "likhte",
+    "mazmoon",
+    "mazameen",
+    "tahreer",
+    "tahrir",
+  ],
   security: [
     "security",
     "cybersecurity",
@@ -211,7 +245,7 @@ const AI_INTENTS: Record<string, string[]> = {
 };
 
 function isRomanUrdu(text: string): boolean {
-  return /\b(naam|kya|hai|batao|batayein|bataein|bataiye|kaise|kaisa|mere|mujhe|kahan|rehte|taleem|rabta|sampark|ka|ki|mein|karein|dikhao|bana)\b/i.test(
+  return /\b(naam|kya|hai|hain|batao|batayein|bataein|bataiye|kaise|kaisa|mere|mujhe|kahan|rehte|taleem|rabta|sampark|ka|ki|ke|mein|karein|karta|karte|dikhao|bana|likha|likhai|likhe|likhte|likhta|likhti|mazmoon|mazameen|tahreer|parhein|padhein)\b/i.test(
     text,
   );
 }
@@ -233,6 +267,21 @@ function scoreIntents(query: string): Record<string, number> {
     gymnova: ["gymnova"],
     venture: ["venture pakistan", "travel with tariq"],
     xsypher: ["xsypher"],
+    publications: [
+      "publications",
+      "publication",
+      "articles",
+      "article",
+      "writings",
+      "writing",
+      "editor",
+      "editorial",
+      "dispatches",
+      "authored",
+      "likhai",
+      "mazmoon",
+      "tahreer",
+    ],
     syscallaegis: [
       "syscallaegis",
       "syscall-aegis",
@@ -305,7 +354,7 @@ export function getAiReply(query: string): string {
 
   const english: Record<string, string> = {
     greeting: `Hi. I'm TJ AI, Tariq Jameel's portfolio assistant — covering his dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity. Ask me about SyscallAegis Labs, projects, education, internships, tech stack, or contact links.`,
-    bio: `<strong>Tariq Jameel</strong> is a Computer Engineer and Software Developer with dual expertise in <strong>Full-Stack Product Engineering</strong> (React 19, Next.js, TypeScript, FastAPI, PostgreSQL/Supabase) and <strong>Linux/Python Defensive Cybersecurity</strong> — founder of <strong>SyscallAegis Labs</strong> and Co-Founder & Editor-in-Chief of <strong>xSypher</strong>. He is based in ${TARIQ_PROFILE.identity.location}.`,
+    bio: `<strong>Tariq Jameel</strong> is a Computer Engineer and Software Developer with dual expertise in <strong>Full-Stack Product Engineering</strong> (React 19, Next.js, TypeScript, FastAPI, PostgreSQL/Supabase) and <strong>Linux/Python Defensive Cybersecurity</strong> — founder of <strong>SyscallAegis Labs</strong> and <strong>Co-Founder & Editor-in-Chief at xSypher</strong>. He is based in ${TARIQ_PROFILE.identity.location}. ${extLink(TARIQ_PROFILE.links.publications, "Browse his publications")} · ${extLink(TARIQ_PROFILE.links.xsypher, "Visit xSypher")}.`,
     education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
     location: `Tariq is based in <strong>${TARIQ_PROFILE.identity.location}</strong>. His primary work environment is Kali Linux and Windows 10, where he builds full-stack products and Linux/Python defensive security tooling.`,
     skills: `<strong>Frontend & 3D:</strong> ${TARIQ_PROFILE.stack.frontend}.<br><strong>Backend & data:</strong> ${TARIQ_PROFILE.stack.backend}.<br><strong>Automation:</strong> ${TARIQ_PROFILE.stack.automation}.<br><strong>Security & DevOps:</strong> ${TARIQ_PROFILE.stack.security}.<br><strong>Deployment:</strong> ${TARIQ_PROFILE.stack.deployment}.<br><strong>Flagship work:</strong> ${FLAGSHIP_EN}.`,
@@ -314,7 +363,8 @@ export function getAiReply(query: string): string {
     lifecare: `<strong>LifeCare Academy</strong> is an occupational health and safety consultancy and approved training center built with Next.js, TypeScript, HTML, CSS, JavaScript, and Vercel. It showcases OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid and ISO-related programs, with 15+ years expertise, 8 core programs, 1,000+ learners trained, and 24/7 support channels.<br>${extLink(TARIQ_PROFILE.links.lifecare, "Open LifeCare Academy")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub Repository")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_EN}.`,
     gymnova: `<strong>Gymnova</strong> is a zero-build 3D fitness platform using HTML, CSS, JavaScript, Tailwind CDN, and Three.js r128. It includes BMI tools, Goal Quiz, Member Hub, coaches modal, FAQ, WhatsApp simulator, membership tiers, and Apps Script + Google Sheets booking automation.<br>${extLink(TARIQ_PROFILE.links.gymnova, "Open Gymnova")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_EN}.`,
     venture: `<strong>Venture Pakistan (“Travel with Tariq”)</strong> is a React 19, TypeScript, Tailwind CSS v4, Lucide React, PostgreSQL/Supabase travel app for Hunza and other destinations. It includes trip planning, cost estimation, WhatsApp handoff, themes, and Sigma AI.<br>${extLink(TARIQ_PROFILE.links.venture, "Open Venture Pakistan")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_EN}.`,
-    xsypher: `<strong>xSypher</strong> is a co-founded cybersecurity and technology editorial platform covering critical CVEs, threat intelligence, and technology topics, led as Co-Founder & Editor-in-Chief.<br>${extLink(TARIQ_PROFILE.links.xsypher, "Visit xSypher")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_EN}.`,
+    xsypher: `<strong>xSypher</strong> is an independent technology and security publication. <strong>Tariq Jameel</strong> is <strong>Co-Founder & Editor-in-Chief at xSypher</strong>, publishing technical breakdowns across AI systems, cybersecurity, CVE threat intelligence, cloud & infrastructure, and hardware & systems.<br>${extLink(TARIQ_PROFILE.links.publications, "Browse Tariq's publications")} · ${extLink(TARIQ_PROFILE.links.xsypher, "Visit xSypher")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_EN}.`,
+    publications: `<strong>Tariq Jameel</strong> is <strong>Co-Founder & Editor-in-Chief at xSypher</strong> — an <strong>Independent Technology & Security Publication</strong> covering AI Systems, Cybersecurity, Cloud & Infra, and Hardware & Systems. He has authored <strong>${PUBLICATION_COUNT} dispatches</strong> — from OpenAI's EIM1 agent halt and Meta Muse Glimmer 1.5 to self-hosted Postgres + PgBouncer and laptop RAM sizing.<br>Browse all ${PUBLICATION_COUNT} authored dispatches on the ${extLink(TARIQ_PROFILE.links.publications, "Publications page")} or read every issue at ${extLink(TARIQ_PROFILE.links.xsypher, "xsypher.com")}.`,
     security: `<strong>Security & Linux focus:</strong> Tariq combines Linux/Python Defensive Cybersecurity with full-stack product engineering. His flagship security work is <strong>SyscallAegis Labs</strong> — a Linux Runtime Security & Host Telemetry Probe (<code>aegis-probe.py</code>) auditing process boundaries, privilege escalation, and container <code>execve</code> anomalies with zero-secret-leakage redaction, deterministic JSON output, and GitHub Actions CI + Python <code>unittest</code> verification.<br><strong>Across the portfolio:</strong> ${FLAGSHIP_EN}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "SyscallAegis Labs GitHub")} · ${extLink(TARIQ_PROFILE.links.syscallaegisOrg, "syscall-aegis organization")}`,
     linux: `<strong>Linux is core to Tariq's stack:</strong> Kali Linux is his primary OS alongside Windows 10, and he builds Linux Internals / Host & Syscall Telemetry tooling such as <strong>SyscallAegis Labs</strong> (<code>tools/aegis-probe.py</code>) — auditing process boundaries, privilege escalation, and container syscall anomalies with strict secret redaction and GitHub Actions CI verification.<br><strong>Alongside that:</strong> ${FLAGSHIP_EN}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "View SyscallAegis Labs")} · ${extLink(TARIQ_PROFILE.links.syscallaegisOrg, "syscall-aegis organization")}`,
     python: `<strong>Python</strong> is central to Tariq's defensive security and backend work: <strong>SyscallAegis Labs</strong> ships the modular defensive telemetry probe <code>tools/aegis-probe.py</code> for Linux runtime security and host telemetry, with deterministic JSON output, strict log sanitization, and CI verification via GitHub Actions + Python <code>unittest</code>. The <strong>Zero-Dependency Python Suite</strong> adds 40/40 unittest-verified stdlib tools.<br><strong>Broader flagship portfolio:</strong> ${FLAGSHIP_EN}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "View SyscallAegis Labs")} · ${extLink(TARIQ_PROFILE.links.swynex, "Python Suite repository")}`,
@@ -333,7 +383,7 @@ export function getAiReply(query: string): string {
 
   const romanUrdu: Record<string, string> = {
     greeting: `Assalam-o-Alaikum. Main TJ AI hoon, Tariq Jameel ka portfolio assistant — Full-Stack Product Engineering aur Linux/Python Defensive Cybersecurity dono par. Aap SyscallAegis Labs, projects, education, internships, skills, ya contact ke bare mein pooch sakte hain.`,
-    bio: `<strong>Tariq Jameel</strong> Computer Engineer aur Software Developer hain jinki dual expertise <strong>Full-Stack Product Engineering</strong> (React 19, Next.js, TypeScript, FastAPI, PostgreSQL/Supabase) aur <strong>Linux/Python Defensive Cybersecurity</strong> hai. Wo <strong>SyscallAegis Labs</strong> ke founder aur <strong>xSypher</strong> ke Co-Founder & Editor-in-Chief hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai.`,
+    bio: `<strong>Tariq Jameel</strong> Computer Engineer aur Software Developer hain jinki dual expertise <strong>Full-Stack Product Engineering</strong> (React 19, Next.js, TypeScript, FastAPI, PostgreSQL/Supabase) aur <strong>Linux/Python Defensive Cybersecurity</strong> hai. Wo <strong>SyscallAegis Labs</strong> ke founder aur <strong>Co-Founder & Editor-in-Chief at xSypher</strong> hain. Unka base <strong>${TARIQ_PROFILE.identity.location}</strong> hai. ${extLink(TARIQ_PROFILE.links.publications, "Publications dekhein")} · ${extLink(TARIQ_PROFILE.links.xsypher, "xSypher visit karein")}.`,
     education: `<strong>${TARIQ_PROFILE.education.summary}</strong>`,
     location: `Tariq <strong>${TARIQ_PROFILE.identity.location}</strong> se hain. Unka primary work environment Kali Linux aur Windows 10 hai, jahan wo full-stack products aur Linux/Python defensive security tooling banate hain.`,
     skills: `Tariq ki skills Full-Stack Product Engineering aur Linux/Python Defensive Cybersecurity dono cover karti hain. Frontend: HTML, CSS, JavaScript, TypeScript, React 19, Next.js, Tailwind CSS, Three.js. Backend: Python 3 standard library, FastAPI, PostgreSQL, Supabase. Automation: Google Apps Script, Google Sheets, email digests. Security & DevOps: Linux Internals, Host & Syscall Telemetry, Python Defensive Tooling, Container Security, GitHub Actions CI, Kali Linux, SHA-256, RBAC. Flagship work: ${FLAGSHIP_UR}.`,
@@ -342,7 +392,8 @@ export function getAiReply(query: string): string {
     lifecare: `<strong>LifeCare Academy</strong> occupational health aur safety consultancy/training center hai, jo Next.js, TypeScript, HTML, CSS, JavaScript aur Vercel par bana hai. Is mein OTHM, IOSH, OSHA, AOSH, NEBOSH IGC, First Aid aur ISO assets cover hain.<br>${extLink(TARIQ_PROFILE.links.lifecare, "LifeCare live site")} · ${extLink(TARIQ_PROFILE.links.lifecareGithub, "GitHub repo")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_UR}.`,
     gymnova: `<strong>Gymnova</strong> 3D gym platform hai, jis mein BMI, Goal Quiz, Member Hub, booking automation aur membership tiers hain. ${extLink(TARIQ_PROFILE.links.gymnova, "Gymnova live site")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_UR}.`,
     venture: `<strong>Venture Pakistan</strong> React 19, TypeScript, Tailwind CSS v4, Supabase aur travel planning features ke saath bana app hai, including Hunza trip planning aur cost estimation. ${extLink(TARIQ_PROFILE.links.venture, "Venture Pakistan live site")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_UR}.`,
-    xsypher: `<strong>xSypher</strong> ek co-founded cybersecurity editorial platform hai jo critical CVEs aur threat intelligence cover karta hai. ${extLink(TARIQ_PROFILE.links.xsypher, "xSypher")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_UR}.`,
+    xsypher: `<strong>xSypher</strong> ek independent technology aur security publication hai. <strong>Tariq Jameel</strong> <strong>Co-Founder & Editor-in-Chief at xSypher</strong> hain aur AI systems, cybersecurity, CVE threat intelligence, cloud & infra, aur hardware par technical breakdowns publish karte hain.<br>${extLink(TARIQ_PROFILE.links.publications, "Tariq ki publications browse karein")} · ${extLink(TARIQ_PROFILE.links.xsypher, "xSypher visit karein")}<br><strong>Related flagship work:</strong> ${FLAGSHIP_UR}.`,
+    publications: `<strong>Tariq Jameel</strong> <strong>Co-Founder & Editor-in-Chief at xSypher</strong> hain — ek <strong>Independent Technology & Security Publication</strong> jo AI Systems, Cybersecurity, Cloud & Infra, aur Hardware & Systems cover karti hai. Unhone <strong>${PUBLICATION_COUNT} dispatches</strong> likhe hain — OpenAI ke EIM1 agent halt aur Meta Muse Glimmer 1.5 se le kar self-hosted Postgres + PgBouncer aur laptop RAM sizing tak.<br>Tamam ${PUBLICATION_COUNT} authored dispatches ${extLink(TARIQ_PROFILE.links.publications, "Publications page")} par browse karein ya har issue ${extLink(TARIQ_PROFILE.links.xsypher, "xsypher.com")} par parhein.`,
     security: `<strong>Security & Linux focus:</strong> Tariq Linux/Python Defensive Cybersecurity aur full-stack product engineering dono karta hai. Flagship security work <strong>SyscallAegis Labs</strong> hai — Linux Runtime Security & Host Telemetry Probe (<code>aegis-probe.py</code>) jo process boundaries, privilege escalation, aur container <code>execve</code> anomalies ko zero-secret-leakage redaction, deterministic JSON output, aur GitHub Actions CI + Python <code>unittest</code> verification ke saath audit karta hai.<br><strong>Portfolio across:</strong> ${FLAGSHIP_UR}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "SyscallAegis Labs GitHub")} · ${extLink(TARIQ_PROFILE.links.syscallaegisOrg, "syscall-aegis organization")}`,
     linux: `<strong>Linux Tariq ke stack ka core hai:</strong> Kali Linux unka primary OS hai (Windows 10 ke saath), aur wo Linux Internals / Host & Syscall Telemetry tooling banate hain jaise <strong>SyscallAegis Labs</strong> (<code>tools/aegis-probe.py</code>) — process boundaries, privilege escalation, aur container syscall anomalies audit karta hai with strict secret redaction aur GitHub Actions CI verification.<br><strong>Saath mein:</strong> ${FLAGSHIP_UR}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "View SyscallAegis Labs")} · ${extLink(TARIQ_PROFILE.links.syscallaegisOrg, "syscall-aegis organization")}`,
     python: `<strong>Python</strong> Tariq ke defensive security aur backend ka core hai: <strong>SyscallAegis Labs</strong> modular defensive telemetry probe <code>tools/aegis-probe.py</code> ship karta hai for Linux runtime security and host telemetry, with deterministic JSON output, strict log sanitization, aur GitHub Actions + Python <code>unittest</code> CI verification. <strong>Zero-Dependency Python Suite</strong> 40/40 unittest-verified stdlib tools add karta hai.<br><strong>Broader flagship portfolio:</strong> ${FLAGSHIP_UR}.<br>${extLink(TARIQ_PROFILE.links.syscallaegis, "View SyscallAegis Labs")} · ${extLink(TARIQ_PROFILE.links.swynex, "Python Suite repository")}`,

@@ -886,13 +886,15 @@ html.light-theme .scroll-line {
   }
 }
 
-/* Project filter fade transition */
-.project-row {
+/* Project + publication filter fade transition */
+.project-row,
+.publication-row {
   transition:
     opacity 0.4s ease,
     transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.project-row.is-filtering-out {
+.project-row.is-filtering-out,
+.publication-row.is-filtering-out {
   opacity: 0;
   transform: translateY(16px) scale(0.98);
 }

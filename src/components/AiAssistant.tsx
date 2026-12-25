@@ -9,15 +9,18 @@ import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 import RichText from "@/components/RichText";
 
 const INITIAL_WELCOME =
-  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — dual expertise in <strong>Full-Stack Product Engineering</strong> + <strong>Linux/Python Defensive Cybersecurity</strong>, flagship projects (SyscallAegis Labs, xSypher, Venture Pakistan, Gymnova, LifeCare Academy, Zero-Dependency Python Suite), internships, tech stack, or how to hire him.";
+  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — dual expertise in <strong>Full-Stack Product Engineering</strong> + <strong>Linux/Python Defensive Cybersecurity</strong>, flagship projects (SyscallAegis Labs, xSypher, Venture Pakistan, Gymnova, LifeCare Academy, Zero-Dependency Python Suite), his Co-Founder & Editor-in-Chief publications at xSypher, internships, tech stack, or how to hire him.";
 const CLEARED_WELCOME =
-  "Salam! I'm TJ AI. Ask about Tariq Jameel's Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity work, flagship projects including SyscallAegis Labs, internships, skills, education, or contact links.";
+  "Salam! I'm TJ AI. Ask about Tariq Jameel's Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity work, flagship projects including SyscallAegis Labs, his xSypher publications as Co-Founder & Editor-in-Chief, internships, skills, education, or contact links.";
 
 const QUICK_PROMPTS = [
   { label: "About Tariq", question: "Tell me about Tariq" },
   { label: "Projects", question: "What projects has Tariq built?" },
+  {
+    label: "Publications",
+    question: "Tell me about Tariq's publications and articles at xSypher",
+  },
   { label: "SyscallAegis", question: "Tell me about SyscallAegis Labs" },
-  { label: "Internships", question: "Tell me about Tariq's internships" },
   { label: "Tech Stack", question: "What is Tariq's tech stack?" },
   { label: "Contact", question: "How can I contact Tariq?" },
 ];

@@ -21,8 +21,7 @@ export default function Hero() {
         </span>
       </div>
 
-      <main>
-        {/* ================= 1. HERO SECTION (100vh) ================= */}
+      {/* ================= 1. HERO SECTION (100vh) ================= */}
         <section
           id="home"
           className="relative min-h-screen flex flex-col justify-end overflow-hidden pt-16 surface-bg"
@@ -368,7 +367,8 @@ export default function Hero() {
             </div>
           </div>
         </section>
-      </main>
+
+
     </>
   );
 }

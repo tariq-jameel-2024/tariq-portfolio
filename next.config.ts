@@ -19,9 +19,23 @@ const nextConfig: NextConfig = {
   // Every image, the favicon and the CV PDF are served from /public with
   // their original relative paths (public/assets/... -> /assets/...).
   // Plain <img> elements are used deliberately so the original markup,
-  // sizing and object-fit behaviour stay pixel-identical.
+  // sizing and object-fit behaviour stay pixel-identical. remotePatterns is
+  // configured for the live xSypher CDN cover/avatar hosts so the synced
+  // publication images also work with next/image if adopted later.
   images: {
     formats: ["image/avif", "image/webp"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/pxbkyfib/**",
+      },
+      {
+        protocol: "https",
+        hostname: "pub-cb79a088effc4ad3a3636de153e20b63.r2.dev",
+        pathname: "/xsypher/**",
+      },
+    ],
   },
   async redirects() {
     return LEGACY_HTML_REDIRECTS.map(({ source, destination }) => ({

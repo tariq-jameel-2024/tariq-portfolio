@@ -4,15 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
-
-const NAV_ITEMS = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/services", label: "Services" },
-  { href: "/projects", label: "Projects" },
-  { href: "/experience", label: "Experience" },
-  { href: "/contact", label: "Contact" },
-] as const;
+import { NAV_ITEMS } from "@/lib/navigation";
 
 type Theme = "dark" | "light";
 
@@ -127,7 +119,7 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-3 lg:gap-5 xl:gap-7 text-[11px] font-medium tracking-[0.18em] uppercase text-sub">
+        <nav className="hidden md:flex items-center gap-2.5 lg:gap-4 xl:gap-6 text-[10px] lg:text-[11px] font-medium tracking-[0.14em] xl:tracking-[0.18em] uppercase text-sub">
           {NAV_ITEMS.map((item) => {
             const active = pathname === item.href;
             return (

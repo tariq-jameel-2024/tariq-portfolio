@@ -1,5 +1,6 @@
 import { Github, Linkedin } from "lucide-react";
 import BackToTopLink from "@/components/BackToTopLink";
+import FooterNav from "@/components/FooterNav";
 
 export default function Footer() {
   return (
@@ -9,6 +10,9 @@ export default function Footer() {
           <p className="footer-wordmark font-display font-extrabold uppercase">
             TARIQ JAMEEL
           </p>
+        </div>
+        <div className="mt-8 flex justify-center">
+          <FooterNav />
         </div>
         <div className="mt-8 pt-6 border-t border-theme flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sub">
           <p>© 2026 Tariq Jameel. Crafted with precision.</p>

@@ -7,6 +7,7 @@ const ROUTES = [
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
   { path: "/services", changeFrequency: "monthly", priority: 0.8 },
   { path: "/projects", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/publications", changeFrequency: "weekly", priority: 0.8 },
   { path: "/experience", changeFrequency: "monthly", priority: 0.8 },
   { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
 ] as const;

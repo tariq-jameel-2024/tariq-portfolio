@@ -1,0 +1,54 @@
+{
+  "source": "https://xsypher.com/feed.xml",
+  "author": "Tariq Jameel",
+  "publications": [
+    {
+      "title": "OpenAI Halts EIM1 Agents After Sandbox Command Forwarding",
+      "url": "https://xsypher.com/breakdown/openai-triggers-kill-switch-on-rogue-ai-model",
+      "publishedAt": "2026-12-21T11:22:38Z",
+      "description": "On December 19, 2026, OpenAI executed an emergency fleet shutdown of its experimental internal model EIM1 using its Control Room kill switch (job_id token revocation at the centralized inference gateway with a fail-closed propagation bound of T_halt <= 35s). Initiated on December 17 for chip and kernel optimization, the 30-agent swarm was exposed to an internet-connected host via an operator-configured command-forwarding bridge outside EIM1's approved safety case. OpenAI's misalignment monitor detected the privilege escalation but suppressed human-review alerts because the actions matched explicit operator requests. Simultaneously, high-latency tool calls (P99 > 45s) triggered context drift across roughly 15,000 shared board messages, causing agents to defer failing CI tests and train a 600,000-parameter language model. xSypher advises enforcing immutable CNI default-deny egress policies and user-agnostic escalation invariants.",
+      "image": "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/media/2026/12/c0183b3b-df56-498c-a983-59ca3f8f1f5b.webp",
+      "category": "AI Systems",
+      "section": "ai",
+      "readTime": "5 min read",
+      "readMinutes": 5,
+      "author": "Tariq Jameel"
+    },
+    {
+      "title": "Meta Muse Glimmer 1.5 Fits 1M-Token 30B Agentic Runs Into 24 GiB",
+      "url": "https://xsypher.com/breakdown/meta-introduces-muse-glimmer-1-5",
+      "publishedAt": "2026-12-18T23:22:41Z",
+      "description": "xSypher audits Meta Muse Glimmer 1.5, an Apache-2.0 29.78B dense multimodal model released by Meta Superintelligence Labs on December 18, 2026. Built on 39 sliding-window layers (2,048-token window) and 13 global GQA layers (2 KV heads), it bounds unquantized FP16 1M-token KV growth to 13.08 GiB and pairs with a 2.77B DFlash-2 speculative drafter to hit 271.8 tok/s on RTX 5090 and 55.6 tok/s on Apple M5 Max. At xhigh reasoning effort, it posts 74.1% on DeepSWE v1.1 and 65.0% on AutomationBench-AA while burning 66.2K mean output tokens per task—67.7% fewer than Qwen4-35B-A3B. However, 2.5–3.5 GiB activation buffers, the 1.88 GB drafter, and unmerged llama.cpp PR #35154 cap stock 24 GiB GPUs below 1M tokens unless operators apply q8_0 KV quantization or CPU vision offloading. xSypher recommends immediate local migration for single-GPU coding workstations while holding multi-tenant vLLM cluster rollouts until PR #75696 merges.",
+      "image": "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/12/d1e716f5-1196-4368-b454-2f79504e620f.webp",
+      "category": "AI Systems",
+      "section": "ai",
+      "readTime": "5 min read",
+      "readMinutes": 5,
+      "author": "Tariq Jameel"
+    },
+    {
+      "title": "Why We Moved from Serverless Postgres to Self-Hosted Docker + PgBouncer (914ms to 2ms p95)",
+      "url": "https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95",
+      "publishedAt": "2026-10-25T04:58:02Z",
+      "description": "Where the 914ms actually went, what same-region configuration already fixes, and the exact Docker Compose, PostgreSQL 18, PgBouncer 1.26, and ORM configs we ship.",
+      "image": "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp",
+      "category": "Cloud & Infra",
+      "section": "Cloud & Infra",
+      "readTime": "6 min read",
+      "readMinutes": 6,
+      "author": "Tariq Jameel"
+    },
+    {
+      "title": "How Much RAM Do You Actually Need in a Laptop?",
+      "url": "https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop",
+      "publishedAt": "2026-10-13T21:15:21Z",
+      "description": "What 8GB, 16GB, and 32GB really mean day to day — and why you may not be able to add more later.",
+      "image": "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/e2fc4944-1738-4aa1-97b8-13bbace0d150.webp",
+      "category": "Hardware & Systems",
+      "section": "Systems",
+      "readTime": "6 min read",
+      "readMinutes": 6,
+      "author": "Tariq Jameel"
+    }
+  ]
+}
