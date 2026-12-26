@@ -364,13 +364,13 @@ export default function Hero() {
                   className="rounded-lg overflow-hidden surface-card"
                 >
                   <img
-                    src="/assets/images/project-syscallaegis.webp"
+                    src="/assets/images/project-xsypher.webp"
                     width={960}
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="SyscallAegis Labs"
-                    className="w-full h-20 object-cover object-top"
+                    alt="xSypher"
+                    className="w-full h-20 object-cover"
                   />
                 </Link>
                 <Link
@@ -378,12 +378,12 @@ export default function Hero() {
                   className="rounded-lg overflow-hidden surface-card"
                 >
                   <img
-                    src="/assets/images/project-gymnova.webp"
+                    src="/assets/images/project-syscallaegis.webp"
                     width={960}
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="Gymnova"
+                    alt="SyscallAegis Labs"
                     className="w-full h-20 object-cover object-top"
                   />
                 </Link>
@@ -406,13 +406,13 @@ export default function Hero() {
                   className="rounded-lg overflow-hidden surface-card"
                 >
                   <img
-                    src="/assets/images/project-xsypher.webp"
+                    src="/assets/images/project-gymnova.webp"
                     width={960}
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="xSypher"
-                    className="w-full h-20 object-cover"
+                    alt="Gymnova"
+                    className="w-full h-20 object-cover object-top"
                   />
                 </Link>
               </div>

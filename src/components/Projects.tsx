@@ -47,6 +47,77 @@ Security &amp; Systems{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div id="projectsList" className="space-y-20 sm:space-y-28">{" "}
 {" "}
+<article className="project-row reveal-left space-y-8" data-category="fullstack systems">{" "}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
+<div className="lg:col-span-7">{" "}
+<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="xsypher" aria-label="Open xSypher case study">{" "}
+<img src="/assets/images/project-xsypher.webp" width="960" height="540" loading="lazy" decoding="async" alt="xSypher — Independent Tech & Security Publication platform preview" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+<div className="absolute top-4 left-4 px-3.5 py-2 rounded-xl bg-[#09090b]/90 border border-rose-500/40 backdrop-blur-md shadow-lg">{" "}
+<img src="/assets/images/xsypher-logo.webp" width="163" height="31" loading="lazy" decoding="async" alt="xSypher logo" className="h-5 sm:h-6 w-auto object-contain" />{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+<div className="lg:col-span-5 space-y-4">{" "}
+<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
+01 / Full-Stack &amp; Platform Engineering{" "}
+</p>{" "}
+<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+XSYPHER{" "}
+</h2>{" "}
+<p className="text-xs font-semibold tracking-wide text-sub">Co-Founder &amp; Platform Architect</p>{" "}
+<p className="text-sm text-sub leading-relaxed">{" "}
+Co-architected and engineered the full-stack newsroom and technical publishing platform (xsypher.com), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.{" "}
+</p>{" "}
+<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Next.js</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">TypeScript</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">PostgreSQL</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Docker</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">PgBouncer</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">Cloudflare R2</span>{" "}
+<span className="px-2.5 py-1 rounded-md border border-theme">SEO / RSS</span>{" "}
+</div>{" "}
+<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-semibold hover:bg-rose-500 transition-colors">{" "}
+<span>Visit xSypher.com</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</a>{" "}
+<Link href="/publications" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-rose-500/50 transition-colors">{" "}
+<span>Read Dispatches</span>{" "}
+<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
+</Link>{" "}
+</div>{" "}
+</div>{" "}
+</div>{" "}
+{" "}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+Problem{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Deep-dive engineering, cloud, and CVE coverage needed a fast, readable publishing platform that could handle technical long-form content without generic CMS bloat.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+Architecture{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Full-stack newsroom built with Next.js/TypeScript, self-hosted PostgreSQL + PgBouncer, Dockerized services, Cloudflare R2 media delivery, and automated structured RSS/SEO publishing pipelines.{" "}
+</p>{" "}
+</div>{" "}
+<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+Verification &amp; Outcome{" "}
+</p>{" "}
+<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at xsypher.com with automated technical content delivery.{" "}
+</p>{" "}
+</div>{" "}
+</div>{" "}
+</article>{" "}
+{" "}
 <article className="project-row reveal-left space-y-8" data-category="python systems security">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
@@ -56,7 +127,7 @@ Security &amp; Systems{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-lime-400">{" "}
-01 / Cybersecurity &amp; Systems Engineering{" "}
+02 / Cybersecurity &amp; Systems Engineering{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
 SYSCALLAEGIS LABS{" "}
@@ -484,77 +555,7 @@ Verification & Testing{" "}
 </div>{" "}
 </article>{" "}
 {" "}
-<article className="project-row reveal-left space-y-8" data-category="python fullstack">{" "}
-<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
-<div className="lg:col-span-7">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="xsypher" aria-label="Open xSypher case study">{" "}
-<img src="/assets/images/project-xsypher.webp" width="960" height="540" loading="lazy" decoding="async" alt="xSypher Cybersecurity Platform" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
-<div className="absolute top-4 left-4 px-3.5 py-2 rounded-xl bg-[#09090b]/90 border border-rose-500/40 backdrop-blur-md shadow-lg">{" "}
-<img src="/assets/images/xsypher-logo.webp" width="163" height="31" loading="lazy" decoding="async" alt="xSypher exact logo" className="h-5 sm:h-6 w-auto object-contain" />{" "}
-</div>{" "}
-</div>{" "}
-</div>{" "}
-<div className="lg:col-span-5 space-y-4">{" "}
-<p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
-06 / Cybersecurity Editorial{" "}
-</p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
-XSYPHER{" "}
-</h2>{" "}
-<p className="text-sm text-sub leading-relaxed">{" "}
-Co-founded cybersecurity and technology editorial platform
-                    delivering sharp analysis on critical CVEs, threat
-                    intelligence, and modern security engineering inside a
-                    high-contrast dark & crimson reading experience.{" "}
-</p>{" "}
-<div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">Co-Founder</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">CVE Analysis</span>{" "}
-<span className="px-2.5 py-1 rounded-md border border-theme">xsypher.com</span>{" "}
-</div>{" "}
-<div className="flex flex-wrap items-center gap-3 pt-2">{" "}
-<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-semibold hover:bg-rose-500 transition-colors">{" "}
-<span>Visit xSypher.com</span>{" "}
-<Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
-</a>{" "}
-</div>{" "}
-</div>{" "}
-</div>{" "}
 {" "}
-<div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
-Problem{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Deep-dive CVE and cloud-infrastructure coverage needs a
-                    distraction-free, readable dark-theme publishing surface —
-                    generic CMS themes fight long-form technical diagrams.{" "}
-</p>{" "}
-</div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
-Architecture{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Structured technical publishing workflow and dark editorial
-                    interface (crimson-accented) tuned for long-form systems
-                    architecture, threat-intelligence, and AI-benchmark
-                    articles, operated as Editor-in-Chief.{" "}
-</p>{" "}
-</div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
-</p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Live independent publication at xsypher.com with editorial
-                    quality review on every issue — claims cross-checked
-                    against primary CVE sources before release.{" "}
-</p>{" "}
-</div>{" "}
-</div>{" "}
-</article>{" "}
 </div>{" "}
 </div>{" "}
 </section>{" "}

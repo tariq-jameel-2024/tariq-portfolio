@@ -13,8 +13,30 @@ export type ProjectDetail = {
 };
 
 export const projectDetails: Record<string, ProjectDetail> = {
+  xsypher: {
+    eyebrow: "01 / Full-Stack & Platform Engineering",
+    title: "XSYPHER — INDEPENDENT TECH & SECURITY PUBLICATION",
+    summary:
+      "Co-architected and engineered the full-stack newsroom and technical publishing platform (xsypher.com), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.",
+    problem:
+      "Deep-dive engineering, cloud, and CVE coverage needed a fast, readable publishing platform that could handle technical long-form content without generic CMS bloat.",
+    architecture:
+      "Full-stack newsroom built with Next.js/TypeScript, self-hosted PostgreSQL + PgBouncer, Dockerized services, Cloudflare R2 media delivery, and automated structured RSS/SEO publishing pipelines.",
+    outcome:
+      "Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at xsypher.com with automated technical content delivery.",
+    highlights: [
+      "Co-Founder & Platform Architect for xsypher.com — independent technology and security publication platform.",
+      "Optimized self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95.",
+      "Integrated Cloudflare R2 media delivery and automated structured RSS/SEO pipelines.",
+      "Full-stack production engineering with Next.js, TypeScript, PostgreSQL, Docker, and PgBouncer.",
+    ],
+    links: [
+      { label: "Visit xSypher.com", href: "https://xsypher.com" },
+      { label: "Read Dispatches", href: "/publications" },
+    ],
+  },
   syscallaegis: {
-    eyebrow: "01 / Cybersecurity & Systems Engineering",
+    eyebrow: "02 / Cybersecurity & Systems Engineering",
     title: "SYSCALLAEGIS LABS — LINUX KERNEL TELEMETRY & RUNTIME DEFENSE SUITE",
     summary:
       "Open-source Linux kernel telemetry and Python runtime defense suite (@syscall-aegis) built for reproducible defensive security engineering — 6 defensive CLI modules, 8 hands-on labs, and 100% offline local execution with zero outbound telemetry.",
@@ -86,30 +108,6 @@ export const projectDetails: Record<string, ProjectDetail> = {
       {
         label: "Open Live Site",
         href: "https://tariq-jameel-2024.github.io/venture-pakistan/",
-      },
-    ],
-  },
-  xsypher: {
-    eyebrow: "06 / Cybersecurity Editorial",
-    title: "XSYPHER — Cybersecurity & Tech Platform",
-    summary:
-      "Co-founded editorial platform publishing timely breakdowns of critical CVEs, threat intelligence, and technology trends.",
-    problem:
-      "Deep-dive engineering, cloud infrastructure, and cybersecurity (CVE) coverage requires a distraction-free, readable dark-theme editorial platform.",
-    architecture:
-      "Structured technical publishing workflow and dark-theme web experience tailored for long-form systems architecture, threat intelligence, and AI benchmark articles.",
-    outcome:
-      "Live independent technology publication (xsypher.com) operated as Co-Founder & Editor-in-Chief.",
-    highlights: [
-      "Co-founder & editorial contributor covering real-world vulnerabilities and defense.",
-      "Distinct dark editorial interface accented with crimson highlights and cyber-themed banners.",
-      "Focuses on clear, technical, and actionable reporting for security learners and practitioners.",
-    ],
-    links: [
-      { label: "Visit xSypher.com", href: "https://xsypher.com" },
-      {
-        label: "Connect on LinkedIn",
-        href: "https://www.linkedin.com/in/tariq-jameel-dev",
       },
     ],
   },
