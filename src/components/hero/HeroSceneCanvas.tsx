@@ -51,6 +51,18 @@ export default function HeroSceneCanvas() {
   return <canvas id="hero3dCanvas" aria-hidden="true" />;
 }
 
+function isSoftwareRenderer(gl: WebGLRenderingContext | WebGL2RenderingContext) {
+  const debugInfo = gl.getExtension("WEBGL_debug_renderer_info");
+  const renderer = (
+    debugInfo
+      ? gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL)
+      : gl.getParameter(gl.RENDERER)
+  ) as string;
+  return /swiftshader|llvmpipe|software|mesa offscreen|microsoft basic render/i.test(
+    renderer || "",
+  );
+}
+
 function initHeroScene(
   canvas: HTMLCanvasElement,
   home: HTMLElement,
@@ -68,12 +80,40 @@ function initHeroScene(
   let mouseX = 0;
   let mouseY = 0;
 
+  // Cache layout measurements (updated on resize) to avoid forced reflow
+  // inside mousemove/render hot paths.
+  let homeWidth = home.clientWidth;
+  let homeHeight = home.clientHeight;
+  let homeLeft = 0;
+  let homeTop = 0;
+  let homeTopBase = 0;
+  let homeLeftBase = 0;
+
+  const syncHomeRect = () => {
+    homeWidth = home.clientWidth;
+    homeHeight = home.clientHeight;
+    const rect = home.getBoundingClientRect();
+    homeLeft = rect.left;
+    homeTop = rect.top;
+    homeTopBase = rect.top + window.scrollY;
+    homeLeftBase = rect.left + window.scrollX;
+  };
+  syncHomeRect();
+
   const renderer = new THREE.WebGLRenderer({
     canvas,
     alpha: true,
     antialias: true,
     powerPreference: "high-performance",
   });
+
+  // Low-power/software WebGL fallback: avoid burning CPU on software renderers.
+  const gl = renderer.getContext();
+  if (isSoftwareRenderer(gl)) {
+    renderer.dispose();
+    throw new Error("Software WebGL renderer detected; using CSS fallback.");
+  }
+
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
   camera.position.set(0, 0, 7.7);
@@ -102,17 +142,17 @@ function initHeroScene(
     metalness: 0.7,
   });
 
+  // Reduced geometry to cut main-thread/GPU work while preserving look.
   const wireGeometry = new THREE.IcosahedronGeometry(2.1, 1);
   const wireMesh = new THREE.Mesh(wireGeometry, wireMaterial);
   sceneGroup.add(wireMesh);
 
-  const coreGeometry = new THREE.TorusKnotGeometry(0.72, 0.22, 120, 12);
+  const coreGeometry = new THREE.TorusKnotGeometry(0.72, 0.22, 96, 10);
   const coreMesh = new THREE.Mesh(coreGeometry, coreMaterial);
   coreMesh.scale.setScalar(0.92);
   sceneGroup.add(coreMesh);
 
-  const desktop = window.innerWidth > 768;
-  const particleCount = desktop ? 820 : 300;
+  const particleCount = 420;
   const positions = new Float32Array(particleCount * 3);
 
   for (let i = 0; i < particleCount; i += 1) {
@@ -131,7 +171,7 @@ function initHeroScene(
 
   const particleMaterial = new THREE.PointsMaterial({
     color: 0xd4d4d8,
-    size: desktop ? 0.028 : 0.036,
+    size: 0.03,
     transparent: true,
     opacity: 0.68,
     sizeAttenuation: true,
@@ -185,16 +225,10 @@ function initHeroScene(
 
   function resize() {
     if (disposed) return;
-    const width = home.clientWidth;
-    const height = home.clientHeight;
-    renderer.setPixelRatio(
-      Math.min(
-        window.devicePixelRatio || 1,
-        window.innerWidth <= 768 ? 1.5 : 2,
-      ),
-    );
-    renderer.setSize(width, height, false);
-    camera.aspect = width / Math.max(height, 1);
+    syncHomeRect();
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+    renderer.setSize(homeWidth, homeHeight, false);
+    camera.aspect = homeWidth / Math.max(homeHeight, 1);
     camera.updateProjectionMatrix();
   }
 
@@ -202,18 +236,16 @@ function initHeroScene(
     targetMouseX = event.clientX / window.innerWidth - 0.5;
     targetMouseY = event.clientY / window.innerHeight - 0.5;
 
-    const rect = home.getBoundingClientRect();
+    // Use cached rect (no forced reflow in mousemove).
     const insideHome =
-      event.clientX >= rect.left &&
-      event.clientX <= rect.right &&
-      event.clientY >= rect.top &&
-      event.clientY <= rect.bottom;
+      event.clientX >= homeLeft &&
+      event.clientX <= homeLeft + homeWidth &&
+      event.clientY >= homeTop &&
+      event.clientY <= homeTop + homeHeight;
 
     if (insideHome) {
-      const localX =
-        ((event.clientX - rect.left) / Math.max(rect.width, 1)) * 100;
-      const localY =
-        ((event.clientY - rect.top) / Math.max(rect.height, 1)) * 100;
+      const localX = ((event.clientX - homeLeft) / Math.max(homeWidth, 1)) * 100;
+      const localY = ((event.clientY - homeTop) / Math.max(homeHeight, 1)) * 100;
       home.style.setProperty("--hero-x", `${localX}%`);
       home.style.setProperty("--hero-y", `${localY}%`);
       targetWireHover = 1;
@@ -228,15 +260,28 @@ function initHeroScene(
     targetWireHover = 0;
   }
 
+  function onScroll() {
+    // Keep cached rect aligned with scroll without layout reads.
+    homeTop = homeTopBase - window.scrollY;
+    homeLeft = homeLeftBase - window.scrollX;
+  }
+
   function shouldAnimate() {
     return !disposed && inView && visible;
   }
 
-  function render() {
+  // Throttle to ~30fps to reduce main-thread burn.
+  const FRAME_MS = 1000 / 30;
+  let lastFrame = 0;
+
+  function render(now: number) {
     if (!shouldAnimate()) {
       animationFrame = 0;
       return;
     }
+    animationFrame = requestAnimationFrame(render);
+    if (now - lastFrame < FRAME_MS) return;
+    lastFrame = now;
 
     mouseX += (targetMouseX - mouseX) * 0.055;
     mouseY += (targetMouseY - mouseY) * 0.055;
@@ -248,7 +293,7 @@ function initHeroScene(
       : 0.42;
     wireMaterial.opacity = baseWireOpacity + wireHover * 0.34;
 
-    const scrollDepth = Math.min(window.scrollY, home.offsetHeight * 1.15);
+    const scrollDepth = Math.min(window.scrollY, homeHeight * 1.15);
 
     wireMesh.rotation.x += 0.0032;
     wireMesh.rotation.y += 0.0047;
@@ -265,11 +310,11 @@ function initHeroScene(
       (7.7 + scrollDepth * 0.00065 - camera.position.z) * 0.035;
 
     renderer.render(scene, camera);
-    animationFrame = requestAnimationFrame(render);
   }
 
   function startLoop() {
     if (!animationFrame && shouldAnimate()) {
+      lastFrame = 0;
       animationFrame = requestAnimationFrame(render);
     }
   }
@@ -303,6 +348,7 @@ function initHeroScene(
   viewportObserver.observe(home);
 
   window.addEventListener("resize", resize, { passive: true });
+  window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("mousemove", onMouseMove, { passive: true });
   window.addEventListener("mouseleave", onMouseLeave, { passive: true });
   document.addEventListener("visibilitychange", onVisibilityChange);
@@ -323,6 +369,7 @@ function initHeroScene(
     themeObserver.disconnect();
     viewportObserver.disconnect();
     window.removeEventListener("resize", resize);
+    window.removeEventListener("scroll", onScroll);
     window.removeEventListener("mousemove", onMouseMove);
     window.removeEventListener("mouseleave", onMouseLeave);
     document.removeEventListener("visibilitychange", onVisibilityChange);

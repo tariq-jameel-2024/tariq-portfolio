@@ -25,6 +25,17 @@ export default function SiteEffects() {
     const timelineContainer = document.getElementById("timelineContainer");
     const timelineRailFill = document.getElementById("timelineRailFill");
 
+    let timelineTopBase = 0;
+    let timelineHeight = 0;
+    const syncTimelineMetrics = () => {
+      if (!timelineContainer) return;
+      const rect = timelineContainer.getBoundingClientRect();
+      timelineTopBase = rect.top + window.scrollY;
+      timelineHeight = rect.height;
+    };
+    syncTimelineMetrics();
+    window.addEventListener("resize", syncTimelineMetrics, { passive: true });
+
     const onScroll = () => {
       const scrollY = window.scrollY;
       const docHeight =
@@ -33,12 +44,12 @@ export default function SiteEffects() {
         const pct = Math.min(100, Math.max(0, (scrollY / docHeight) * 100));
         progressBar.style.transform = `scaleX(${pct / 100})`;
       }
-      if (timelineContainer && timelineRailFill) {
-        const rect = timelineContainer.getBoundingClientRect();
+      if (timelineContainer && timelineRailFill && timelineHeight > 0) {
+        const rectTop = timelineTopBase - scrollY;
         const vh = window.innerHeight;
         const pct = Math.min(
           100,
-          Math.max(0, ((vh * 0.72 - rect.top) / rect.height) * 100),
+          Math.max(0, ((vh * 0.72 - rectTop) / timelineHeight) * 100),
         );
         timelineRailFill.style.transform = `scaleY(${pct / 100})`;
       }
@@ -46,6 +57,7 @@ export default function SiteEffects() {
     window.addEventListener("scroll", onScroll, { passive: true });
     cleanups.push(() => {
       window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", syncTimelineMetrics);
       if (progressBar) progressBar.style.transform = "scaleX(0)";
       if (timelineRailFill) timelineRailFill.style.transform = "scaleY(0)";
     });
@@ -76,21 +88,33 @@ export default function SiteEffects() {
     // ---------------------------------------------------------------
     const magneticCleanup: Array<() => void> = [];
     document.querySelectorAll<HTMLElement>(".magnetic-btn").forEach((btn) => {
-      const onMove = (event: MouseEvent) => {
+      let rect: DOMRect | null = null;
+      const refresh = () => {
+        rect = btn.getBoundingClientRect();
+      };
+      const onEnter = () => {
         if (reducedMotion || window.innerWidth < 768) return;
-        const r = btn.getBoundingClientRect();
-        const dx = (event.clientX - (r.left + r.width / 2)) * 0.22;
-        const dy = (event.clientY - (r.top + r.height / 2)) * 0.22;
+        refresh();
+      };
+      const onMove = (event: MouseEvent) => {
+        if (reducedMotion || window.innerWidth < 768 || !rect) return;
+        const dx = (event.clientX - (rect.left + rect.width / 2)) * 0.22;
+        const dy = (event.clientY - (rect.top + rect.height / 2)) * 0.22;
         btn.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
       };
       const onLeave = () => {
+        rect = null;
         btn.style.transform = "translate3d(0, 0, 0)";
       };
+      btn.addEventListener("mouseenter", onEnter);
       btn.addEventListener("mousemove", onMove);
       btn.addEventListener("mouseleave", onLeave);
+      window.addEventListener("resize", refresh, { passive: true });
       magneticCleanup.push(() => {
+        btn.removeEventListener("mouseenter", onEnter);
         btn.removeEventListener("mousemove", onMove);
         btn.removeEventListener("mouseleave", onLeave);
+        window.removeEventListener("resize", refresh);
         if (btn.isConnected) btn.style.transform = "";
       });
     });
@@ -101,22 +125,34 @@ export default function SiteEffects() {
     // ---------------------------------------------------------------
     const tiltCleanup: Array<() => void> = [];
     document.querySelectorAll<HTMLElement>(".tilt-card").forEach((card) => {
-      const onMove = (event: MouseEvent) => {
+      let rect: DOMRect | null = null;
+      const refresh = () => {
+        rect = card.getBoundingClientRect();
+      };
+      const onEnter = () => {
         if (reducedMotion || window.innerWidth < 768) return;
-        const r = card.getBoundingClientRect();
-        const x = (event.clientX - r.left) / r.width - 0.5;
-        const y = (event.clientY - r.top) / r.height - 0.5;
+        refresh();
+      };
+      const onMove = (event: MouseEvent) => {
+        if (reducedMotion || window.innerWidth < 768 || !rect) return;
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
         card.style.transform = `perspective(1000px) rotateX(${y * -8}deg) rotateY(${x * 8}deg) scale(1.015)`;
       };
       const onLeave = () => {
+        rect = null;
         card.style.transform =
           "perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)";
       };
+      card.addEventListener("mouseenter", onEnter);
       card.addEventListener("mousemove", onMove);
       card.addEventListener("mouseleave", onLeave);
+      window.addEventListener("resize", refresh, { passive: true });
       tiltCleanup.push(() => {
+        card.removeEventListener("mouseenter", onEnter);
         card.removeEventListener("mousemove", onMove);
         card.removeEventListener("mouseleave", onLeave);
+        window.removeEventListener("resize", refresh);
         if (card.isConnected) card.style.transform = "";
       });
     });

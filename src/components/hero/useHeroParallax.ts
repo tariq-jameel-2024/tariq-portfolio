@@ -2,9 +2,8 @@
 
 import { useEffect } from "react";
 
-// Port of the hero parallax loop from js/animations.js: pointer-follow depth
-// plus scroll offset for the title, portrait and orbital background layers.
-
+// Hero parallax: pointer-follow depth + scroll offset for title/portrait/bg.
+// Pauses when offscreen/hidden to avoid unnecessary main-thread work.
 export function useHeroParallax() {
   useEffect(() => {
     const reducedMotion =
@@ -12,37 +11,57 @@ export function useHeroParallax() {
     const heroTitle = document.getElementById("heroTitleLayer");
     const heroPortrait = document.getElementById("heroPortraitLayer");
     const heroBg = document.getElementById("heroParallaxBg");
+    const home = document.getElementById("home");
 
     let scrollY = window.scrollY;
     let targetMouseX = 0;
     let targetMouseY = 0;
     let mouseX = 0;
     let mouseY = 0;
-    let parallaxFrame = 0;
+    let raf = 0;
+    let inView = true;
+    let visible = !document.hidden;
+    let dirty = true;
 
     const onScroll = () => {
       scrollY = window.scrollY;
+      dirty = true;
+      start();
     };
     const onMouseMove = (event: MouseEvent) => {
       targetMouseX = event.clientX / window.innerWidth - 0.5;
       targetMouseY = event.clientY / window.innerHeight - 0.5;
+      dirty = true;
+      start();
     };
     const onMouseLeave = () => {
       targetMouseX = 0;
       targetMouseY = 0;
+      dirty = true;
+      start();
     };
 
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("mousemove", onMouseMove, { passive: true });
-    window.addEventListener("mouseleave", onMouseLeave);
+    window.addEventListener("mouseleave", onMouseLeave, { passive: true });
 
-    function animateParallaxLoop() {
-      parallaxFrame = 0;
-      if (reducedMotion || window.innerWidth < 768) return;
+    const shouldRun = () =>
+      !reducedMotion && window.innerWidth >= 768 && inView && visible;
 
-      mouseX += (targetMouseX - mouseX) * 0.08;
-      mouseY += (targetMouseY - mouseY) * 0.08;
-      if (scrollY < window.innerHeight * 1.15) {
+    function frame() {
+      raf = 0;
+      if (!shouldRun()) return;
+
+      const dx = targetMouseX - mouseX;
+      const dy = targetMouseY - mouseY;
+      if (!dirty && Math.abs(dx) < 0.001 && Math.abs(dy) < 0.001) {
+        return; // idle
+      }
+
+      mouseX += dx * 0.08;
+      mouseY += dy * 0.08;
+      const heroH = window.innerHeight * 1.15;
+      if (scrollY < heroH) {
         const sy = scrollY * 0.22;
         if (heroTitle) {
           heroTitle.style.transform = `translate3d(${mouseX * -28}px, calc(-50% + ${mouseY * -16 + sy * 0.7}px), 0)`;
@@ -54,23 +73,50 @@ export function useHeroParallax() {
           heroBg.style.transform = `translate3d(${mouseX * -12}px, ${mouseY * -12 + sy * 0.4}px, 0)`;
         }
       }
-      parallaxFrame = requestAnimationFrame(animateParallaxLoop);
+      dirty = false;
+      raf = requestAnimationFrame(frame);
     }
 
-    function startParallaxLoop() {
-      if (!reducedMotion && window.innerWidth >= 768 && !parallaxFrame) {
-        parallaxFrame = requestAnimationFrame(animateParallaxLoop);
+    function start() {
+      if (!raf && shouldRun()) raf = requestAnimationFrame(frame);
+    }
+
+    function stop() {
+      if (raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
       }
     }
-    window.addEventListener("resize", startParallaxLoop, { passive: true });
-    startParallaxLoop();
+
+    const onVisibility = () => {
+      visible = !document.hidden;
+      if (visible) start();
+      else stop();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+
+    let io: IntersectionObserver | null = null;
+    if (home && "IntersectionObserver" in window) {
+      io = new IntersectionObserver(
+        (entries) => {
+          inView = entries.length > 0 && entries[0].isIntersecting;
+          if (inView) start();
+          else stop();
+        },
+        { threshold: 0.01 },
+      );
+      io.observe(home);
+    }
+
+    start();
 
     return () => {
-      if (parallaxFrame) cancelAnimationFrame(parallaxFrame);
+      stop();
+      io?.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("mouseleave", onMouseLeave);
-      window.removeEventListener("resize", startParallaxLoop);
+      document.removeEventListener("visibilitychange", onVisibility);
       [heroTitle, heroPortrait, heroBg].forEach((el) => {
         if (el) el.style.transform = "";
       });

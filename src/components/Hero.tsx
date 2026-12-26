@@ -51,9 +51,9 @@ export default function Hero() {
     const mount = () => setMount3d(true);
 
     if (typeof w.requestIdleCallback === "function") {
-      idleId = w.requestIdleCallback(mount, { timeout: 1200 });
+      idleId = w.requestIdleCallback(mount, { timeout: 1500 });
     } else {
-      timerId = setTimeout(mount, 450);
+      timerId = setTimeout(mount, 1500);
     }
 
     return () => {
