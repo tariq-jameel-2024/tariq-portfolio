@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Menu, Moon, Search, Sun } from "lucide-react";
+import { Menu, Moon, Search, Sun, X } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/navigation";
 
 const SearchModal = dynamic(() => import("@/components/SearchModal"), {
@@ -141,8 +141,7 @@ export default function Navbar() {
       >
         <Link
           href={logoHref}
-          className="flex items-center shrink-0 whitespace-nowrap group"
-          style={{ gap: "10px" }}
+          className="flex items-center shrink-0 whitespace-nowrap group gap-[8px] sm:gap-[10px]"
         >
           <span
             className="shrink-0 rounded-full border border-theme overflow-hidden bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300 w-[28px] h-[28px] min-w-[28px] sm:w-[32px] sm:h-[32px] sm:min-w-[32px]"
@@ -159,10 +158,7 @@ export default function Navbar() {
               style={{ objectFit: "cover", borderRadius: "9999px" }}
             />
           </span>
-          <span
-            className="font-display font-extrabold whitespace-nowrap text-main"
-            style={{ fontSize: "14px", letterSpacing: "1.5px" }}
-          >
+          <span className="font-display font-extrabold whitespace-nowrap text-main text-[12px] tracking-[0.8px] sm:text-[14px] sm:tracking-[1.5px]">
             TARIQ JAMEEL<span className="text-lime-400">.</span>
           </span>
         </Link>
@@ -183,7 +179,7 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="flex items-center gap-2 sm:gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
           <button
             type="button"
             aria-label="Open site search (Ctrl+K)"
@@ -210,7 +206,8 @@ export default function Navbar() {
               setMobileMenu(false);
               setSearchOpen(true);
             }}
-            className="md:hidden w-9 h-9 rounded-full border border-theme flex items-center justify-center text-sub hover:text-main hover:border-lime-400/60 transition-colors"
+            className="md:hidden w-[36px] h-[36px] rounded-full border border-theme flex items-center justify-center shrink-0 text-sub hover:text-main hover:border-lime-400/60 transition-colors"
+            style={{ width: "36px", height: "36px", minWidth: "36px", minHeight: "36px", borderRadius: "9999px", padding: 0 }}
           >
             <Search className="w-4 h-4" aria-hidden="true" />
           </button>
@@ -219,7 +216,8 @@ export default function Navbar() {
             type="button"
             aria-label="Toggle dark and light theme"
             onClick={toggleTheme}
-            className="w-9 h-9 rounded-full border border-theme flex items-center justify-center text-sub hover:text-main hover:border-lime-400/60 transition-all hover:rotate-12"
+            className="w-[36px] h-[36px] rounded-full border border-theme flex items-center justify-center shrink-0 text-sub hover:text-main hover:border-lime-400/60 transition-all hover:rotate-12"
+            style={{ width: "36px", height: "36px", minWidth: "36px", minHeight: "36px", borderRadius: "9999px", padding: 0 }}
           >
             <Sun
               id="themeIconSun"
@@ -236,9 +234,10 @@ export default function Navbar() {
             aria-label="Toggle navigation menu"
             aria-expanded={mobileOpen}
             onClick={() => setMobileMenu(!mobileOpen)}
-            className="md:hidden w-9 h-9 rounded-full border border-theme flex items-center justify-center text-main"
+            className="md:hidden w-[36px] h-[36px] rounded-full border border-theme flex items-center justify-center shrink-0 text-main"
+            style={{ width: "36px", height: "36px", minWidth: "36px", minHeight: "36px", borderRadius: "9999px", padding: 0 }}
           >
-            <Menu className="w-4 h-4" />
+            {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>
         </div>
       </div>

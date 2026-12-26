@@ -1084,8 +1084,10 @@ html.light-theme .footer-wordmark {
   }
 
   #themeToggle {
-    width: 44px;
-    height: 44px;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
   }
 
   #navbar nav a {
