@@ -2,22 +2,19 @@
 
 import { useEffect } from "react";
 
-// Port of the hero particle canvas fallback from js/animations.js. It only
-// starts when the WebGL scene did not take over the hero canvas.
-
-export function useHeroParticles() {
+// Lightweight 2D particle fallback for the hero. Runs only when explicitly
+// enabled (mobile/reduced-motion) so desktop can defer to the WebGL scene.
+export function useHeroParticles(enabled: boolean) {
   useEffect(() => {
+    if (!enabled) return;
+
     const heroCanvas = document.getElementById(
       "heroParticlesCanvas",
     ) as HTMLCanvasElement | null;
     const reducedMotion =
       window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
 
-    if (
-      !heroCanvas ||
-      heroCanvas.dataset.webglReady === "true" ||
-      reducedMotion
-    ) {
+    if (!heroCanvas || heroCanvas.dataset.webglReady === "true") {
       return;
     }
 
@@ -26,8 +23,8 @@ export function useHeroParticles() {
 
     let hw = 0;
     let hh = 0;
-    const particleCount =
-      window.innerWidth <= 414 ? 14 : window.innerWidth <= 768 ? 22 : 34;
+    // Keep this intentionally light (especially on mobile CPUs).
+    const particleCount = window.innerWidth <= 414 ? 10 : 16;
     const particles = Array.from({ length: particleCount }, () => ({
       x: Math.random(),
       y: Math.random(),
@@ -52,6 +49,8 @@ export function useHeroParticles() {
     function drawHeroParticles() {
       heroFrame = 0;
       if (!heroInView || !heroVisible) return;
+      // If WebGL took over after mount, stop.
+      if (heroCanvas!.dataset.webglReady === "true") return;
       hctx!.clearRect(0, 0, hw, hh);
       for (const p of particles) {
         p.x = (p.x + p.vx + 1) % 1;
@@ -94,7 +93,7 @@ export function useHeroParticles() {
         { threshold: 0.01 },
       );
       heroObserver.observe(heroCanvas);
-    } else {
+    } else if (!reducedMotion) {
       startHeroParticles();
     }
 
@@ -105,5 +104,5 @@ export function useHeroParticles() {
       document.removeEventListener("visibilitychange", onHeroVisibilityChange);
       hctx.clearRect(0, 0, hw, hh);
     };
-  }, []);
+  }, [enabled]);
 }

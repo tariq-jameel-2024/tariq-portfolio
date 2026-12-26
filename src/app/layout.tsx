@@ -3,7 +3,7 @@ import { Inter, Space_Grotesk, Syne } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AiAssistant from "@/components/AiAssistant";
+import AiAssistantDeferred from "@/components/AiAssistantDeferred";
 import SiteEffects from "@/components/SiteEffects";
 import { SITE_URL } from "@/lib/site";
 
@@ -165,7 +165,7 @@ export default function RootLayout({
         {/* Ambient Mouse Spotlight */}
         <div id="cursorGlow" aria-hidden="true" />
         <Navbar />
-        <AiAssistant />
+        <AiAssistantDeferred />
         {children}
         <Footer />
         {/* Toast */}

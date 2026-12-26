@@ -158,23 +158,28 @@ html.light-theme .mobile-nav-link.active::after {
   bottom: 0;
   left: 0;
   height: 3px;
-  width: 0%;
+  width: 100%;
   z-index: 60;
   background: linear-gradient(90deg, #dc2626, #ef4444, #f87171);
   box-shadow: 0 0 12px rgba(239, 68, 68, 0.78);
-  transition: width 0.08s linear;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.08s linear;
   pointer-events: none;
+  will-change: transform;
 }
 
 /* ================= 2. AMBIENT MOUSE SPOTLIGHT ================= */
 #cursorGlow {
   position: fixed;
+  left: 0;
+  top: 0;
   width: 420px;
   height: 420px;
   border-radius: 9999px;
   pointer-events: none;
   z-index: 1;
-  transform: translate(-50%, -50%);
+  transform: translate3d(-50%, -50%, 0);
   background: radial-gradient(
     circle,
     rgba(163, 230, 53, 0.08) 0%,
@@ -183,6 +188,7 @@ html.light-theme .mobile-nav-link.active::after {
   );
   opacity: 0;
   transition: opacity 0.4s ease;
+  will-change: transform, opacity;
 }
 html.light-theme #cursorGlow {
   background: radial-gradient(
@@ -192,54 +198,8 @@ html.light-theme #cursorGlow {
   );
 }
 
-/* ================= 3. CINEMATIC HERO ENTRANCE (00:00-00:03) ================= */
-@keyframes preloaderCurtain {
-  0% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  70% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    pointer-events: none;
-    visibility: hidden;
-  }
-}
-@keyframes preloaderRing {
-  0% {
-    transform: translate(-50%, -50%) scale(0.3);
-    opacity: 0;
-  }
-  50% {
-    opacity: 1;
-  }
-  100% {
-    transform: translate(-50%, -50%) scale(1.4);
-    opacity: 0;
-  }
-}
-#introLoader {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background: #050505;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  animation: preloaderCurtain 1.15s cubic-bezier(0.77, 0, 0.175, 1) forwards;
-}
-#introLoader .loader-ring {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 180px;
-  height: 180px;
-  border-radius: 9999px;
-  border: 1px solid rgba(163, 230, 53, 0.45);
-  animation: preloaderRing 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
+/* ================= 3. HERO ENTRANCE (non-blocking for LCP) ================= */
+/* Hero content renders immediately; subtle motion only (no opacity delay). */
 
 /* Metallic white-silver giant hero typography with animated sheen */
 .metallic-text {
@@ -394,40 +354,36 @@ html.light-theme .footer-wordmark {
 
 @keyframes heroTitleIn {
   0% {
-    opacity: 0;
-    transform: translateY(-50%) scale(0.84);
-    letter-spacing: 0.12em;
-    filter: blur(10px);
+    opacity: 1;
+    transform: translateY(-50%) scale(0.96);
+    filter: blur(2px);
   }
   100% {
     opacity: 1;
     transform: translateY(-50%) scale(1);
-    letter-spacing: -0.04em;
     filter: blur(0);
   }
 }
 .hero-title-anim {
   opacity: 1;
   transform: translateY(-50%) scale(1);
-  animation: heroTitleIn 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.45s backwards;
+  animation: heroTitleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @keyframes heroPortraitIn {
   0% {
-    opacity: 0;
-    transform: translateY(64px) scale(0.95);
-    filter: blur(6px);
+    opacity: 1;
+    transform: translateY(18px) scale(0.985);
   }
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
-    filter: blur(0);
   }
 }
 .hero-portrait-anim {
   opacity: 1;
   transform: translateY(0) scale(1);
-  animation: heroPortraitIn 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.65s backwards;
+  animation: heroPortraitIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @keyframes portraitFloat {
@@ -445,8 +401,8 @@ html.light-theme .footer-wordmark {
 
 @keyframes heroMetaIn {
   0% {
-    opacity: 0;
-    transform: translateY(20px);
+    opacity: 1;
+    transform: translateY(10px);
   }
   100% {
     opacity: 1;
@@ -454,8 +410,8 @@ html.light-theme .footer-wordmark {
   }
 }
 .hero-meta-anim {
-  opacity: 0;
-  animation: heroMetaIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) 1.05s forwards;
+  opacity: 1;
+  animation: heroMetaIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .hero-role {
@@ -648,20 +604,21 @@ html.light-theme .scroll-line {
 .scroll-line::after {
   content: "";
   position: absolute;
-  top: -100%;
+  top: 0;
   left: 0;
   width: 100%;
   height: 55%;
   background: var(--accent-lime);
   box-shadow: 0 0 8px var(--accent-lime);
   animation: scrollPulse 1.85s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  will-change: transform;
 }
 @keyframes scrollPulse {
   0% {
-    top: -55%;
+    transform: translateY(-180%);
   }
   100% {
-    top: 120%;
+    transform: translateY(220%);
   }
 }
 
@@ -920,10 +877,13 @@ html.light-theme .scroll-line {
   left: 0;
   top: 0;
   width: 2px;
-  height: 0%;
+  height: 100%;
   background: linear-gradient(180deg, #a3e635, #22d3ee, #f97316);
   box-shadow: 0 0 10px rgba(163, 230, 53, 0.7);
-  transition: height 0.15s ease-out;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.15s ease-out;
+  will-change: transform;
 }
 
 /* Custom subtle scrollbar */

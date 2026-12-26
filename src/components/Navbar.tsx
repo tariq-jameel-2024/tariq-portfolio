@@ -1,11 +1,15 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, Moon, Search, Sun } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/navigation";
-import SearchModal from "@/components/SearchModal";
+
+const SearchModal = dynamic(() => import("@/components/SearchModal"), {
+  ssr: false,
+});
 
 type Theme = "dark" | "light";
 
@@ -228,7 +232,9 @@ export default function Navbar() {
         {/* Scroll Progress Line along the navbar bottom edge */}
         <div id="scrollProgressBar" />
       </header>
-      <SearchModal key={searchOpen ? "search-open" : "search-closed"} open={searchOpen} onClose={() => setSearchOpen(false)} />
+      {searchOpen && (
+        <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
+      )}
     </>
   );
 }

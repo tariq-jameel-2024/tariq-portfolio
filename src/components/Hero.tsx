@@ -1,35 +1,84 @@
 "use client";
 
+import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Download } from "lucide-react";
+import { useEffect, useState } from "react";
 import { useHeroParallax } from "@/components/hero/useHeroParallax";
-import { useHeroParticles } from "@/components/hero/useHeroParticles";
-import { useHeroScene } from "@/components/hero/useHeroScene";
+
+// Defer Three.js/WebGL so it doesn't block LCP or the main thread on mobile.
+const HeroSceneCanvas = dynamic(
+  () => import("@/components/hero/HeroSceneCanvas"),
+  { ssr: false },
+);
 
 export default function Hero() {
-  useHeroScene();
-  useHeroParticles();
+  const [mount3d, setMount3d] = useState(false);
+
   useHeroParallax();
+
+  useEffect(() => {
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    const mobile = window.innerWidth < 768;
+
+    // Small mobile viewports / reduced-motion devices: keep a lightweight
+    // static/CSS fallback (no WebGL, no continuous particle loop).
+    if (reducedMotion || mobile) {
+      // Optional tiny 2D fallback only when motion is allowed on mobile? No:
+      // reduced-motion means no animation; small mobile means no heavy loop.
+      if (!reducedMotion && mobile) {
+        // Keep CSS-only background on mobile to avoid CPU-heavy canvas loops.
+        // (No 2D loop mounted.)
+      }
+      return;
+    }
+
+    // Defer heavy Three.js until after initial paint/idle.
+    const w = window as Window & {
+      requestIdleCallback?: (
+        cb: () => void,
+        opts?: { timeout?: number },
+      ) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+
+    let idleId: number | undefined;
+    let timerId: ReturnType<typeof setTimeout> | undefined;
+
+    const mount = () => setMount3d(true);
+
+    if (typeof w.requestIdleCallback === "function") {
+      idleId = w.requestIdleCallback(mount, { timeout: 1200 });
+    } else {
+      timerId = setTimeout(mount, 450);
+    }
+
+    return () => {
+      if (idleId !== undefined && typeof w.cancelIdleCallback === "function") {
+        w.cancelIdleCallback(idleId);
+      }
+      if (timerId !== undefined) clearTimeout(timerId);
+    };
+  }, []);
 
   return (
     <>
-      {/* Short Cinematic Intro Loader (matching video 00:00-00:01) */}
-      <div id="introLoader" aria-hidden="true">
-        <div className="loader-ring" />
-        <span className="font-display font-extrabold tracking-[0.12em] sm:tracking-[0.18em] text-xl sm:text-3xl whitespace-nowrap text-white">
-          TARIQ JAMEEL<span className="text-lime-400">.</span>
-        </span>
-      </div>
-
       {/* ================= 1. HERO SECTION (100vh) ================= */}
         <section
           id="home"
           className="relative min-h-screen flex flex-col justify-end overflow-hidden pt-16 surface-bg"
         >
-          {/* Real Three.js WebGL Hero Scene */}
-          <canvas id="hero3dCanvas" aria-hidden="true" />
+          {/* Real Three.js WebGL Hero Scene (deferred; desktop only) */}
+          {mount3d ? (
+            <HeroSceneCanvas />
+          ) : (
+            <canvas id="hero3dCanvas" aria-hidden="true" />
+          )}
 
-          {/* Live Orbital Particle Canvas */}
+          {/* Live Orbital Particle Canvas (2D fallback; used only when WebGL not active) */}
           <canvas
             id="heroParticlesCanvas"
             className="absolute inset-0 w-full h-full pointer-events-none z-[2]"
@@ -71,12 +120,15 @@ export default function Hero() {
               className="hero-portrait-anim relative z-20 mt-4 sm:mt-6 flex justify-center pointer-events-none"
             >
               <div className="portrait-float">
-                <img
+                <Image
                   src="/assets/images/profile.webp"
                   width={498}
                   height={680}
+                  priority
+                  fetchPriority="high"
                   loading="eager"
                   decoding="async"
+                  sizes="(max-width: 768px) 280px, 420px"
                   alt="Tariq Jameel — Software Developer"
                   className="h-[48vh] sm:h-[60vh] lg:h-[70vh] max-h-[640px] w-auto object-contain select-none drop-shadow-[0_24px_45px_rgba(0,0,0,0.88)]"
                 />
@@ -367,8 +419,6 @@ export default function Hero() {
             </div>
           </div>
         </section>
-
-
     </>
   );
 }

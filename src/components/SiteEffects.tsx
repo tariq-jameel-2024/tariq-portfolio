@@ -30,7 +30,8 @@ export default function SiteEffects() {
       const docHeight =
         document.documentElement.scrollHeight - window.innerHeight;
       if (docHeight > 0 && progressBar) {
-        progressBar.style.width = `${Math.min(100, Math.max(0, (scrollY / docHeight) * 100))}%`;
+        const pct = Math.min(100, Math.max(0, (scrollY / docHeight) * 100));
+        progressBar.style.transform = `scaleX(${pct / 100})`;
       }
       if (timelineContainer && timelineRailFill) {
         const rect = timelineContainer.getBoundingClientRect();
@@ -39,13 +40,14 @@ export default function SiteEffects() {
           100,
           Math.max(0, ((vh * 0.72 - rect.top) / rect.height) * 100),
         );
-        timelineRailFill.style.height = `${pct}%`;
+        timelineRailFill.style.transform = `scaleY(${pct / 100})`;
       }
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     cleanups.push(() => {
       window.removeEventListener("scroll", onScroll);
-      if (progressBar) progressBar.style.width = "0%";
+      if (progressBar) progressBar.style.transform = "scaleX(0)";
+      if (timelineRailFill) timelineRailFill.style.transform = "scaleY(0)";
     });
 
     // ---------------------------------------------------------------
@@ -55,8 +57,7 @@ export default function SiteEffects() {
     const onMouseMove = (event: MouseEvent) => {
       if (cursorGlow && window.innerWidth >= 768) {
         cursorGlow.style.opacity = "1";
-        cursorGlow.style.left = `${event.clientX}px`;
-        cursorGlow.style.top = `${event.clientY}px`;
+        cursorGlow.style.transform = `translate3d(${event.clientX}px, ${event.clientY}px, 0) translate(-50%, -50%)`;
       }
     };
     const onMouseLeave = () => {
