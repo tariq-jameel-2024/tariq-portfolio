@@ -69,7 +69,7 @@ export default function Hero() {
       {/* ================= 1. HERO SECTION (100vh) ================= */}
         <section
           id="home"
-          className="relative min-h-screen flex flex-col justify-end overflow-hidden pt-16 surface-bg"
+          className="relative min-h-screen flex flex-col justify-end overflow-hidden pt-[88px] surface-bg"
         >
           {/* Real Three.js WebGL Hero Scene (deferred; desktop only) */}
           {mount3d ? (

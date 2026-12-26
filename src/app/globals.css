@@ -886,6 +886,42 @@ html.light-theme .scroll-line {
   will-change: transform;
 }
 
+/* TJ AI launcher: explicit px sizing/position (mobile-first). */
+.tj-ai-launcher {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  width: 46px;
+  height: 46px;
+  z-index: 50;
+  border-radius: 9999px;
+  padding: 0;
+}
+@media (min-width: 640px) {
+  .tj-ai-launcher {
+    width: auto;
+    height: 44px;
+    padding: 0 16px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
+
+/* Publication card headline: crisp sans-serif metrics (mobile-first). */
+.pub-card-title {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+}
+@media (min-width: 768px) {
+  .pub-card-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
 /* Custom subtle scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

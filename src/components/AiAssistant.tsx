@@ -224,14 +224,14 @@ export default function AiAssistant() {
   return (
     <>
       <button
-        id="aiLauncher"
+        id="tj-ai-launcher"
         ref={launcherRef}
         type="button"
         aria-label="Open TJ AI Assistant"
         aria-expanded={open}
         aria-controls="aiDrawer"
         onClick={() => setDrawer(!openRef.current, launcherRef.current)}
-        className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex w-11 h-11 p-0 justify-center sm:w-auto sm:h-auto sm:px-4 sm:py-2.5 items-center gap-2.5 rounded-full bg-[#101812] border border-lime-400/60 text-lime-300 hover:border-lime-300 hover:scale-105 transition-all text-xs font-medium"
+        className="tj-ai-launcher fixed z-50 inline-flex items-center justify-center sm:justify-start gap-2.5 rounded-full bg-[#101812] border border-lime-400/60 text-lime-300 hover:border-lime-300 hover:scale-105 transition-all text-xs font-medium"
       >
         <span className="w-2.5 h-2.5 rounded-full bg-lime-400 animate-pulse" />
         <span className="hidden sm:inline">Ask TJ AI...</span>

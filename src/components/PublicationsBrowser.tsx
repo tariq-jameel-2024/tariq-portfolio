@@ -173,9 +173,13 @@ export default function PublicationsBrowser() {
                     href={post.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex h-full flex-col rounded-2xl surface-card overflow-hidden shadow-lg hover:border-lime-400/50 hover:shadow-2xl transition-all duration-300"
+                    className="group flex h-full flex-col surface-card overflow-hidden shadow-lg hover:border-lime-400/50 hover:shadow-2xl transition-all duration-300"
+                    style={{ borderRadius: "16px" }}
                   >
-                    <div className="relative aspect-video overflow-hidden bg-black/40">
+                    <div
+                      className="relative aspect-video overflow-hidden bg-black/40"
+                      style={{ borderRadius: "12px", marginBottom: "12px" }}
+                    >
                       <img
                         src={post.image}
                         width="960"
@@ -190,7 +194,7 @@ export default function PublicationsBrowser() {
                       </span>
                     </div>
 
-                    <div className="flex flex-1 flex-col p-5 sm:p-6">
+                    <div className="flex flex-1 flex-col p-4 md:p-5">
                       <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] tracking-[0.08em] text-sub">
                         <time
                           dateTime={post.publishedAt}
@@ -206,7 +210,7 @@ export default function PublicationsBrowser() {
                         </span>
                       </div>
 
-                      <h3 className="mt-3 font-display font-extrabold text-xl sm:text-2xl leading-snug tracking-tight text-main">
+                      <h3 className="mt-3 pub-card-title text-main">
                         {post.title}
                       </h3>
                       <p className="mt-3 text-sm text-sub leading-relaxed line-clamp-3">

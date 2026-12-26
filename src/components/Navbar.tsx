@@ -22,6 +22,7 @@ export default function Navbar() {
   const [mobileHidden, setMobileHidden] = useState(true);
   const [mobileAriaHidden, setMobileAriaHidden] = useState(true);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const openFrame = useRef<number | null>(null);
 
@@ -55,6 +56,14 @@ export default function Navbar() {
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  // Keep navbar always pinned; only toggle subtle border after scrollY > 12px.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   function applyTheme(mode: Theme) {
@@ -106,18 +115,39 @@ export default function Navbar() {
     <>
       <header
         id="navbar"
-        className="fixed top-0 inset-x-0 z-50 backdrop-blur-md border-b border-theme transition-all duration-300"
+        className="backdrop-blur-md transition-[background-color,border-color] duration-300"
         style={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          right: 0,
+          minHeight: "64px",
+          zIndex: 50,
+          transform: "translateY(0px)",
           backgroundColor:
-            "color-mix(in srgb, var(--bg-primary) 82%, transparent)",
+            theme === "light"
+              ? "rgba(255, 255, 255, 0.88)"
+              : "rgba(10, 10, 10, 0.88)",
+          borderBottom: scrolled
+            ? theme === "light"
+              ? "1px solid rgba(15, 23, 42, 0.12)"
+              : "1px solid rgba(255, 255, 255, 0.10)"
+            : "1px solid transparent",
         }}
       >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <div
+        className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4"
+        style={{ height: "64px" }}
+      >
         <Link
           href={logoHref}
-          className="flex items-center gap-2.5 shrink-0 whitespace-nowrap group"
+          className="flex items-center shrink-0 whitespace-nowrap group"
+          style={{ gap: "10px" }}
         >
-          <span className="w-8 h-8 shrink-0 rounded-full border border-theme overflow-hidden bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300">
+          <span
+            className="shrink-0 rounded-full border border-theme overflow-hidden bg-white/5 group-hover:border-lime-400 group-hover:rotate-12 transition-all duration-300 w-[28px] h-[28px] min-w-[28px] sm:w-[32px] sm:h-[32px] sm:min-w-[32px]"
+            style={{ borderRadius: "9999px" }}
+          >
             <img
               src="/images/tariq-avatar.webp"
               alt="Tariq Jameel"
@@ -126,9 +156,13 @@ export default function Navbar() {
               className="w-full h-full object-cover rounded-full"
               loading="eager"
               decoding="async"
+              style={{ objectFit: "cover", borderRadius: "9999px" }}
             />
           </span>
-          <span className="font-display font-extrabold tracking-tight text-xs sm:text-sm lg:text-base whitespace-nowrap text-main">
+          <span
+            className="font-display font-extrabold whitespace-nowrap text-main"
+            style={{ fontSize: "14px", letterSpacing: "1.5px" }}
+          >
             TARIQ JAMEEL<span className="text-lime-400">.</span>
           </span>
         </Link>

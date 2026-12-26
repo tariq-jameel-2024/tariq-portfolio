@@ -53,9 +53,13 @@ export default function HomePublications() {
                 href={post.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex h-full flex-col rounded-2xl surface-card overflow-hidden shadow-lg hover:border-lime-400/50 hover:shadow-2xl transition-all duration-300"
+                className="group flex h-full flex-col surface-card overflow-hidden shadow-lg hover:border-lime-400/50 hover:shadow-2xl transition-all duration-300"
+                style={{ borderRadius: "16px" }}
               >
-                <div className="relative aspect-video overflow-hidden bg-black/40">
+                <div
+                  className="relative aspect-video overflow-hidden bg-black/40"
+                  style={{ borderRadius: "12px", marginBottom: "12px" }}
+                >
                   <img
                     src={post.image}
                     width="960"
@@ -76,11 +80,11 @@ export default function HomePublications() {
                   </div>
                 </div>
 
-                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                <div className="flex flex-1 flex-col p-4 md:p-5">
                   <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">
                     xSypher Dispatch
                   </p>
-                  <h3 className="mt-3 font-display font-extrabold text-xl sm:text-2xl leading-snug tracking-tight text-main">
+                  <h3 className="mt-3 pub-card-title text-main">
                     {post.title}
                   </h3>
                   <p className="mt-3 text-sm text-sub leading-relaxed line-clamp-2">
