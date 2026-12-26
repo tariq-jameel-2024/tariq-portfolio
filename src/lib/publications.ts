@@ -32,6 +32,7 @@ export const XSYPHER_AVATAR =
 export const PUBLICATION_FILTERS = [
   { id: "all", label: "All" },
   { id: "ai-systems", label: "AI Systems" },
+  { id: "cybersecurity", label: "Cybersecurity" },
   { id: "cloud-infra", label: "Cloud & Infra" },
   { id: "hardware-systems", label: "Hardware & Systems" },
 ] as const;
