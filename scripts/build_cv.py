@@ -50,9 +50,9 @@ OUTPUT = (
     / "Tariq-Jameel-CV.pdf"
 )
 
-BODY_SIZE = 8.2
-BODY_LEADING = 9.8
-MARGIN = 0.5 * inch
+BODY_SIZE = 8.1
+BODY_LEADING = 9.5
+MARGIN = 0.47 * inch
 
 
 def _styles() -> dict[str, ParagraphStyle]:
@@ -84,12 +84,12 @@ def _styles() -> dict[str, ParagraphStyle]:
     s["section"] = ParagraphStyle(
         "section",
         fontName="Helvetica-Bold",
-        fontSize=9.5,
-        leading=11,
+        fontSize=9.3,
+        leading=10.6,
         textColor=INK_DEEP,
         charSpace=0.7,
-        spaceBefore=0.4,
-        spaceAfter=1.6,
+        spaceBefore=0.2,
+        spaceAfter=1.2,
     )
     s["skill"] = ParagraphStyle(
         "skill",
@@ -137,19 +137,19 @@ def _styles() -> dict[str, ParagraphStyle]:
     s["project"] = ParagraphStyle(
         "project",
         fontName="Helvetica-Bold",
-        fontSize=8.8,
-        leading=10.4,
+        fontSize=8.6,
+        leading=10.0,
         textColor=INK_DEEP,
-        spaceBefore=1.0,
-        spaceAfter=0.4,
+        spaceBefore=0.6,
+        spaceAfter=0.2,
     )
     s["stack"] = ParagraphStyle(
         "stack",
         fontName="Helvetica",
-        fontSize=7.7,
-        leading=9.2,
+        fontSize=7.5,
+        leading=8.8,
         textColor=MUTED,
-        spaceAfter=0.7,
+        spaceAfter=0.4,
     )
     s["edu_degree"] = ParagraphStyle(
         "edu_degree",
@@ -173,8 +173,8 @@ def _rule(width: float = 540, thickness: float = 0.5) -> HRFlowable:
         width=width,
         thickness=thickness,
         color=RULE,
-        spaceBefore=0.8,
-        spaceAfter=2.2,
+        spaceBefore=0.5,
+        spaceAfter=1.6,
         lineCap="square",
     )
 
@@ -263,7 +263,7 @@ def build() -> Path:
     )
     story.append(Paragraph(meta_row, st["meta"]))
     story.append(_rule(width=avail, thickness=0.75))
-    story.append(Spacer(1, 1.5))
+    story.append(Spacer(1, 1.0))
 
     # Core Technical Stack
     story += _section("Core Technical Stack", st)
@@ -306,7 +306,7 @@ def build() -> Path:
         story.append(Paragraph(org, st["org"]))
         for b in bullets:
             story.append(_bullet(b, st))
-        story.append(Spacer(1, 1.2))
+        story.append(Spacer(1, 0.8))
 
     experience(
         "Co-Founder &amp; Editor-in-Chief &mdash; xSypher",
@@ -359,8 +359,16 @@ def build() -> Path:
         story.append(Paragraph(f"{stack} &nbsp;&mdash;&nbsp; {links}", st["stack"]))
         for b in bullets:
             story.append(_bullet(b, st))
-        story.append(Spacer(1, 0.6))
+        story.append(Spacer(1, 0.2))
 
+    project(
+        "xSypher &mdash; Independent Technology &amp; Security Publication Platform",
+        "Next.js &middot; TypeScript &middot; PostgreSQL &middot; Docker &middot; PgBouncer &middot; Cloudflare R2 &middot; RSS/SEO",
+        '<a href="https://xsypher.com" color="#333333">xsypher.com</a>',
+        [
+            "Co-architected and engineered the full-stack newsroom and technical publishing platform (xsypher.com), optimizing self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and automating structured RSS/SEO delivery.",
+        ],
+    )
     project(
         "SyscallAegis Labs &mdash; Linux Kernel Telemetry &amp; Runtime Defense Suite",
         "Python &middot; Linux / eBPF &middot; Docker &middot; Seccomp &middot; GitHub Actions",
