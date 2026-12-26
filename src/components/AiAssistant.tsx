@@ -127,6 +127,21 @@ export default function AiAssistant() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Allow other UI (e.g. search modal) to open TJ AI and optionally ask a question.
+  useEffect(() => {
+    function onOpen(event: Event) {
+      const detail = (event as CustomEvent<{ query?: string }>).detail;
+      setDrawer(true);
+      const q = detail?.query?.trim();
+      if (q) {
+        window.setTimeout(() => handleAiQuery(q), 80);
+      }
+    }
+    window.addEventListener("tjai:open", onOpen as EventListener);
+    return () => window.removeEventListener("tjai:open", onOpen as EventListener);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // Escape to close + focus trap, matching the original behavior.
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -174,7 +189,7 @@ export default function AiAssistant() {
       { id: typingId, kind: "typing" },
     ]);
 
-    const delay = 250 + Math.floor(Math.random() * 101); // eslint-disable-line react-hooks/purity -- runs in event handlers, never during render
+    const delay = 250 + Math.floor(Math.random() * 101);
     const timer = setTimeout(() => {
       timersRef.current.delete(timer);
       setMessages((current) =>

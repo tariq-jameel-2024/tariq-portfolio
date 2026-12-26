@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Menu, Moon, Sun } from "lucide-react";
+import { Menu, Moon, Search, Sun } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/navigation";
+import SearchModal from "@/components/SearchModal";
 
 type Theme = "dark" | "light";
 
@@ -16,6 +17,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileHidden, setMobileHidden] = useState(true);
   const [mobileAriaHidden, setMobileAriaHidden] = useState(true);
+  const [searchOpen, setSearchOpen] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const openFrame = useRef<number | null>(null);
 
@@ -36,6 +38,19 @@ export default function Navbar() {
       if (closeTimer.current) clearTimeout(closeTimer.current);
       if (openFrame.current) cancelAnimationFrame(openFrame.current);
     };
+  }, []);
+
+  // Global Cmd/Ctrl+K shortcut to open the search palette.
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setMobileMenu(false);
+        setSearchOpen((prev) => !prev);
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
   function applyTheme(mode: Theme) {
@@ -84,14 +99,15 @@ export default function Navbar() {
   const logoHref = pathname === "/" ? "#home" : "/";
 
   return (
-    <header
-      id="navbar"
-      className="fixed top-0 inset-x-0 z-50 backdrop-blur-md border-b border-theme transition-all duration-300"
-      style={{
-        backgroundColor:
-          "color-mix(in srgb, var(--bg-primary) 82%, transparent)",
-      }}
-    >
+    <>
+      <header
+        id="navbar"
+        className="fixed top-0 inset-x-0 z-50 backdrop-blur-md border-b border-theme transition-all duration-300"
+        style={{
+          backgroundColor:
+            "color-mix(in srgb, var(--bg-primary) 82%, transparent)",
+        }}
+      >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
         <Link
           href={logoHref}
@@ -129,7 +145,37 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2 sm:gap-2.5">
+          <button
+            type="button"
+            aria-label="Open site search (Ctrl+K)"
+            aria-haspopup="dialog"
+            aria-expanded={searchOpen}
+            onClick={() => {
+              setMobileMenu(false);
+              setSearchOpen(true);
+            }}
+            className="hidden md:inline-flex items-center gap-2 h-9 px-2.5 lg:px-3 rounded-full border border-theme text-sub hover:text-main hover:border-lime-400/60 transition-colors"
+          >
+            <Search className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+            <span className="hidden lg:inline text-[11px] tracking-wide">Search...</span>
+            <kbd className="hidden lg:inline-flex ml-1 items-center rounded-md border border-theme bg-white/[0.03] px-1.5 py-0.5 font-mono text-[9px] leading-none text-sub">
+              ⌘K
+            </kbd>
+          </button>
+          <button
+            type="button"
+            aria-label="Open site search"
+            aria-haspopup="dialog"
+            aria-expanded={searchOpen}
+            onClick={() => {
+              setMobileMenu(false);
+              setSearchOpen(true);
+            }}
+            className="md:hidden w-9 h-9 rounded-full border border-theme flex items-center justify-center text-sub hover:text-main hover:border-lime-400/60 transition-colors"
+          >
+            <Search className="w-4 h-4" aria-hidden="true" />
+          </button>
           <button
             id="themeToggle"
             type="button"
@@ -179,8 +225,10 @@ export default function Navbar() {
           );
         })}
       </div>
-      {/* Scroll Progress Line along the navbar bottom edge */}
-      <div id="scrollProgressBar" />
-    </header>
+        {/* Scroll Progress Line along the navbar bottom edge */}
+        <div id="scrollProgressBar" />
+      </header>
+      <SearchModal key={searchOpen ? "search-open" : "search-closed"} open={searchOpen} onClose={() => setSearchOpen(false)} />
+    </>
   );
 }
