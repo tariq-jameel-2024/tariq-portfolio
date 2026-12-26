@@ -130,8 +130,8 @@ export default function Navbar() {
               : "rgba(10, 10, 10, 0.88)",
           borderBottom: scrolled
             ? theme === "light"
-              ? "1px solid rgba(15, 23, 42, 0.12)"
-              : "1px solid rgba(255, 255, 255, 0.10)"
+              ? "1px solid rgba(0, 0, 0, 0.08)"
+              : "1px solid rgba(255, 255, 255, 0.1)"
             : "1px solid transparent",
         }}
       >
