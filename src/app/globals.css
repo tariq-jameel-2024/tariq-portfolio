@@ -782,19 +782,8 @@ html.light-theme .scroll-line {
       0 10px 30px rgba(0, 0, 0, 0.55);
   }
 }
-#aiLauncher {
+#tj-ai-launcher {
   animation: aiPulseRing 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-}
-@media (max-width: 639px) {
-  #aiLauncher {
-    width: 44px;
-    height: 44px;
-    min-width: 44px;
-    padding: 0;
-    justify-content: center;
-    bottom: 16px;
-    right: 16px;
-  }
 }
 
 /* Smooth AI drawer entrance */
@@ -905,6 +894,42 @@ html.light-theme .scroll-line {
     bottom: 20px;
     right: 20px;
   }
+}
+
+/* Light mode: match the flat "View Case Studies" pill (no neon glow). */
+.light-theme #tj-ai-launcher {
+  background-color: #a3e635 !important;
+  border: 1px solid rgba(10, 10, 10, 0.12) !important;
+  color: #0a0a0a !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  animation: none !important;
+}
+.light-theme #tj-ai-launcher:hover {
+  background-color: #84cc16 !important;
+  border-color: rgba(10, 10, 10, 0.16) !important;
+  color: #0a0a0a !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+.light-theme #tj-ai-launcher .tj-ai-launcher-dot {
+  background-color: #15803d !important;
+  box-shadow: none !important;
+}
+.light-theme #tj-ai-launcher .tj-ai-launcher-icon {
+  color: #0a0a0a !important;
+}
+
+/* Light mode: crisp, legible AI drawer input (actual drawer id is #aiDrawer). */
+.light-theme #aiDrawer #aiInput {
+  background-color: #f4f4f5 !important;
+  color: #0a0a0a !important;
+  border: 1px solid rgba(0, 0, 0, 0.12) !important;
+}
+.light-theme #aiDrawer #aiInput::placeholder {
+  color: #71717a !important;
+}
+.light-theme #aiDrawer #aiInput:focus {
+  border-color: #84cc16 !important;
+  box-shadow: none !important;
 }
 
 /* Publication card headline: crisp sans-serif metrics (mobile-first). */
@@ -1020,14 +1045,6 @@ html.light-theme .text-lime-400 {
 }
 html.light-theme .text-lime-300 {
   color: #365314 !important;
-}
-html.light-theme #aiLauncher {
-  background-color: #f7fee7;
-  border-color: rgba(63, 98, 18, 0.45);
-  color: #3f6212;
-}
-html.light-theme #aiLauncher .bg-lime-400 {
-  background-color: #3f6212;
 }
 html.light-theme .footer-wordmark {
   font-size: clamp(1.45rem, 7vw, 94px);
@@ -1238,7 +1255,7 @@ html.light-theme .footer-wordmark {
     white-space: normal;
   }
 
-  #aiLauncher {
+  #tj-ai-launcher {
     bottom: calc(16px + env(safe-area-inset-bottom));
     right: calc(16px + env(safe-area-inset-right));
   }
