@@ -66,11 +66,11 @@ GitHub organization and architected{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>GitHub</span>{" "}
+<span>syscallaegis-labs Repo</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <a href="https://github.com/syscall-aegis" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Organization</span>{" "}
+<span>@syscall-aegis</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <Link href="/projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
@@ -162,7 +162,7 @@ Engineered a zero-dependency Python 3 recruitment portal
 </p>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
 <a href="https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Repository</span>{" "}
+<span>swynex-task04-recruitment-demo</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <Link href="/projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
@@ -193,11 +193,11 @@ Delivered modular Python 3 stdlib tools with dual Web UI
 </p>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
 <a href="https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Stock Tracker</span>{" "}
+<span>CodeAlpha_StockPortfolioTracker</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <a href="https://github.com/tariq-jameel-2024/CodeAlpha_BasicChatbot" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>Chatbot</span>{" "}
+<span>CodeAlpha_BasicChatbot</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 </div>{" "}

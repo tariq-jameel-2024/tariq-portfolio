@@ -401,7 +401,7 @@ RBAC (recruiter/viewer), SHA-256 checksum inputs, strict{" "}
 transitions — 6/6 automated{" "}
 <span className="text-main">unittest</span>{" "}checks.{" "}
 </span>{" "}
-<a href="https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">View repository</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">swynex-task04-recruitment-demo ↗</a>{" "}
 </span>{" "}
 </div>{" "}
 </div>{" "}
@@ -427,7 +427,7 @@ Stock Portfolio Tracker (18/18), rule-based chatbot
                     (16/16), and Hangman CLI — 34/34 automated{" "}
 <span className="text-main">unittest</span>{" "}checks total.{" "}
 </span>{" "}
-<a href="https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">View repositories</a>{" "}
+<a href="https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">CodeAlpha Repositories ↗</a>{" "}
 </span>{" "}
 </div>{" "}
 </div>{" "}

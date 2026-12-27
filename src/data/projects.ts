@@ -58,7 +58,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
         href: "https://syscall-aegis.github.io/syscallaegis-labs/",
       },
       {
-        label: "GitHub Repository",
+        label: "syscallaegis-labs Repo",
         href: "https://github.com/syscall-aegis/syscallaegis-labs",
       },
     ],
@@ -131,7 +131,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
     links: [
       { label: "Open Live Site", href: "https://lifecareacademy.vercel.app" },
       {
-        label: "View GitHub Repo",
+        label: "lifecareacademy Repo",
         href: "https://github.com/tariq-jameel-2024/lifecareacademy",
       },
     ],
@@ -149,15 +149,15 @@ export const projectDetails: Record<string, ProjectDetail> = {
     ],
     links: [
       {
-        label: "Swynex Recruitment Repo",
+        label: "swynex-task04-recruitment-demo Repo",
         href: "https://github.com/tariq-jameel-2024/swynex-task04-recruitment-demo",
       },
       {
-        label: "Stock Tracker Repo",
+        label: "CodeAlpha_StockPortfolioTracker",
         href: "https://github.com/tariq-jameel-2024/CodeAlpha_StockPortfolioTracker",
       },
       {
-        label: "Chatbot Repo",
+        label: "CodeAlpha_BasicChatbot",
         href: "https://github.com/tariq-jameel-2024/CodeAlpha_BasicChatbot",
       },
     ],

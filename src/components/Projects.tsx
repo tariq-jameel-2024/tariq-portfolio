@@ -149,11 +149,11 @@ Open-source Linux kernel telemetry and Python runtime defense suite
 </div>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-2">{" "}
 <a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-lime-400 text-black text-xs font-semibold hover:bg-lime-300 transition-colors">{" "}
-<span>Live Docs / Demo ↗</span>{" "}
+<span>Live Lab Docs</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <a href="https://github.com/syscall-aegis/syscallaegis-labs" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
-<span>GitHub</span>{" "}
+<span>syscallaegis-labs Repo</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 </div>{" "}
