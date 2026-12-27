@@ -100,7 +100,7 @@ Leading independent systems architecture, cloud
                     and the dark-theme publishing workflow for every issue.{" "}
 </p>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
-<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-rose-500/60 transition-colors">{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}
 <span>Visit xSypher ↗</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}

@@ -245,7 +245,7 @@ export default function Hero() {
                     alt="xSypher preview"
                     className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1.5 rounded-lg bg-[#09090b]/90 border border-rose-500/35 backdrop-blur-sm">
+                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1.5 rounded-lg bg-[#09090b]/90 border border-lime-400/35 backdrop-blur-sm">
                     <img
                       src="/assets/images/xsypher-logo.webp"
                       width={163}
@@ -259,7 +259,7 @@ export default function Hero() {
                 </div>
                 <div className="px-3.5 py-2.5 flex items-center justify-between text-[11px]">
                   <span className="font-medium text-main">xSypher</span>
-                  <span className="text-rose-400">Cybersecurity ↗</span>
+                  <span className="text-lime-400">Cybersecurity ↗</span>
                 </div>
               </a>
 
