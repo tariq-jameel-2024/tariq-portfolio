@@ -6,7 +6,7 @@ export default function Contact() {
     <main>
 {" "}
 {" "}
-<section id="contact" className="relative pt-32 sm:pt-36 pb-24 sm:pb-32 surface-secondary">{" "}
+<section id="contact" className="relative pt-28 pb-24 sm:pb-32 surface-secondary">{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 {" "}
 <div className="reveal mb-12 sm:mb-16 max-w-3xl">{" "}
@@ -54,8 +54,9 @@ Availability Status{" "}
 Available for Freelance & Engineering Roles{" "}
 </p>{" "}
 <p className="mt-1.5 text-xs text-sub leading-relaxed">{" "}
-Full-stack builds, 3D web experiences, Python automation,
-                    and security-focused work — remote or on-site in KP.{" "}
+Full-stack web platforms, Python backend automation, and AI &amp;
+                    Linux security systems — remote worldwide or on-site in
+                    KP.{" "}
 </p>{" "}
 </div>{" "}
 </div>{" "}

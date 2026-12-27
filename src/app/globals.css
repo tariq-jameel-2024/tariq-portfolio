@@ -231,11 +231,17 @@ html.light-theme .search-trigger-mobile:focus-visible {
   color: var(--text-primary);
   text-shadow: none;
 }
-#navbar .nav-link.active::after {
+html #navbar .nav-link.active::after {
   transform: scaleX(1);
+  background: #a3e635;
+  box-shadow: 0 0 10px rgba(163, 230, 53, 0.62);
 }
 html.light-theme #navbar .nav-link.active {
   color: var(--text-primary);
+}
+html.light-theme #navbar .nav-link.active::after {
+  background: #15803d;
+  box-shadow: 0 0 9px rgba(21, 128, 61, 0.42);
 }
 .mobile-nav-link.active {
   color: var(--text-primary);
@@ -248,11 +254,12 @@ html.light-theme #navbar .nav-link.active {
   height: 2px;
   margin-top: 4px;
   border-radius: 9999px;
-  background: #ef4444;
-  box-shadow: 0 0 8px rgba(239, 68, 68, 0.55);
+  background: #a3e635;
+  box-shadow: 0 0 8px rgba(163, 230, 53, 0.55);
 }
 html.light-theme .mobile-nav-link.active::after {
-  background: #dc2626;
+  background: #15803d;
+  box-shadow: 0 0 8px rgba(21, 128, 61, 0.45);
 }
 
 /* ================= 2. TOP SCROLL PROGRESS BAR ================= */

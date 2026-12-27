@@ -205,16 +205,23 @@ export default function ContactForm() {
         <select
           id="contactProject"
           ref={projectRef}
-          defaultValue="Full-Stack Web App"
+          defaultValue="Full-Stack Web Application"
           className="w-full px-4 py-3 rounded-xl bg-[#0e0e11] border border-theme text-sm text-main focus:outline-none focus:border-lime-400 transition-colors"
         >
-          <option value="Full-Stack Web App">Full-Stack Web App</option>
-          <option value="3D / Animated Portfolio">3D / Animated Portfolio</option>
-          <option value="Python Backend / Automation">
-            Python Backend / Automation
+          <option value="Full-Stack Web Application">
+            Full-Stack Web Application
           </option>
-          <option value="Internship / Collaboration">
-            Internship / Collaboration
+          <option value="AI Systems & Security Hardening">
+            AI Systems &amp; Security Hardening
+          </option>
+          <option value="Python Backend & Automation">
+            Python Backend &amp; Automation
+          </option>
+          <option value="Engineering Role / Technical Consulting">
+            Engineering Role / Technical Consulting
+          </option>
+          <option value="xSypher Editorial / Partnership">
+            xSypher Editorial / Partnership
           </option>
         </select>
       </div>
