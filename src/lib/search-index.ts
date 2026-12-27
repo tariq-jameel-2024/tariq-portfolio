@@ -27,11 +27,11 @@ const STATIC_ITEMS: SearchItem[] = [
     id: "about-bio",
     title: "About Tariq Jameel",
     description:
-      "Computer Engineer, full-stack developer, and defensive security builder based in Peshawar, Pakistan.",
+      "Computer Engineer specializing in Full-Stack Product Engineering and Linux & AI Systems Security — based in Peshawar, Pakistan.",
     href: "/about",
     category: "About",
     keywords:
-      "about bio tariq jameel profile computer engineer peshawar pakistan full-stack developer defensive security",
+      "about bio tariq jameel profile computer engineer peshawar pakistan full-stack product engineering linux ai systems security defensive security xsypher syscallaegis",
   },
   {
     id: "about-education",

@@ -1,6 +1,6 @@
-# Tariq Jameel — Personal Developer Portfolio
+# Tariq Jameel — Portfolio
 
-A dark-theme developer portfolio for **Tariq Jameel**, migrated from a
+A dark-theme portfolio for **Tariq Jameel** (Computer Engineer — Full-Stack Product Engineering & Linux/AI Systems Security), migrated from a
 multi-page static site to **Next.js (App Router) + TypeScript + Tailwind CSS**
 with 1:1 visual, layout, animation and functional parity.
 

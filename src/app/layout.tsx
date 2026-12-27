@@ -30,9 +30,9 @@ const syne = Syne({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
+  title: "Tariq Jameel — Computer Engineer | Full-Stack & Linux/AI Systems Security",
   description:
-    "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher, building React, Next.js, FastAPI, Python host telemetry, and Three.js experiences.",
+    "Tariq Jameel is a Computer Engineer specializing in Full-Stack Product Engineering and Linux & AI Systems Security — founder of SyscallAegis Labs and Co-Founder & Editor-in-Chief at xSypher, building React, Next.js, FastAPI, Python host telemetry, and Three.js experiences.",
   authors: [{ name: "Tariq Jameel" }],
   creator: "Tariq Jameel",
   alternates: {
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
+    title: "Tariq Jameel — Computer Engineer | Full-Stack & Linux/AI Systems Security",
     description:
-      "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher.",
+      "Tariq Jameel is a Computer Engineer specializing in Full-Stack Product Engineering and Linux & AI Systems Security — founder of SyscallAegis Labs and Co-Founder & Editor-in-Chief at xSypher.",
     siteName: "Tariq Jameel",
     url: SITE_URL,
     images: [
@@ -76,9 +76,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tariq Jameel — Full-Stack Product & Linux/Python Security Engineer",
+    title: "Tariq Jameel — Computer Engineer | Full-Stack & Linux/AI Systems Security",
     description:
-      "Tariq Jameel is a Computer Engineer with dual expertise in Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity — founder of SyscallAegis Labs and Co-Founder of xSypher.",
+      "Tariq Jameel is a Computer Engineer specializing in Full-Stack Product Engineering and Linux & AI Systems Security — founder of SyscallAegis Labs and Co-Founder & Editor-in-Chief at xSypher.",
     images: ["/assets/images/project-lifecare.jpg"],
   },
 };
@@ -92,7 +92,7 @@ const structuredData = {
       "@id": `${SITE_URL}/#person`,
       name: "Tariq Jameel",
       url: SITE_URL,
-      jobTitle: "Computer Engineer — Full-Stack Product & Linux/Python Security",
+      jobTitle: "Computer Engineer",
       email: "mailto:tariqjameel@xsypher.com",
       sameAs: [
         "https://github.com/tariq-jameel-2024",

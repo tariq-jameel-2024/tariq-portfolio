@@ -17,12 +17,20 @@ Profile{" "}
 About{" "}
 </h1>{" "}
 <p className="reveal mt-5 max-w-2xl text-sm sm:text-[15px] leading-relaxed text-sub">{" "}
-Computer Engineer (CECOS University, Peshawar — Expected
-            Graduation 2028), Co-Founder & Editor-in-Chief at xSypher, and
-            builder across Full-Stack Product Engineering + Linux/Python
-            Defensive Cybersecurity — production web systems, zero-dependency
-            Python tooling, SyscallAegis Labs runtime telemetry, and 3D
-            interactive experiences.{" "}
+Computer Engineer (CECOS University, Peshawar — Expected Graduation
+            2028), Co-Founder &amp; Editor-in-Chief at{" "}
+            <a
+              href="https://xsypher.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400"
+            >
+              xSypher
+            </a>
+            , specializing in Full-Stack Product Engineering and Linux &amp; AI
+            Systems Security — production web systems, zero-dependency Python
+            tooling, SyscallAegis Labs runtime telemetry, and 3D interactive
+            experiences.{" "}
 </p>{" "}
 </div>{" "}
 </section>{" "}
@@ -43,7 +51,8 @@ Tariq Jameel • BS Computer Engineering{" "}
 <p className="text-base sm:text-lg text-main font-normal leading-relaxed">{" "}
 Hey, I&apos;m{" "}
 <strong className="font-semibold text-main">Tariq Jameel</strong>, a
-                Computer Engineer and full-stack software developer who loves
+                Computer Engineer specializing in Full-Stack Product Engineering and
+                Linux &amp; AI Systems Security who loves
                 turning complex ideas into fast, interactive digital
                 experiences.{" "}
 </p>{" "}

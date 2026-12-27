@@ -9,9 +9,9 @@ import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 import RichText from "@/components/RichText";
 
 const INITIAL_WELCOME =
-  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — dual expertise in <strong>Full-Stack Product Engineering</strong> + <strong>Linux/Python Defensive Cybersecurity</strong>, flagship projects (SyscallAegis Labs, xSypher, Venture Pakistan, Gymnova, LifeCare Academy, Zero-Dependency Python Suite), his Co-Founder & Editor-in-Chief publications at xSypher, internships, tech stack, or how to hire him.";
+  "Salam! I'm <strong>TJ AI</strong>. Ask me anything about Tariq Jameel — a <strong>Computer Engineer</strong> specializing in <strong>Full-Stack Product Engineering</strong> and <strong>Linux & AI Systems Security</strong>, <strong>Co-Founder & Editor-in-Chief at xSypher</strong> (<a href=\"https://xsypher.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-lime-400 underline underline-offset-2\">xsypher.com</a>) and <strong>Creator of SyscallAegis Labs</strong>. Ask about projects, publications, internships, tech stack, or how to hire him.";
 const CLEARED_WELCOME =
-  "Salam! I'm TJ AI. Ask about Tariq Jameel's Full-Stack Product Engineering and Linux/Python Defensive Cybersecurity work, flagship projects including SyscallAegis Labs, his xSypher publications as Co-Founder & Editor-in-Chief, internships, skills, education, or contact links.";
+  "Salam! I'm TJ AI. Ask about Tariq Jameel — Computer Engineer specializing in Full-Stack Product Engineering and Linux & AI Systems Security, Co-Founder & Editor-in-Chief at xSypher (xsypher.com), and Creator of SyscallAegis Labs.";
 
 const QUICK_PROMPTS = [
   { label: "About Tariq", question: "Tell me about Tariq" },
@@ -254,7 +254,7 @@ export default function AiAssistant() {
             <div>
               <p className="text-xs font-semibold text-main">TJ AI Assistant</p>
               <p className="text-[10px] text-sub">
-                Full-Stack Product + Linux/Python Security
+                Computer Engineer · Full-Stack &amp; Linux/AI Systems Security
               </p>
             </div>
           </div>

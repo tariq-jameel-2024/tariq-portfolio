@@ -129,7 +129,7 @@ export default function Hero() {
                   loading="eager"
                   decoding="async"
                   sizes="(max-width: 768px) 280px, 420px"
-                  alt="Tariq Jameel — Software Developer"
+                  alt="Tariq Jameel — Computer Engineer"
                   className="h-[48vh] sm:h-[60vh] lg:h-[70vh] max-h-[640px] w-auto object-contain select-none drop-shadow-[0_24px_45px_rgba(0,0,0,0.88)]"
                 />
               </div>
@@ -140,11 +140,19 @@ export default function Hero() {
           <div className="hero-meta-anim relative z-30 w-full max-w-7xl mx-auto px-5 sm:px-8 pb-24 sm:pb-16 pt-2 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6">
             <div>
               <p className="font-grotesk font-semibold text-xl sm:text-2xl lg:text-3xl tracking-tight text-main">
-                Software Developer
+                Computer Engineer
               </p>
               <p className="hero-role">
-                Full-Stack Product Engineering + Linux/Python Defensive
-                Cybersecurity · Co-Founder at xSypher
+                Full-Stack Product Engineering · Linux &amp; AI Systems Security
+                · Co-Founder &amp; Editor-in-Chief at{" "}
+                <a
+                  href="https://xsypher.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-main hover:decoration-lime-400/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400/70 rounded-sm"
+                >
+                  xSypher
+                </a>
               </p>
               <div className="hero-badge">
                 <span className="hero-badge-dot animate-pulse" />

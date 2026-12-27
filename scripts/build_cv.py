@@ -231,9 +231,9 @@ def build() -> Path:
         rightMargin=MARGIN,
         topMargin=MARGIN,
         bottomMargin=MARGIN,
-        title="Tariq Jameel — Computer Systems Engineer | Full-Stack Developer & AI/Security Researcher",
+        title="Tariq Jameel — Computer Engineer | Full-Stack Product Engineering & Linux/AI Systems Security",
         author="Tariq Jameel",
-        subject="Resume — Full-Stack Development, AI, and Security Research",
+        subject="Resume — Computer Engineer, Full-Stack Product Engineering, Linux & AI Systems Security",
     )
 
     avail = LETTER[0] - 2 * MARGIN
@@ -243,7 +243,7 @@ def build() -> Path:
     story.append(Paragraph("TARIQ JAMEEL", st["name"]))
     story.append(
         Paragraph(
-            "Computer Systems Engineer | Full-Stack Developer &amp; AI/Security Researcher",
+            "Computer Engineer | Full-Stack Product Engineering &amp; Linux/AI Systems Security",
             st["title"],
         )
     )
