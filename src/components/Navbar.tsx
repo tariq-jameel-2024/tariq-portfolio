@@ -189,13 +189,16 @@ export default function Navbar() {
               setMobileMenu(false);
               setSearchOpen(true);
             }}
-            className="hidden md:inline-flex items-center gap-2 h-9 px-2.5 lg:px-3 rounded-full border border-theme text-sub hover:text-main hover:border-lime-400/60 transition-colors"
+            className="search-trigger-desktop"
           >
-            <Search className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-            <span className="hidden lg:inline text-[11px] tracking-wide">Search...</span>
-            <kbd className="hidden lg:inline-flex ml-1 items-center rounded-md border border-theme bg-white/[0.03] px-1.5 py-0.5 font-mono text-[9px] leading-none text-sub">
-              ⌘K
-            </kbd>
+            <span>Quick Find</span>
+            <Search
+              width={15}
+              height={15}
+              strokeWidth={2}
+              className="shrink-0"
+              aria-hidden="true"
+            />
           </button>
           <button
             type="button"
@@ -206,10 +209,9 @@ export default function Navbar() {
               setMobileMenu(false);
               setSearchOpen(true);
             }}
-            className="md:hidden w-[36px] h-[36px] rounded-full border border-theme flex items-center justify-center shrink-0 text-sub hover:text-main hover:border-lime-400/60 transition-colors"
-            style={{ width: "36px", height: "36px", minWidth: "36px", minHeight: "36px", borderRadius: "9999px", padding: 0 }}
+            className="search-trigger-mobile"
           >
-            <Search className="w-4 h-4" aria-hidden="true" />
+            <Search className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
           </button>
           <button
             id="themeToggle"

@@ -265,7 +265,7 @@ export default function SearchModal({ open, onClose }: Props) {
               setActiveIndex(0);
             }}
             aria-label="Search the site"
-            placeholder="Search projects, articles, skills, contact..."
+            placeholder="Quick Find — Search articles, projects, skills, or contact (Ctrl+K)"
             className="flex-1 bg-transparent text-sm sm:text-base text-main placeholder:text-sub/70 outline-none min-w-0"
           />
           {query ? (
