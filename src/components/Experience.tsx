@@ -40,7 +40,8 @@ A structured engineering log — current appointments first, then
 Founder &amp; Lead Developer — SyscallAegis Labs{" "}
 </h2>{" "}
 <p className="text-sm italic text-sub">{" "}
-syscall-aegis · Open Source · syscall-aegis.github.io/syscallaegis-labs{" "}
+<span className="text-main">@syscall-aegis</span> · Open Source ·{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">SyscallAegis Labs</a>{" "}
 </p>{" "}
 <p className="text-sm text-sub leading-relaxed max-w-3xl">{" "}
 Founded the{" "}
@@ -85,10 +86,12 @@ Oct 2026 – Present{" "}
 </div>{" "}
 <div className="md:col-span-9 space-y-2.5">{" "}
 <h2 className="font-grotesk font-semibold text-lg sm:text-xl text-main">{" "}
-Co-Founder & Editor-in-Chief — xSypher{" "}
+Co-Founder &amp; Editor-in-Chief —{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>{" "}
 </h2>{" "}
 <p className="text-sm italic text-sub">{" "}
-xSypher (xsypher.com) · Independent · Remote{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>{" "}
+· Independent · Remote{" "}
 </p>{" "}
 <p className="text-sm text-sub leading-relaxed max-w-3xl">{" "}
 Leading independent systems architecture, cloud
@@ -98,7 +101,7 @@ Leading independent systems architecture, cloud
 </p>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-1">{" "}
 <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-rose-500/60 transition-colors">{" "}
-<span>xsypher.com</span>{" "}
+<span>Visit xSypher ↗</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <Link href="/projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-theme text-xs font-medium text-main hover:border-lime-400/60 transition-colors">{" "}

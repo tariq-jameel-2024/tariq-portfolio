@@ -32,11 +32,11 @@ Have a website, full-stack web app, or Python automation idea?
 </a>{" "}
 <a href="https://github.com/tariq-jameel-2024" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-sub hover:text-main transition-colors">{" "}
 <Icon name="github" className="w-4 h-4 text-lime-400" />{" "}
-<span>github.com/tariq-jameel-2024</span>{" "}
+<span>GitHub Profile</span>{" "}
 </a>{" "}
 <a href="https://www.linkedin.com/in/tariq-jameel-dev" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-sub hover:text-main transition-colors">{" "}
 <Icon name="linkedin" className="w-4 h-4 text-lime-400" />{" "}
-<span>linkedin.com/in/tariq-jameel-dev</span>{" "}
+<span>LinkedIn Profile</span>{" "}
 </a>{" "}
 <p className="flex items-center gap-3 text-sub">{" "}
 <Icon name="map-pin" className="w-4 h-4 text-lime-400" />{" "}

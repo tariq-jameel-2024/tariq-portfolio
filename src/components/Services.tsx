@@ -157,7 +157,7 @@ Architecture review with a security lens: input validation
                     paths, role-based access design, checksum verification,
                     dependency audits, and written decision records — the same
                     discipline behind SyscallAegis Labs&apos; Linux runtime
-                    telemetry probe and xSypher&apos;s CVE research.{" "}
+                    telemetry probe and <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>&apos;s CVE research.{" "}
 </p>{" "}
 <p className="text-[12px] leading-relaxed">{" "}
 <span className="text-main font-medium">Deliverables:</span>{" "}

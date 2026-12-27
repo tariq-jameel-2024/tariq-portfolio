@@ -20,7 +20,7 @@ export default function HomePublications() {
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-lime-400/25 bg-lime-400/10 font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">
               <span className="w-1.5 h-1.5 rounded-full bg-lime-400" aria-hidden="true" />
-              xSypher • Co-Founder &amp; Editor-in-Chief
+              <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="hover:text-lime-300 underline decoration-lime-400/30 underline-offset-4 transition-colors">xSypher</a> • Co-Founder &amp; Editor-in-Chief
             </p>
             <h2
               id="latest-publications-heading"
@@ -29,7 +29,7 @@ export default function HomePublications() {
               Latest Technical Dispatches
             </h2>
             <p className="mt-4 max-w-xl text-sm text-sub leading-relaxed">
-              Recent xSypher breakdowns authored by Tariq Jameel on AI systems,
+              Recent <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a> breakdowns authored by Tariq Jameel on AI systems,
               cloud infrastructure, and practical engineering.
             </p>
           </div>

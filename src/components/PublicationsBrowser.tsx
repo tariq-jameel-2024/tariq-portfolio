@@ -65,10 +65,12 @@ export default function PublicationsBrowser() {
                 Authored Dispatches
               </p>
               <h2 className="mt-2 font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-main">
-                Latest from xSypher
+                Latest from{" "}
+                <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-lime-400">xSypher</a>
               </h2>
               <p className="mt-2 max-w-xl text-sm text-sub leading-relaxed">
-                Authored by Tariq Jameel — open any dispatch directly on xSypher.
+                Authored by Tariq Jameel — open any dispatch directly on{" "}
+                <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>.
               </p>
             </div>
 

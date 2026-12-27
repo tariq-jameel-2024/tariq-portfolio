@@ -181,7 +181,7 @@ const STATIC_ITEMS: SearchItem[] = [
   {
     id: "contact-github",
     title: "GitHub Profile",
-    description: "github.com/tariq-jameel-2024",
+    description: "@tariq-jameel-2024 on GitHub",
     href: "https://github.com/tariq-jameel-2024",
     category: "Contact",
     keywords: "contact github profile code repositories open source",
@@ -190,7 +190,7 @@ const STATIC_ITEMS: SearchItem[] = [
   {
     id: "contact-linkedin",
     title: "LinkedIn Profile",
-    description: "linkedin.com/in/tariq-jameel-dev",
+    description: "Tariq Jameel on LinkedIn",
     href: "https://www.linkedin.com/in/tariq-jameel-dev",
     category: "Contact",
     keywords: "contact linkedin profile professional network hire connect",

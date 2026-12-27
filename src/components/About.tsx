@@ -76,9 +76,8 @@ backends, and cloud infrastructure.{" "}
 </p>{" "}
 <p>{" "}
 <strong className="text-main font-medium">Co-Founder &amp; Editor-in-Chief:</strong>{" "}
-<span className="text-main">xSypher</span>{" "}({" "}
-<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">xsypher.com</a>{" "}
-) — Co-architected the independent tech &amp; security
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>{" "}
+                — Co-architected the independent tech &amp; security
                   publication platform; author deep-dive engineering audits on
                   AI agent sandbox containment, local 30B LLM VRAM
                   benchmarking, and self-hosted PostgreSQL + PgBouncer latency
@@ -87,7 +86,7 @@ backends, and cloud infrastructure.{" "}
 <p>{" "}
 <strong className="text-main font-medium">Open Source:</strong>{" "}
 <span className="text-main">SyscallAegis Labs</span>{" "}({" "}
-<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">syscall-aegis.github.io/syscallaegis-labs</a>{" "}
+<a href="https://syscall-aegis.github.io/syscallaegis-labs/" target="_blank" rel="noopener noreferrer" className="text-lime-400 underline underline-offset-2 hover:text-lime-300">SyscallAegis Labs</a>{" "}
 ) — Founder &amp; Lead Developer of the open-source Linux kernel
                   telemetry and Python runtime defense suite
                   (<span className="text-main">@syscall-aegis</span>): 6 defensive
@@ -229,13 +228,13 @@ Technical Editorial Leadership{" "}
 </p>{" "}
 <p className="mt-2 text-sm text-sub leading-relaxed">{" "}
 Co-Founder & Editor-in-Chief at{" "}
-<span className="text-main">xSypher</span>{" "}— directing
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>{" "}— directing
                   architecture writing, CVE breakdowns, and threat-intelligence
                   coverage.{" "}
 </p>{" "}
 </div>{" "}
 <div className="mt-auto pt-3 border-t border-theme flex flex-wrap gap-2 text-[11px] text-sub">{" "}
-<span className="px-2.5 py-1 rounded-full border border-theme text-main">xSypher</span>{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 rounded-full border border-theme text-main transition-colors hover:border-lime-400/60 hover:text-lime-400">xSypher</a>{" "}
 <span className="px-2.5 py-1 rounded-full border border-theme text-main">Editorial</span>{" "}
 <span className="px-2.5 py-1 rounded-full border border-theme text-main">Threat Intel</span>{" "}
 </div>{" "}
@@ -286,7 +285,7 @@ Every project is built with measurable reliability — zero bloated
 <p className="mt-2 font-grotesk font-semibold text-base sm:text-lg text-main">{" "}
 <span className="count-up" data-target="100">100</span>% stdlib QA{" "}
 </p>{" "}
-<p className="text-xs text-sub mt-1">xSypher CVE & RBAC rigor</p>{" "}
+<p className="text-xs text-sub mt-1"><a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-sub underline decoration-lime-400/30 underline-offset-4 transition-colors hover:text-main">xSypher</a> CVE &amp; RBAC rigor</p>{" "}
 </div>{" "}
 </div>{" "}
 {" "}
@@ -348,7 +347,7 @@ CERTIFICATIONS &<br />CREDENTIALS{" "}
 </div>{" "}
 <p className="max-w-sm text-sm text-sub leading-relaxed">{" "}
 Flip each card for the verification detail behind the credential —
-              degree, internships, and the xSypher editorial appointment.{" "}
+              degree, internships, and the <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a> editorial appointment.{" "}
 </p>{" "}
 </div>{" "}
 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">{" "}
@@ -442,7 +441,7 @@ Stock Portfolio Tracker (18/18), rule-based chatbot
 </span>{" "}
 <span className="block">{" "}
 <span className="block font-grotesk font-semibold text-base text-main leading-snug">Co-Founder & Editor-in-Chief</span>{" "}
-<span className="block mt-1.5 text-xs text-sub leading-relaxed">xSypher — independent cybersecurity & technology
+<span className="block mt-1.5 text-xs text-sub leading-relaxed"><a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-sub underline decoration-lime-400/30 underline-offset-4 transition-colors hover:text-main">xSypher</a> — independent cybersecurity &amp; technology
                       publication</span>{" "}
 </span>{" "}
 <span className="cred-hint">Hover or tap to flip</span>{" "}
@@ -454,7 +453,7 @@ Leading systems architecture, cloud infrastructure, CVE
                     threat intelligence, and production AI benchmark research
                     since Oct 2026.{" "}
 </span>{" "}
-<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">Visit xsypher.com</a>{" "}
+<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-medium text-lime-400 hover:text-lime-300 underline underline-offset-2">Visit xSypher ↗</a>{" "}
 </span>{" "}
 </div>{" "}
 </div>{" "}

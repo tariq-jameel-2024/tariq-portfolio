@@ -66,7 +66,7 @@ XSYPHER{" "}
 </h2>{" "}
 <p className="text-xs font-semibold tracking-wide text-sub">Co-Founder &amp; Platform Architect</p>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
-Co-architected and engineered the full-stack newsroom and technical publishing platform (xsypher.com), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.{" "}
+Co-architected and engineered the full-stack newsroom and technical publishing platform (<a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.{" "}
 </p>{" "}
 <div className="flex flex-wrap gap-2 text-[11px] text-sub">{" "}
 <span className="px-2.5 py-1 rounded-md border border-theme">Next.js</span>{" "}
@@ -79,7 +79,7 @@ Co-architected and engineered the full-stack newsroom and technical publishing p
 </div>{" "}
 <div className="flex flex-wrap items-center gap-3 pt-2">{" "}
 <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white text-xs font-semibold hover:bg-rose-500 transition-colors">{" "}
-<span>Visit xSypher.com</span>{" "}
+<span>Visit xSypher ↗</span>{" "}
 <Icon name="arrow-up-right" className="w-3.5 h-3.5" />{" "}
 </a>{" "}
 <Link href="/publications" className="magnetic-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-theme text-xs font-medium text-main hover:border-rose-500/50 transition-colors">{" "}
@@ -112,7 +112,7 @@ Full-stack newsroom built with Next.js/TypeScript, self-hosted PostgreSQL + PgBo
 Verification &amp; Outcome{" "}
 </p>{" "}
 <p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
-Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at xsypher.com with automated technical content delivery.{" "}
+Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a> with automated technical content delivery.{" "}
 </p>{" "}
 </div>{" "}
 </div>{" "}

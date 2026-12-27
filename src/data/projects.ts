@@ -17,21 +17,21 @@ export const projectDetails: Record<string, ProjectDetail> = {
     eyebrow: "01 / Full-Stack & Platform Engineering",
     title: "XSYPHER — INDEPENDENT TECH & SECURITY PUBLICATION",
     summary:
-      "Co-architected and engineered the full-stack newsroom and technical publishing platform (xsypher.com), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.",
+      "Co-architected and engineered the full-stack newsroom and technical publishing platform (xSypher), cutting self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95, integrating Cloudflare R2 media delivery, and automating structured RSS/SEO pipelines.",
     problem:
       "Deep-dive engineering, cloud, and CVE coverage needed a fast, readable publishing platform that could handle technical long-form content without generic CMS bloat.",
     architecture:
       "Full-stack newsroom built with Next.js/TypeScript, self-hosted PostgreSQL + PgBouncer, Dockerized services, Cloudflare R2 media delivery, and automated structured RSS/SEO publishing pipelines.",
     outcome:
-      "Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at xsypher.com with automated technical content delivery.",
+      "Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at xSypher with automated technical content delivery.",
     highlights: [
-      "Co-Founder & Platform Architect for xsypher.com — independent technology and security publication platform.",
+      "Co-Founder & Platform Architect for xSypher — independent technology and security publication platform.",
       "Optimized self-hosted PostgreSQL + PgBouncer query latency from 914ms to 2ms p95.",
       "Integrated Cloudflare R2 media delivery and automated structured RSS/SEO pipelines.",
       "Full-stack production engineering with Next.js, TypeScript, PostgreSQL, Docker, and PgBouncer.",
     ],
     links: [
-      { label: "Visit xSypher.com", href: "https://xsypher.com" },
+      { label: "Visit xSypher ↗", href: "https://xsypher.com" },
       { label: "Read Dispatches", href: "/publications" },
     ],
   },

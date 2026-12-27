@@ -258,7 +258,7 @@ export default function Hero() {
                   </div>
                 </div>
                 <div className="px-3.5 py-2.5 flex items-center justify-between text-[11px]">
-                  <span className="font-medium text-main">xsypher.com</span>
+                  <span className="font-medium text-main">xSypher</span>
                   <span className="text-rose-400">Cybersecurity ↗</span>
                 </div>
               </a>

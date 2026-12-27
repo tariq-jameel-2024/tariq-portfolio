@@ -23,7 +23,8 @@ export default function Publications() {
             </div>
             <p className="max-w-xl text-sm text-sub leading-relaxed">
               Technical breakdowns and security dispatches authored by Tariq
-              Jameel as Co-Founder &amp; Editor-in-Chief at xSypher.
+              Jameel as Co-Founder &amp; Editor-in-Chief at{" "}
+              <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a>.
             </p>
           </div>
 
@@ -66,7 +67,7 @@ export default function Publications() {
 
                 <div>
                   <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-main">
-                    xSypher
+                    <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-lime-400">xSypher</a>
                   </h2>
                   <p className="mt-2 font-grotesk text-base sm:text-lg font-semibold text-main">
                     Independent Technology &amp; Security Publication
@@ -132,7 +133,7 @@ export default function Publications() {
                 <p className="text-[11px] text-sub leading-relaxed lg:text-right max-w-xs">
                   Independent technology &amp; security coverage — read every
                   issue at{" "}
-                  <span className="font-mono text-main">xsypher.com</span>
+                  <span className="font-mono text-main">xSypher</span>
                 </p>
               </div>
             </div>

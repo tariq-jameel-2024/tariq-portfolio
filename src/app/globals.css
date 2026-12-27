@@ -263,13 +263,17 @@ html.light-theme .mobile-nav-link.active::after {
   height: 3px;
   width: 100%;
   z-index: 60;
-  background: linear-gradient(90deg, #dc2626, #ef4444, #f87171);
-  box-shadow: 0 0 12px rgba(239, 68, 68, 0.78);
+  background: linear-gradient(90deg, #84cc16, #a3e635, #bef264);
+  box-shadow: 0 0 12px rgba(163, 230, 53, 0.35);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.08s linear;
   pointer-events: none;
   will-change: transform;
+}
+html.light-theme #scrollProgressBar {
+  background: linear-gradient(90deg, #4d7c0f, #65a30d, #84cc16);
+  box-shadow: 0 0 10px rgba(101, 163, 13, 0.28);
 }
 
 /* ================= 2. AMBIENT MOUSE SPOTLIGHT ================= */
