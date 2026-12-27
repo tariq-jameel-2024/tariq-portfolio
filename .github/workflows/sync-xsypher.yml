@@ -2,8 +2,8 @@ name: Sync xSypher Publications
 
 on:
   schedule:
-    # Daily at 06:15 UTC
-    - cron: "15 6 * * *"
+    # Every 2 hours
+    - cron: "15 */2 * * *"
   workflow_dispatch:
 
 permissions:
