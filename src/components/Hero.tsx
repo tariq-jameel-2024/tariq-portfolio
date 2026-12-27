@@ -142,17 +142,20 @@ export default function Hero() {
               <p className="font-grotesk font-semibold text-xl sm:text-2xl lg:text-3xl tracking-tight text-main">
                 Computer Engineer
               </p>
-              <p className="hero-role">
-                Full-Stack Product Engineering · Linux &amp; AI Systems Security
-                · Co-Founder &amp; Editor-in-Chief at{" "}
-                <a
-                  href="https://xsypher.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-main hover:decoration-lime-400/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400/70 rounded-sm"
-                >
-                  xSypher
-                </a>
+              <p className="hero-role max-w-[620px] leading-relaxed">
+                Full-Stack Software Developer · Linux &amp; AI Systems Security ·
+                Co-Founder &amp; Editor-in-Chief{" "}
+                <span className="whitespace-nowrap">
+                  at{" "}
+                  <a
+                    href="https://xsypher.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-main hover:decoration-lime-400/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400/70 rounded-sm"
+                  >
+                    xSypher
+                  </a>
+                </span>
               </p>
               <div className="hero-badge">
                 <span className="hero-badge-dot animate-pulse" />
