@@ -132,7 +132,7 @@ const themeScript = `try {
 } catch (_) {}`;
 
 // Legacy single-page anchors (#about, #services, ...) now open their dedicated
-// routes. Preserved from the original index.html, scoped to the home route.
+// routes. Preserved from the original static site, scoped to the home route.
 const legacyHashScript = `(function () {
   var legacyPages = {
     "#about": "/about",
@@ -141,7 +141,7 @@ const legacyHashScript = `(function () {
     "#experience": "/experience",
     "#contact": "/contact",
   };
-  if (window.location.pathname === "/" || window.location.pathname === "/index.html") {
+  if (window.location.pathname === "/") {
     var target = legacyPages[window.location.hash];
     if (target) window.location.replace(target);
   }
