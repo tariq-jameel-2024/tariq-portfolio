@@ -1,0 +1,23 @@
+{
+  "name": "Tariq Jameel — Computer Engineer",
+  "short_name": "Tariq Jameel",
+  "description": "Portfolio of Tariq Jameel — Computer Engineer, Full-Stack Software Developer, Linux & AI Systems Security, Co-Founder & Editor-in-Chief at xSypher.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#a3e635",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
