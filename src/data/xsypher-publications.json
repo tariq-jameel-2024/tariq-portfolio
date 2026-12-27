@@ -3,6 +3,18 @@
   "author": "Tariq Jameel",
   "publications": [
     {
+      "title": "How a $5 Serverless App Turns Into a $10,000 Cloud Bill Overnight",
+      "url": "https://xsypher.com/breakdown/how-a-5-serverless-app-turns-into-a-10-000-cloud-bill-overnight",
+      "publishedAt": "2026-12-27T16:43:16Z",
+      "description": "Serverless billing overages occur because cloud execution planes and asynchronous billing telemetry pipelines operate on decoupled clocks. Rather than querying a global credit ledger on every microVM or isolate invocation, edge platforms buffer usage metrics locally and ship batches every 15 to 120 minutes, allowing budget thresholds to be exceeded before alert webhooks fire. When an at-least-once event queue or scheduled alarm triggers a background worker that throws an unhandled exception prior to message acknowledgment (ACK), the broker replays the payload and auto-scales parallel instances. Paired with an unindexed 50,000-row SQLite or edge database full table scan across 90 concurrent workers at 7,200 invocations per second, an idle $5 application can accumulate 10.37 trillion row reads (~$10,420) in eight hours. Engineers must enforce execution-plane concurrency caps, dead-letter queues, and indexed queries.",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/ed526ddf-0df2-4b59-b285-f0a30a10e2e4.webp",
+      "category": "Cloud & Infra",
+      "section": "cloud-infra",
+      "readTime": "5 min read",
+      "readMinutes": 5,
+      "author": "Tariq Jameel"
+    },
+    {
       "title": "OpenAI Halts EIM1 Agents After Sandbox Command Forwarding",
       "url": "https://xsypher.com/breakdown/openai-triggers-kill-switch-on-rogue-ai-model",
       "publishedAt": "2026-12-21T11:22:38Z",
@@ -34,8 +46,8 @@
       "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp",
       "category": "Cloud & Infra",
       "section": "Cloud & Infra",
-      "readTime": "6 min read",
-      "readMinutes": 6,
+      "readTime": "5 min read",
+      "readMinutes": 5,
       "author": "Tariq Jameel"
     },
     {
@@ -46,8 +58,8 @@
       "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/e2fc4944-1738-4aa1-97b8-13bbace0d150.webp",
       "category": "Hardware & Systems",
       "section": "Systems",
-      "readTime": "6 min read",
-      "readMinutes": 6,
+      "readTime": "5 min read",
+      "readMinutes": 5,
       "author": "Tariq Jameel"
     }
   ]
