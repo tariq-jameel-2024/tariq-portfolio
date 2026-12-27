@@ -91,27 +91,27 @@ Co-architected and engineered the full-stack newsroom and technical publishing p
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Deep-dive engineering, cloud, and CVE coverage needed a fast, readable publishing platform that could handle technical long-form content without generic CMS bloat.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Full-stack newsroom built with Next.js/TypeScript, self-hosted PostgreSQL + PgBouncer, Dockerized services, Cloudflare R2 media delivery, and automated structured RSS/SEO publishing pipelines.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Verification &amp; Outcome{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a live independent publication at <a href="https://xsypher.com" target="_blank" rel="noopener noreferrer" className="text-main underline decoration-lime-400/40 underline-offset-4 transition-colors hover:text-lime-400">xSypher</a> with automated technical content delivery.{" "}
 </p>{" "}
 </div>{" "}
@@ -161,22 +161,22 @@ Open-source Linux kernel telemetry and Python runtime defense suite
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Defensive teams need reproducible, local-first Linux telemetry
                     and runtime hardening workflows — but most examples leak
                     telemetry, skip isolation controls, or cannot be audited end
                     to end.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Six defensive CLI modules (<span className="text-main">aegis-probe.py</span>,
                     <span className="text-main"> container-aegis.py</span>,
                     <span className="text-main"> proc-snapshot.py</span>, audit replay,
@@ -186,11 +186,11 @@ Six defensive CLI modules (<span className="text-main">aegis-probe.py</span>,
                     and Falco/Trivy workflows.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Verification &amp; Testing{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 100% offline local execution with{" "}
 <span className="text-main">zero outbound telemetry</span> and
                     built-in PII/token redaction, validated through reproducible
@@ -254,32 +254,32 @@ Production consultancy platform for an approved safety
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Safety-training candidates had no single structured place to
                     compare international certifications (OTHM, IOSH, OSHA,
                     AOSH, NEBOSH IGC) and start an admission without friction.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Next.js + TypeScript application deployed on Vercel: static
                     course catalog data, admission inquiry form workflow,
                     dark/light theme persistence, and WhatsApp/email contact
                     channels routed from every page.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]">{" "}
+Verification &amp; Testing{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Live production deployment at lifecareacademy.vercel.app;
                     catalog and admission flows checked across mobile and
                     desktop viewports with TypeScript compile-time guarantees on
@@ -329,22 +329,22 @@ VENTURE PAKISTAN{" "}
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Travelers planning group trips to northern Pakistan
                     struggle to compare routes, calculate shared budgets, and
                     hand a booking cleanly to a human — spreadsheets and chat
                     threads break down.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 React 19 + TypeScript SPA with Tailwind CSS v4 and a
                     PostgreSQL/Supabase data layer. Interactive destination
                     filter/builder, deterministic group cost estimator, Sigma AI
@@ -352,11 +352,11 @@ React 19 + TypeScript SPA with Tailwind CSS v4 and a
                     itinerary for the operator.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]">{" "}
+Verification &amp; Testing{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 TypeScript strict-mode compile checks across components;
                     estimator math exercised across group-size and itinerary
                     edge cases; production static build shipped and verified
@@ -409,21 +409,21 @@ Zero-build 3D fitness & coaching platform with a
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Static fitness websites cannot capture bookings or send
                     automated membership reminders without paying for a backend
                     server — and most gyms will not.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Zero-build HTML/CSS/JS + Tailwind frontend with a Three.js
                     r128 3D scene, connected to a CORS-safe Google Apps Script{" "}
 <span className="text-main">doPost(e)</span>{" "}webhook writing live
@@ -431,11 +431,11 @@ Zero-build HTML/CSS/JS + Tailwind frontend with a Three.js
                     modules.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]">{" "}
+Verification &amp; Testing{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 <span className="text-main">text/plain</span>{" "}payload dispatch
                     verified against Apps Script CORS behavior; 8:00 AM
                     Asia/Karachi scheduled email digests and 1-click{" "}
@@ -518,21 +518,21 @@ CodeAlpha_StockPortfolioTracker —{" "}
 </div>{" "}
 {" "}
 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Problem{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Internship systems had to demonstrate real correctness —
                     access control, input tampering, invalid state jumps —
                     without installing a single third-party package.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-400">{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]"> 
 Architecture{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 Python 3 stdlib{" "}<span className="text-main">http.server</span>{" "}
 powering dual Web UI + CLI modes; RBAC recruiter/viewer
                     guard, SHA-256 checksum input verification, strict{" "}
@@ -540,11 +540,11 @@ powering dual Web UI + CLI modes; RBAC recruiter/viewer
                     machine, and CSV/TXT report exports.{" "}
 </p>{" "}
 </div>{" "}
-<div className="rounded-xl border border-theme surface-secondary p-5">{" "}
-<p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-400">{" "}
-Verification & Testing{" "}
+<div className="project-breakdown-card rounded-xl border border-theme surface-secondary p-5">{" "}
+<p className="project-breakdown-eyebrow font-mono text-[10px] uppercase tracking-[0.18em]">{" "}
+Verification &amp; Testing{" "}
 </p>{" "}
-<p className="mt-2 text-[13px] text-sub leading-relaxed">{" "}
+<p className="project-breakdown-body mt-2 text-[13px] text-sub leading-relaxed">{" "}
 <span className="text-main">40/40</span>{" "}automated{" "}
 <span className="text-main">unittest</span>{" "}checks green across
                     three repositories (6/6 + 16/16 + 18/18) — state

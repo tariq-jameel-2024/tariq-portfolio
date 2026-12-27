@@ -1545,3 +1545,44 @@ body {
 .font-grotesk {
   font-family: var(--font-space-grotesk), var(--font-inter), sans-serif;
 }
+/* ================= PROJECTS: CASE STUDY BREAKDOWN CONTRAST ================= */
+.project-breakdown-eyebrow {
+  color: #a3e635;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.project-breakdown-card {
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.project-breakdown-body {
+  line-height: 1.65;
+}
+
+html.light-theme .project-breakdown-card {
+  background-color: #f8fafc !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+html.light-theme .project-breakdown-eyebrow {
+  color: #166534 !important;
+}
+html.light-theme .project-breakdown-body {
+  color: #27272a !important;
+}
+html.light-theme .project-breakdown-body a {
+  color: #15803d !important;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(21, 128, 61, 0.45);
+}
+html.light-theme .project-breakdown-body a:hover {
+  color: #166534 !important;
+}
+
+/* Tech stack pills / muted badges on project cards in light mode */
+html.light-theme .project-row span.rounded-md.border.border-theme,
+html.light-theme .project-row span.rounded-full.border.border-theme {
+  border: 1px solid rgba(15, 23, 42, 0.14) !important;
+  color: #18181b !important;
+  background-color: #f4f4f5;
+}
