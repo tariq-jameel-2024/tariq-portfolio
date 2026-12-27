@@ -148,6 +148,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`dark scroll-smooth ${inter.variable} ${spaceGrotesk.variable} ${syne.variable}`}
       suppressHydrationWarning
     >
