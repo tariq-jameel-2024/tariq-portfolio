@@ -35,7 +35,7 @@ MAX_ATTEMPTS = 3
 RETRY_DELAY_SECONDS = 1.5
 USER_AGENT = (
     "Mozilla/5.0 (compatible; TariqJameelPortfolioSync/1.0; "
-    "+https://tariqjameel-dev.vercel.app)"
+    "+https://tariqjameel.xsypher.com)"
 )
 
 REPO_ROOT = Path(__file__).resolve().parent.parent

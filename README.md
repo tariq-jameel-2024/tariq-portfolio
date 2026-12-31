@@ -93,7 +93,7 @@ npm run typecheck  # tsc --noEmit
 2. Add the environment variable `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` under
    **Project → Settings → Environment Variables** (Production, Preview, Development).
 3. Optionally set `NEXT_PUBLIC_SITE_URL` to the production origin (defaults to
-   `https://tariqjameel-dev.vercel.app`) so canonical, OpenGraph, sitemap and
+   `https://tariqjameel.xsypher.com`) so canonical, OpenGraph, sitemap and
    robots URLs point at the live domain.
 4. Deploy. No other configuration is required.
 

@@ -15,7 +15,7 @@ export default function Footer() {
           <FooterNav />
         </div>
         <div className="mt-8 pt-6 border-t border-theme flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sub">
-          <p>© 2026 Tariq Jameel. Crafted with precision.</p>
+          <p>© {new Date().getFullYear()} Tariq Jameel. Crafted with precision.</p>
           <div className="flex items-center gap-6">
             <BackToTopLink />
             <a

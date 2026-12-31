@@ -251,7 +251,7 @@ def build() -> Path:
         "Peshawar, KP, Pakistan &nbsp;•&nbsp; "
         '<a href="mailto:tariqjameel@xsypher.com" color="#333333">tariqjameel@xsypher.com</a>'
         " &nbsp;•&nbsp; "
-        '<a href="https://tariqjameel-dev.vercel.app" color="#333333">tariqjameel-dev.vercel.app</a>'
+        '<a href="https://tariqjameel.xsypher.com" color="#333333">tariqjameel.xsypher.com</a>'
         " &nbsp;•&nbsp; "
         '<a href="https://linkedin.com/in/tariq-jameel-dev" color="#333333">linkedin.com/in/tariq-jameel-dev</a>'
         " &nbsp;•&nbsp; "

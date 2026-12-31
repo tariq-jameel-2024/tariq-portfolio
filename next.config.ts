@@ -38,11 +38,21 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return LEGACY_HTML_REDIRECTS.map(({ source, destination }) => ({
-      source,
-      destination,
-      permanent: true,
-    }));
+    return [
+      // 308 permanent redirect: legacy Vercel subdomain -> official primary domain.
+      // Host-matched so localhost and Vercel preview deployments are unaffected.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "tariqjameel-dev.vercel.app" }],
+        destination: "https://tariqjameel.xsypher.com/:path*",
+        permanent: true,
+      },
+      ...LEGACY_HTML_REDIRECTS.map(({ source, destination }) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
+    ];
   },
 };
 
