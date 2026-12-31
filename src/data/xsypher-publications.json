@@ -3,6 +3,18 @@
   "author": "Tariq Jameel",
   "publications": [
     {
+      "title": "Why Inactive Browser Tabs Still Eat Gigabytes of Your RAM",
+      "url": "https://xsypher.com/breakdown/why-inactive-browser-tabs-still-eat-gigabytes-of-your-ram",
+      "publishedAt": "2026-12-31T18:14:39Z",
+      "description": "Chromium-based web browsers retain hundreds of megabytes to multiple gigabytes of physical RAM across inactive background tabs despite dropping background CPU execution to 0%. This persistence results from three architectural layers: Site Isolation process sandboxing (50 MB to 100 MB baseline per origin plus 20 MB to 40 MB per cross-origin iframe, isolating separate Blink rendering instances and V8 isolates), V8 Old Space heap retention via uncleaned JavaScript closures and cross-component C++ detached DOM subtrees, and non-discardable tab state locks. While tab throttling and freezing only pause the event loop to preserve sub-16 ms tab switching, only full tab discarding terminates the renderer process to reclaim 90% to 95% of physical RAM. Engineers eliminate background retention using AbortController listener cleanup, DevTools detached heap snapshots, and chrome://discards.",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/bc88f8c8-28e6-4e70-8124-aab4f1b451e1.webp",
+      "category": "Hardware & Systems",
+      "section": "systems",
+      "readTime": "6 min read",
+      "readMinutes": 6,
+      "author": "Tariq Jameel"
+    },
+    {
       "title": "How a $5 Serverless App Turns Into a $10,000 Cloud Bill Overnight",
       "url": "https://xsypher.com/breakdown/how-a-5-serverless-app-turns-into-a-10-000-cloud-bill-overnight",
       "publishedAt": "2026-12-27T16:43:16Z",
