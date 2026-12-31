@@ -10,9 +10,9 @@ export default function Experience() {
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div className="reveal">{" "}
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">{" "}
-03 — Journey{" "}
+05 — Journey{" "}
 </p>{" "}
-<h1 className="font-display font-extrabold uppercase text-3xl sm:text-6xl tracking-tight text-main">{" "}
+<h1 className="font-display font-extrabold uppercase text-[clamp(1.65rem,7.4vw,1.875rem)] sm:text-6xl tracking-tight text-main">{" "}
 EXPERIENCE{" "}
 </h1>{" "}
 <p className="mt-4 max-w-2xl text-sm text-sub leading-relaxed">{" "}

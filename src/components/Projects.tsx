@@ -14,9 +14,9 @@ export default function Projects() {
 <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6">{" "}
 <div>{" "}
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">{" "}
-02 — Portfolio{" "}
+03 — Portfolio{" "}
 </p>{" "}
-<h1 className="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-none tracking-tight text-main">{" "}
+<h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-none tracking-tight text-main">{" "}
 SELECTED WORK{" "}
 </h1>{" "}
 <p className="mt-4 max-w-xl text-sm text-sub leading-relaxed">{" "}

@@ -15,9 +15,9 @@ export default function Publications() {
           <div className="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-6">
             <div>
               <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-2">
-                03 — Writing &amp; Dispatches
+                04 — Writing &amp; Dispatches
               </p>
-              <h1 className="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-main">
+              <h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-main">
                 PUBLICATIONS
               </h1>
             </div>

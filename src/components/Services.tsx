@@ -20,7 +20,7 @@ export default function Services() {
 <div className="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14">{" "}
 <div>{" "}
 <p className="text-xs tracking-[0.2em] uppercase text-orange-500 font-medium mb-3">{" "}
-01 — Capabilities{" "}
+02 — Capabilities{" "}
 </p>{" "}
 <p className="max-w-md text-sm text-sub leading-relaxed">{" "}
 Concrete engineering offerings for serious clients and employers
@@ -28,7 +28,7 @@ Concrete engineering offerings for serious clients and employers
                 stack, and a verification workflow.{" "}
 </p>{" "}
 </div>{" "}
-<h1 className="font-display font-extrabold uppercase text-4xl sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-left sm:text-right text-main">{" "}
+<h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-left sm:text-right text-main">{" "}
 WHAT I<br />CAN DO{" "}
 </h1>{" "}
 </div>{" "}

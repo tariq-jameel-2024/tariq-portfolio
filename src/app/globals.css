@@ -1410,14 +1410,36 @@ html.light-theme .footer-wordmark {
   }
 }
 
+@media (max-width: 390px) {
+  #navbar > div:first-child {
+    gap: 0.4rem;
+    padding-inline: 14px;
+  }
+
+  #navbar > div:first-child > a:first-child > span:last-child {
+    font-size: 11px;
+    letter-spacing: 0.6px;
+  }
+}
+
 @media (max-width: 359px) {
   #navbar > div:first-child {
-    gap: 0.5rem;
+    gap: 0.35rem;
     padding-inline: 12px;
   }
 
   #navbar > div:first-child > a:first-child > span:last-child {
     font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+
+  #navbar .search-trigger-mobile,
+  #navbar #themeToggle,
+  #navbar #mobileMenuBtn {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    min-height: 34px !important;
   }
 }
 

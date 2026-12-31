@@ -11,7 +11,7 @@ export default function About() {
 <section className="relative pt-32 sm:pt-36 pb-10 sm:pb-14 border-b border-theme overflow-hidden surface-bg">{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <p className="reveal text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-4">{" "}
-Profile{" "}
+01 — Profile{" "}
 </p>{" "}
 <h1 id="introHeadingParallax" className="reveal font-display font-extrabold metallic-text select-none">{" "}
 About{" "}
@@ -143,7 +143,7 @@ Curious about my work? Ask{" "}
 Core Specialization{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-3xl sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main">{" "}
-FOUR DISCIPLINES<span className="text-lime-400">.</span><br />ONE
+FOUR <span className="whitespace-nowrap">DISCIPLINES<span className="text-lime-400">.</span></span><br />ONE
                 ENGINEER{" "}
 </h2>{" "}
 </div>{" "}
@@ -248,7 +248,7 @@ Co-Founder & Editor-in-Chief at{" "}
 <div className="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-14">{" "}
 <div className="lg:col-span-7">{" "}
 <h2 className="font-display font-extrabold uppercase text-2xl sm:text-6xl leading-[0.94] tracking-tight text-main">{" "}
-INSIDE THE<br />ENGINEERING<span className="text-lime-400">.</span>{" "}
+INSIDE THE<br /><span className="whitespace-nowrap">ENGINEERING<span className="text-lime-400">.</span></span>{" "}
 </h2>{" "}
 </div>{" "}
 <div className="lg:col-span-5 text-sm text-sub leading-relaxed">{" "}

@@ -11,9 +11,9 @@ export default function Contact() {
 {" "}
 <div className="reveal mb-12 sm:mb-16 max-w-3xl">{" "}
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-3">{" "}
-04 — Get In Touch{" "}
+06 — Get In Touch{" "}
 </p>{" "}
-<h1 className="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-tight tracking-tight text-main">{" "}
+<h1 className="font-display font-extrabold uppercase text-[clamp(1.65rem,7.4vw,1.875rem)] sm:text-5xl leading-tight tracking-tight text-main">{" "}
 LET&apos;S BUILD SOMETHING SHARP.{" "}
 </h1>{" "}
 <p className="mt-4 text-sm text-sub leading-relaxed">{" "}
