@@ -24,7 +24,7 @@ export default function HomePublications() {
             </p>
             <h2
               id="latest-publications-heading"
-              className="mt-4 font-display font-extrabold uppercase text-3xl sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main"
+              className="mt-4 font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main"
             >
               Latest Technical Dispatches
             </h2>

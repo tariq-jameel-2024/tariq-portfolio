@@ -61,7 +61,7 @@ Security &amp; Systems{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
 01 / Full-Stack &amp; Platform Engineering{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 XSYPHER{" "}
 </h2>{" "}
 <p className="text-xs font-semibold tracking-wide text-sub">Co-Founder &amp; Platform Architect</p>{" "}
@@ -129,7 +129,7 @@ Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-lime-400">{" "}
 02 / Cybersecurity &amp; Systems Engineering{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 SYSCALLAEGIS LABS{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
@@ -225,7 +225,7 @@ Occupational Health and Safety Consultancy{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
 02 / Occupational Health & Safety{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 LIFECARE ACADEMY{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
@@ -295,7 +295,7 @@ Live production deployment at lifecareacademy.vercel.app;
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
 03 / Full-Stack Travel App{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 VENTURE PAKISTAN{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
@@ -380,7 +380,7 @@ TypeScript strict-mode compile checks across components;
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-orange-400">{" "}
 04 / 3D Web & Automation{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 GYMNOVA{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
@@ -452,7 +452,7 @@ Verification &amp; Testing{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-amber-400">{" "}
 05 / Zero-Dependency Python Suite{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
 INTERNSHIP SYSTEMS{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}

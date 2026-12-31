@@ -345,7 +345,7 @@ export default function Hero() {
                 <p className="text-[10px] sm:text-xs font-medium tracking-[0.28em] uppercase text-sub mb-3">
                   All I Build Starts With
                 </p>
-                <h2 className="font-display font-extrabold uppercase tracking-[-0.03em] text-5xl sm:text-7xl lg:text-8xl xl:text-[104px] leading-none metallic-text">
+                <h2 className="font-display font-extrabold uppercase tracking-[-0.03em] text-[clamp(2.4rem,12vw,3rem)] sm:text-7xl lg:text-8xl xl:text-[104px] leading-none metallic-text">
                   ENGINEER<span style={{ WebkitTextFillColor: "#a3e635" }}>.</span>
                 </h2>
                 <p className="mt-4 text-xs sm:text-sm text-sub max-w-md mx-auto">

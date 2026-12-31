@@ -142,7 +142,7 @@ Curious about my work? Ask{" "}
 <p className="text-xs tracking-[0.2em] uppercase text-orange-500 font-medium mb-3">{" "}
 Core Specialization{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main">{" "}
 FOUR <span className="whitespace-nowrap">DISCIPLINES<span className="text-lime-400">.</span></span><br />ONE
                 ENGINEER{" "}
 </h2>{" "}
@@ -247,7 +247,7 @@ Co-Founder & Editor-in-Chief at{" "}
 <div className="max-w-7xl mx-auto px-5 sm:px-8">{" "}
 <div className="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-14">{" "}
 <div className="lg:col-span-7">{" "}
-<h2 className="font-display font-extrabold uppercase text-2xl sm:text-6xl leading-[0.94] tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.2rem,5.8vw,1.5rem)] sm:text-6xl leading-[0.94] tracking-tight text-main">{" "}
 INSIDE THE<br /><span className="whitespace-nowrap">ENGINEERING<span className="text-lime-400">.</span></span>{" "}
 </h2>{" "}
 </div>{" "}
@@ -306,7 +306,7 @@ Every project is built with measurable reliability — zero bloated
 04 / LINUX TELEMETRY{" "}
 </button>{" "}
 </div>{" "}
-<h3 id="archTitle" className="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-main">{" "}
+<h3 id="archTitle" className="font-display font-extrabold uppercase text-[clamp(1.2rem,5.8vw,1.5rem)] sm:text-3xl tracking-tight text-main">{" "}
 MODULAR 3D FRONTEND ENGINE{" "}
 </h3>{" "}
 <p id="archDesc" className="mt-3 text-sm text-sub leading-relaxed">{" "}
@@ -341,8 +341,8 @@ Zero-build static architecture combining GPU-accelerated
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-3">{" "}
 Verified Record{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main">{" "}
-CERTIFICATIONS &<br />CREDENTIALS{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-5xl lg:text-6xl leading-[0.94] tracking-tight text-main">{" "}
+CERTIFICATIONS &amp;<br />CREDENTIALS{" "}
 </h2>{" "}
 </div>{" "}
 <p className="max-w-sm text-sm text-sub leading-relaxed">{" "}
@@ -473,7 +473,7 @@ for verification documents.{" "}
 <p className="text-xs tracking-[0.22em] uppercase text-lime-400 font-medium mb-3">{" "}
 Communication{" "}
 </p>{" "}
-<h2 className="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-tight tracking-tight text-main">{" "}
+<h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-5xl leading-tight tracking-tight text-main">{" "}
 LANGUAGE FLUENCY{" "}
 </h2>{" "}
 <p className="mt-4 text-sm text-sub leading-relaxed">{" "}
