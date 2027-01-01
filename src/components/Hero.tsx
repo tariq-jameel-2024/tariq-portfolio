@@ -110,7 +110,11 @@ export default function Hero() {
               className="hero-title-anim absolute inset-x-0 top-1/2 z-10 w-full text-center select-none pointer-events-none"
             >
               <h1 className="font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.86] metallic-text whitespace-nowrap">
-                PORTFOLIO
+                <span className="sr-only">
+                  Tariq Jameel — Computer Engineer &amp; Full-Stack Software
+                  Developer
+                </span>
+                <span aria-hidden="true">PORTFOLIO</span>
               </h1>
             </div>
 
@@ -128,8 +132,8 @@ export default function Hero() {
                   fetchPriority="high"
                   loading="eager"
                   decoding="async"
-                  sizes="(max-width: 768px) 280px, 420px"
-                  alt="Tariq Jameel — Computer Engineer"
+                  sizes="(max-width: 639px) 35vh, (max-width: 1023px) 44vh, 470px"
+                  alt="Tariq Jameel — Computer Engineer & Full-Stack Software Developer"
                   className="h-[48vh] sm:h-[60vh] lg:h-[70vh] max-h-[640px] w-auto object-contain select-none drop-shadow-[0_24px_45px_rgba(0,0,0,0.88)]"
                 />
               </div>
@@ -242,7 +246,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="xSypher preview"
+                    alt="xSypher homepage preview — independent technology and security publication platform"
                     className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-2.5 left-2.5 px-2.5 py-1.5 rounded-lg bg-[#09090b]/90 border border-lime-400/35 backdrop-blur-sm">
@@ -252,7 +256,7 @@ export default function Hero() {
                       height={31}
                       loading="lazy"
                       decoding="async"
-                      alt="xSypher logo"
+                      alt="xSypher logo — independent technology and security publication"
                       className="h-3.5 w-auto object-contain"
                     />
                   </div>
@@ -276,7 +280,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="Gymnova live preview"
+                    alt="Gymnova live preview — 3D fitness and coaching platform homepage"
                     className="w-full h-32 object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-2 left-2 px-2 py-1 rounded-lg bg-[#fffaf5]/95 border border-orange-500/30 shadow">
@@ -286,7 +290,7 @@ export default function Hero() {
                       height={78}
                       loading="lazy"
                       decoding="async"
-                      alt="Gymnova logo"
+                      alt="Gymnova logo — 3D fitness and coaching platform"
                       className="h-4 w-auto object-contain"
                     />
                   </div>
@@ -309,7 +313,7 @@ export default function Hero() {
                   height={540}
                   loading="lazy"
                   decoding="async"
-                  alt="Venture Pakistan preview"
+                  alt="Venture Pakistan preview — northern Pakistan trip planner with cost estimator"
                   className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="px-3.5 py-2.5 flex items-center justify-between text-[11px]">
@@ -380,7 +384,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="xSypher"
+                    alt="xSypher case study preview — independent technology and security publication"
                     className="w-full h-20 object-cover"
                   />
                 </Link>
@@ -394,7 +398,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="SyscallAegis Labs"
+                    alt="SyscallAegis Labs case study preview — Linux runtime defense suite"
                     className="w-full h-20 object-cover object-top"
                   />
                 </Link>
@@ -408,7 +412,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="Venture Pakistan"
+                    alt="Venture Pakistan case study preview — travel planning app"
                     className="w-full h-20 object-cover"
                   />
                 </Link>
@@ -422,7 +426,7 @@ export default function Hero() {
                     height={540}
                     loading="lazy"
                     decoding="async"
-                    alt="Gymnova"
+                    alt="Gymnova case study preview — 3D fitness platform"
                     className="w-full h-20 object-cover object-top"
                   />
                 </Link>

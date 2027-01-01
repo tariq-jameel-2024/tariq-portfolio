@@ -18,7 +18,10 @@ export default function Publications() {
                 04 — Writing &amp; Dispatches
               </p>
               <h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-main">
-                PUBLICATIONS
+                <span className="sr-only">
+                  Publications by Tariq Jameel
+                </span>{" "}
+                <span aria-hidden="true">PUBLICATIONS</span>
               </h1>
             </div>
             <p className="max-w-xl text-sm text-sub leading-relaxed">
@@ -52,7 +55,7 @@ export default function Publications() {
                       height="31"
                       loading="lazy"
                       decoding="async"
-                      alt="xSypher logo"
+                      alt="xSypher logo — independent technology and security publication"
                       className="h-6 w-auto object-contain"
                     />
                   </a>
@@ -85,7 +88,7 @@ export default function Publications() {
                     height="52"
                     loading="lazy"
                     decoding="async"
-                    alt="Tariq Jameel — Co-Founder & Editor-in-Chief at xSypher"
+                    alt=""
                     className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl border border-lime-400/40 object-cover bg-white/5 shrink-0"
                   />
                   <p className="font-grotesk text-sm text-main leading-relaxed">

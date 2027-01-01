@@ -24,6 +24,10 @@ const nextConfig: NextConfig = {
   // publication images also work with next/image if adopted later.
   images: {
     formats: ["image/avif", "image/webp"],
+    // The hero portrait is the only next/image and tops out at ~470px CSS
+    // width, so cap generated candidates at 1200px (enough for high-DPR
+    // displays) and never emit a 3840px variant.
+    deviceSizes: [640, 750, 828, 1080, 1200],
     remotePatterns: [
       {
         protocol: "https",

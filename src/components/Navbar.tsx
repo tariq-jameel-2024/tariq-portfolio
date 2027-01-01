@@ -149,7 +149,7 @@ export default function Navbar() {
           >
             <img
               src="/images/tariq-avatar.webp"
-              alt="Tariq Jameel"
+              alt=""
               width={32}
               height={32}
               className="w-full h-full object-cover rounded-full"

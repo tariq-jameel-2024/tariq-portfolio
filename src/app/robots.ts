@@ -15,6 +15,7 @@ export default function robots(): MetadataRoute.Robots {
           "/apple-touch-icon.png",
           "/manifest.json",
         ],
+        disallow: ["/api/"],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

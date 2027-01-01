@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Experience from "@/components/Experience";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Experience — Tariq Jameel | Engineering Timeline",
   description:
-    "Engineering log of Tariq Jameel — Computer Engineer, Founder & Lead Developer of SyscallAegis Labs, Co-Founder & Editor-in-Chief at xSypher, independent Full-Stack Product Engineer, Swynex Technologies internship, CodeAlpha Python internship, and BS Computer Engineering (CECOS University, in progress — expected graduation 2028).",
-  alternates: { canonical: "/experience" },
-};
+    "Experience of Tariq Jameel — SyscallAegis Labs founder, xSypher Co-Founder & Editor-in-Chief, freelancer, Swynex and CodeAlpha intern, CECOS University.",
+  path: "/experience",
+});
 
 export default function ExperiencePage() {
   return <Experience />;

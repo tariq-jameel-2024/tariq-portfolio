@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import AiAssistantDeferred from "@/components/AiAssistantDeferred";
 import SiteEffects from "@/components/SiteEffects";
 import { SITE_URL } from "@/lib/site";
+import { HOME_DESCRIPTION, HOME_TITLE, SITE_NAME } from "@/lib/seo";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -30,25 +31,10 @@ const syne = Syne({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Tariq Jameel — Computer Engineer | Full-Stack Software Developer",
-  description:
-    "Tariq Jameel is a Computer Engineer and Full-Stack Software Developer. Full-Stack Software Developer · Linux & AI Systems Security · Co-Founder & Editor-in-Chief at xSypher. Founder of SyscallAegis Labs, building React, Next.js, FastAPI, Python host telemetry, and Three.js experiences.",
-  authors: [{ name: "Tariq Jameel" }],
-  creator: "Tariq Jameel",
-  alternates: {
-    canonical: "/",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
     ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
     : undefined,
@@ -65,56 +51,6 @@ export const metadata: Metadata = {
     ],
   },
   manifest: "/manifest.json",
-  openGraph: {
-    type: "website",
-    title: "Tariq Jameel — Computer Engineer | Full-Stack Software Developer",
-    description:
-      "Tariq Jameel is a Computer Engineer and Full-Stack Software Developer. Full-Stack Software Developer · Linux & AI Systems Security · Co-Founder & Editor-in-Chief at xSypher. Founder of SyscallAegis Labs.",
-    siteName: "Tariq Jameel",
-    url: SITE_URL,
-    images: [
-      {
-        url: "/assets/images/project-lifecare.jpg",
-        alt: "LifeCare Academy project preview in the Tariq Jameel portfolio",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Tariq Jameel — Computer Engineer | Full-Stack Software Developer",
-    description:
-      "Tariq Jameel is a Computer Engineer and Full-Stack Software Developer. Full-Stack Software Developer · Linux & AI Systems Security · Co-Founder & Editor-in-Chief at xSypher. Founder of SyscallAegis Labs.",
-    images: ["/assets/images/project-lifecare.jpg"],
-  },
-};
-
-// Person + WebSite structured data built only from facts already on the site.
-const structuredData = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": `${SITE_URL}/#person`,
-      name: "Tariq Jameel",
-      url: SITE_URL,
-      jobTitle: "Computer Engineer",
-      email: "mailto:tariqjameel@xsypher.com",
-      sameAs: [
-        "https://github.com/tariq-jameel-2024",
-        "https://www.linkedin.com/in/tariq-jameel-dev",
-        "https://xsypher.com",
-        "https://github.com/syscall-aegis/syscallaegis-labs",
-      ],
-    },
-    {
-      "@type": "WebSite",
-      "@id": `${SITE_URL}/#website`,
-      url: SITE_URL,
-      name: "Tariq Jameel",
-      alternateName: "Tariq Jameel Portfolio",
-      publisher: { "@id": `${SITE_URL}/#person` },
-    },
-  ],
 };
 
 export const viewport: Viewport = {
@@ -160,12 +96,6 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script dangerouslySetInnerHTML={{ __html: legacyHashScript }} />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
-          }}
-        />
       </head>
       <body className="antialiased selection:bg-lime-400 selection:text-black">
         {/* Ambient Mouse Spotlight */}

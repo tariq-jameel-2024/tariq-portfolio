@@ -29,13 +29,15 @@ Concrete engineering offerings for serious clients and employers
 </p>{" "}
 </div>{" "}
 <h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-[0.92] tracking-tight text-left sm:text-right text-main">{" "}
-WHAT I<br />CAN DO{" "}
+<span className="sr-only">Services by Tariq Jameel</span>{" "}
+<span aria-hidden="true">WHAT I<br />CAN DO</span>
 </h1>{" "}
 </div>{" "}
 {" "}
 <div id="servicesAccordion" className="border-t border-theme divide-y divide-[var(--border-subtle)] backdrop-blur-[2px]">{" "}
 {" "}
 <div className="accordion-item reveal open group">{" "}
+<h2 className="m-0">{" "}
 <button type="button" id="serviceTrigger1" aria-expanded="true" aria-controls="servicePanel1" className="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all">{" "}
 <div className="flex items-baseline gap-5 sm:gap-10">{" "}
 <span className="font-mono text-xs sm:text-sm text-orange-500">01</span>{" "}
@@ -43,6 +45,7 @@ WHAT I<br />CAN DO{" "}
 </div>{" "}
 <Icon name="arrow-right" className="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0" />{" "}
 </button>{" "}
+</h2>{" "}
 <div className="accordion-body" id="servicePanel1" role="region" aria-labelledby="serviceTrigger1" aria-hidden="false">{" "}
 <div className="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3">{" "}
 <p>{" "}
@@ -71,6 +74,7 @@ Workflow: schema → API → UI → test → deploy{" "}
 </div>{" "}
 {" "}
 <div className="accordion-item reveal group">{" "}
+<h2 className="m-0">{" "}
 <button type="button" id="serviceTrigger2" aria-expanded="false" aria-controls="servicePanel2" className="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all">{" "}
 <div className="flex items-baseline gap-5 sm:gap-10">{" "}
 <span className="font-mono text-xs sm:text-sm text-orange-500">02</span>{" "}
@@ -78,6 +82,7 @@ Workflow: schema → API → UI → test → deploy{" "}
 </div>{" "}
 <Icon name="arrow-right" className="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0" />{" "}
 </button>{" "}
+</h2>{" "}
 <div className="accordion-body" id="servicePanel2" role="region" aria-labelledby="serviceTrigger2" aria-hidden="true">{" "}
 <div className="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3">{" "}
 <p>{" "}
@@ -107,6 +112,7 @@ Workflow: payload → validate → webhook → sheet → digest{" "}
 </div>{" "}
 {" "}
 <div className="accordion-item reveal group">{" "}
+<h2 className="m-0">{" "}
 <button type="button" id="serviceTrigger3" aria-expanded="false" aria-controls="servicePanel3" className="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all">{" "}
 <div className="flex items-baseline gap-5 sm:gap-10">{" "}
 <span className="font-mono text-xs sm:text-sm text-orange-500">03</span>{" "}
@@ -114,6 +120,7 @@ Workflow: payload → validate → webhook → sheet → digest{" "}
 </div>{" "}
 <Icon name="arrow-right" className="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0" />{" "}
 </button>{" "}
+</h2>{" "}
 <div className="accordion-body" id="servicePanel3" role="region" aria-labelledby="serviceTrigger3" aria-hidden="true">{" "}
 <div className="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3">{" "}
 <p>{" "}
@@ -143,6 +150,7 @@ Workflow: scene design → geometry/lighting → motion → perf
 </div>{" "}
 {" "}
 <div className="accordion-item reveal group">{" "}
+<h2 className="m-0">{" "}
 <button type="button" id="serviceTrigger4" aria-expanded="false" aria-controls="servicePanel4" className="accordion-trigger w-full py-6 sm:py-7 flex items-center justify-between gap-4 text-left hover:px-2 transition-all">{" "}
 <div className="flex items-baseline gap-5 sm:gap-10">{" "}
 <span className="font-mono text-xs sm:text-sm text-orange-500">04</span>{" "}
@@ -150,6 +158,7 @@ Workflow: scene design → geometry/lighting → motion → perf
 </div>{" "}
 <Icon name="arrow-right" className="accordion-arrow w-5 h-5 text-sub transition-transform duration-300 shrink-0" />{" "}
 </button>{" "}
+</h2>{" "}
 <div className="accordion-body" id="servicePanel4" role="region" aria-labelledby="serviceTrigger4" aria-hidden="true">{" "}
 <div className="pb-7 pl-9 sm:pl-16 pr-4 max-w-3xl text-sm text-sub space-y-3">{" "}
 <p>{" "}

@@ -228,7 +228,7 @@ export default function PublicationsBrowser() {
                               height="32"
                               loading="lazy"
                               decoding="async"
-                              alt="Tariq Jameel"
+                              alt=""
                               className="w-8 h-8 rounded-lg border border-lime-400/30 object-cover bg-white/5 shrink-0"
                             />
                             <div className="min-w-0 leading-tight">

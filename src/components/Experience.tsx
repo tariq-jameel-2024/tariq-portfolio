@@ -13,7 +13,8 @@ export default function Experience() {
 05 — Journey{" "}
 </p>{" "}
 <h1 className="font-display font-extrabold uppercase text-[clamp(1.65rem,7.4vw,1.875rem)] sm:text-6xl tracking-tight text-main">{" "}
-EXPERIENCE{" "}
+<span className="sr-only">Experience of Tariq Jameel</span>{" "}
+<span aria-hidden="true">EXPERIENCE</span>
 </h1>{" "}
 <p className="mt-4 max-w-2xl text-sm text-sub leading-relaxed">{" "}
 A structured engineering log — current appointments first, then

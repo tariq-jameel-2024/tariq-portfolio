@@ -2,7 +2,6 @@ import Icon from "@/components/Icon";
 import Link from "next/link";
 import ProjectFilters from "@/components/ProjectFilters";
 import ProjectMedia from "@/components/ProjectMedia";
-import ProjectModal from "@/components/ProjectModal";
 
 export default function Projects() {
   return (
@@ -17,7 +16,8 @@ export default function Projects() {
 03 — Portfolio{" "}
 </p>{" "}
 <h1 className="font-display font-extrabold uppercase text-[clamp(1.7rem,7.6vw,2.25rem)] sm:text-6xl lg:text-7xl leading-none tracking-tight text-main">{" "}
-SELECTED WORK{" "}
+<span className="sr-only">Projects by Tariq Jameel</span>{" "}
+<span aria-hidden="true">SELECTED WORK</span>{" "}
 </h1>{" "}
 <p className="mt-4 max-w-xl text-sm text-sub leading-relaxed">{" "}
 Deep engineering case studies — the problem, the architecture,
@@ -50,19 +50,19 @@ Security &amp; Systems{" "}
 <article className="project-row reveal-left space-y-8" data-category="fullstack systems">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="xsypher" aria-label="Open xSypher case study">{" "}
+<Link href="/projects/xsypher" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative block" aria-label="View xSypher case study">{" "}
 <img src="/assets/images/project-xsypher.webp" width="960" height="540" loading="lazy" decoding="async" alt="xSypher — Independent Tech & Security Publication platform preview" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
 <div className="absolute top-4 left-4 px-3.5 py-2 rounded-xl bg-[#09090b]/90 border border-rose-500/40 backdrop-blur-md shadow-lg">{" "}
-<img src="/assets/images/xsypher-logo.webp" width="163" height="31" loading="lazy" decoding="async" alt="xSypher logo" className="h-5 sm:h-6 w-auto object-contain" />{" "}
+<img src="/assets/images/xsypher-logo.webp" width="163" height="31" loading="lazy" decoding="async" alt="xSypher logo — independent technology and security publication" className="h-5 sm:h-6 w-auto object-contain" />{" "}
 </div>{" "}
-</div>{" "}
+</Link>{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-rose-500">{" "}
 01 / Full-Stack &amp; Platform Engineering{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-XSYPHER{" "}
+<Link href="/projects/xsypher" className="transition-colors hover:text-lime-400">XSYPHER</Link>{" "}
 </h2>{" "}
 <p className="text-xs font-semibold tracking-wide text-sub">Co-Founder &amp; Platform Architect</p>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
@@ -121,16 +121,16 @@ Reduced PostgreSQL + PgBouncer query latency from 914ms to 2ms p95 and runs as a
 <article className="project-row reveal-left space-y-8" data-category="python systems security">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="syscallaegis" aria-label="Open SyscallAegis Labs case study">{" "}
+<Link href="/projects/syscallaegis" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative block" aria-label="View SyscallAegis Labs case study">{" "}
 <img src="/assets/images/project-syscallaegis.webp" width="960" height="540" loading="lazy" decoding="async" alt="SyscallAegis Labs Linux kernel telemetry and runtime defense suite preview" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
-</div>{" "}
+</Link>{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-lime-400">{" "}
 02 / Cybersecurity &amp; Systems Engineering{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-SYSCALLAEGIS LABS{" "}
+<Link href="/projects/syscallaegis" className="transition-colors hover:text-lime-400">SYSCALLAEGIS LABS</Link>{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
 Open-source Linux kernel telemetry and Python runtime defense suite
@@ -203,7 +203,7 @@ Verification &amp; Testing{" "}
 <article className="project-row reveal-left space-y-8" data-category="fullstack">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="lifecare" aria-label="Open LifeCare Academy case study">{" "}
+<Link href="/projects/lifecare" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative block" aria-label="View LifeCare Academy case study">{" "}
 <img src="/assets/images/project-lifecare.webp" width="960" height="540" loading="lazy" decoding="async" alt="LifeCare Academy occupational health and safety consultancy homepage" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" data-legacy-fallback="true" />{" "}
 <div className="hidden absolute inset-0 items-center justify-center bg-[#0b1730] text-white">{" "}
 <div className="text-center px-6">{" "}
@@ -216,17 +216,17 @@ Occupational Health and Safety Consultancy{" "}
 </div>{" "}
 </div>{" "}
 <div className="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#0b1730] border border-cyan-300/20 shadow-lg">{" "}
-<img src="/assets/images/lifecare-logo.webp" width="352" height="70" loading="lazy" decoding="async" alt="LifeCare Academy exact logo" className="h-7 sm:h-8 w-auto object-contain" data-legacy-fallback="true" />{" "}
+<img src="/assets/images/lifecare-logo.webp" width="352" height="70" loading="lazy" decoding="async" alt="LifeCare Academy logo — occupational health and safety training consultancy" className="h-7 sm:h-8 w-auto object-contain" data-legacy-fallback="true" />{" "}
 <span className="hidden text-xs font-bold tracking-wide text-white">LifeCare Academy</span>{" "}
 </div>{" "}
-</div>{" "}
+</Link>{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-cyan-400">{" "}
 02 / Occupational Health & Safety{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-LIFECARE ACADEMY{" "}
+<Link href="/projects/lifecare" className="transition-colors hover:text-lime-400">LIFECARE ACADEMY</Link>{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
 Production consultancy platform for an approved safety
@@ -296,7 +296,7 @@ Live production deployment at lifecareacademy.vercel.app;
 03 / Full-Stack Travel App{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-VENTURE PAKISTAN{" "}
+<Link href="/projects/venture" className="transition-colors hover:text-lime-400">VENTURE PAKISTAN</Link>{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
 &quot;Travel with Tariq&quot; — an interactive trip builder for
@@ -322,9 +322,9 @@ VENTURE PAKISTAN{" "}
 </div>{" "}
 </div>{" "}
 <div className="lg:col-span-7 order-1 lg:order-2">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group" role="button" tabIndex={0} data-project-id="venture" aria-label="Open Venture Pakistan case study">{" "}
-<img src="/assets/images/project-venture.webp" width="960" height="540" loading="lazy" decoding="async" alt="Venture Pakistan Travel App" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
-</div>{" "}
+<Link href="/projects/venture" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group block" aria-label="View Venture Pakistan case study">{" "}
+<img src="/assets/images/project-venture.webp" width="960" height="540" loading="lazy" decoding="async" alt="Venture Pakistan travel planner preview — northern Pakistan destinations and cost estimator" className="w-full aspect-video object-cover group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+</Link>{" "}
 </div>{" "}
 </div>{" "}
 {" "}
@@ -369,19 +369,19 @@ TypeScript strict-mode compile checks across components;
 <article className="project-row reveal-left space-y-8" data-category="web3d fullstack">{" "}
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">{" "}
 <div className="lg:col-span-7">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative" role="button" tabIndex={0} data-project-id="gymnova" aria-label="Open Gymnova case study">{" "}
-<img src="/assets/images/project-gymnova.webp" width="960" height="540" loading="lazy" decoding="async" alt="Gymnova 3D Fitness Platform" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
+<Link href="/projects/gymnova" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl group relative block" aria-label="View Gymnova case study">{" "}
+<img src="/assets/images/project-gymnova.webp" width="960" height="540" loading="lazy" decoding="async" alt="Gymnova 3D fitness platform preview — Three.js interactive homepage" className="w-full aspect-video object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />{" "}
 <div className="absolute top-4 left-4 px-3 py-1.5 rounded-xl bg-[#fffaf5]/95 border border-orange-500/35 shadow-lg">{" "}
-<img src="/assets/images/gymnova-logo.webp" width="266" height="78" loading="lazy" decoding="async" alt="Gymnova exact logo" className="h-6 sm:h-7 w-auto object-contain" />{" "}
+<img src="/assets/images/gymnova-logo.webp" width="266" height="78" loading="lazy" decoding="async" alt="Gymnova logo — 3D fitness and coaching platform" className="h-6 sm:h-7 w-auto object-contain" />{" "}
 </div>{" "}
-</div>{" "}
+</Link>{" "}
 </div>{" "}
 <div className="lg:col-span-5 space-y-4">{" "}
 <p className="text-[11px] font-mono tracking-[0.2em] uppercase text-orange-400">{" "}
 04 / 3D Web & Automation{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-GYMNOVA{" "}
+<Link href="/projects/gymnova" className="transition-colors hover:text-lime-400">GYMNOVA</Link>{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
 Zero-build 3D fitness & coaching platform with a
@@ -453,7 +453,7 @@ Verification &amp; Testing{" "}
 05 / Zero-Dependency Python Suite{" "}
 </p>{" "}
 <h2 className="font-display font-extrabold uppercase text-[clamp(1.1rem,5.5vw,1.875rem)] sm:text-4xl tracking-tight text-main">{" "}
-INTERNSHIP SYSTEMS{" "}
+<Link href="/projects/pythonSuite" className="transition-colors hover:text-lime-400">INTERNSHIP SYSTEMS</Link>{" "}
 </h2>{" "}
 <p className="text-sm text-sub leading-relaxed">{" "}
 Production-tested Python 3 stdlib applications shipped
@@ -482,7 +482,7 @@ Production-tested Python 3 stdlib applications shipped
 </div>{" "}
 </div>{" "}
 <div className="lg:col-span-7 order-1 lg:order-2">{" "}
-<div className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl p-5 sm:p-7 font-mono text-xs sm:text-[13px] leading-relaxed bg-[#0a0a0d] text-zinc-200 border border-white/10">{" "}
+<Link href="/projects/pythonSuite" className="tilt-card rounded-2xl overflow-hidden surface-card shadow-2xl p-5 sm:p-7 font-mono text-xs sm:text-[13px] leading-relaxed bg-[#0a0a0d] text-zinc-200 border border-white/10 block" aria-label="View Python Engineering Suite case study">{" "}
 <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">{" "}
 <div className="flex items-center gap-2">{" "}
 <span className="w-2.5 h-2.5 rounded-full bg-rose-500"></span>{" "}
@@ -513,7 +513,7 @@ CodeAlpha_StockPortfolioTracker —{" "}
 <span className="text-lime-400">Status: Production Verified</span>{" "}
 </div>{" "}
 </div>{" "}
-</div>{" "}
+</Link>{" "}
 </div>{" "}
 </div>{" "}
 {" "}
@@ -587,7 +587,6 @@ Ask TJ AI above, or send the problem you&apos;re solving — I&apos;ll share
 </section>{" "}
       <ProjectFilters />
       <ProjectMedia />
-      <ProjectModal />
     </main>
   );
 }

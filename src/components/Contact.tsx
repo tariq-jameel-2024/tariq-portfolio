@@ -14,7 +14,8 @@ export default function Contact() {
 06 — Get In Touch{" "}
 </p>{" "}
 <h1 className="font-display font-extrabold uppercase text-[clamp(1.65rem,7.4vw,1.875rem)] sm:text-5xl leading-tight tracking-tight text-main">{" "}
-LET&apos;S BUILD SOMETHING SHARP.{" "}
+<span className="sr-only">Contact Tariq Jameel — Peshawar, Pakistan</span>{" "}
+<span aria-hidden="true">LET&apos;S BUILD SOMETHING SHARP.</span>
 </h1>{" "}
 <p className="mt-4 text-sm text-sub leading-relaxed">{" "}
 Have a website, full-stack web app, or Python automation idea?
